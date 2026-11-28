@@ -339,7 +339,7 @@
     }
   },
   "https://addtowantlist.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-27",
     "feedUrl": "https://addtowantlist.com/index.php/feed/",
     "latestArticle": {
@@ -494,7 +494,7 @@
     }
   },
   "https://amadeuspaulussen.com/blog": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-01",
     "feedUrl": "https://amadeuspaulussen.com//blog.rss",
     "latestArticle": {
@@ -570,7 +570,7 @@
     }
   },
   "https://andrewdoran.uk/blog/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-26",
     "feedUrl": "https://andrewdoran.uk/blog/feed/",
     "latestArticle": {
@@ -678,7 +678,7 @@
     }
   },
   "https://apiratelifefor.me/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-09-05",
     "feedUrl": "https://apiratelifefor.me/feed/",
     "latestArticle": {
@@ -772,7 +772,7 @@
     }
   },
   "https://artquiltmaker.com/blog/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-28",
     "feedUrl": "https://artquiltmaker.com/blog/feed/",
     "latestArticle": {
@@ -1050,7 +1050,7 @@
     }
   },
   "https://bennevis.co.uk/blog/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-28",
     "feedUrl": "https://bennevis.co.uk/feed/",
     "latestArticle": {
@@ -1232,7 +1232,7 @@
     }
   },
   "https://blog.firestartoys.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-10-27",
     "feedUrl": "https://blog.firestartoys.com/feed/",
     "latestArticle": {
@@ -1459,7 +1459,7 @@
     "status": "unavailable"
   },
   "https://brendandawes.com/blog": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-27",
     "feedUrl": "http://brendandawes.com/blog/feed",
     "latestArticle": {
@@ -1759,7 +1759,7 @@
     }
   },
   "https://casdinteret.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-20",
     "feedUrl": "https://casdinteret.com/feed/",
     "latestArticle": {
@@ -1899,9 +1899,9 @@
     }
   },
   "https://chrislt.nz/": {
-    "status": "success",
+    "status": "unknown",
     "lastPublished": "2026-11-27",
-    "feedUrl": "https://chrislt.nz/feed/",
+    "feedUrl": "https://chrislt.nz/myhost-verify?r=%2findex%2exml%3f",
     "latestArticle": {
       "title": "Between a rock and a hard place",
       "url": "https://chrislt.nz/between-a-rock-and-a-hard-place/",
@@ -1969,9 +1969,9 @@
     "lastPublished": "2026-11-28",
     "feedUrl": "https://cityxtra.co.uk/rss/CITYXTRA/full",
     "latestArticle": {
-      "url": "https://cityxtra.co.uk/CITYXTRA/news/erling-haaland-praises-manchester-city-for-squad-rebuild-work-under-hugo-viana",
-      "summary": "Manchester City striker Erling Haaland believes Manchester City conducted strong work in the transfer market under sporting director Hugo Viana to rebuild the Etihad Stadium's first-team squad.",
-      "publishedAt": "2026-11-28T20:00:05.000Z"
+      "url": "https://cityxtra.co.uk/CITYXTRA/news/chelsea-defender-wesley-fofana-admits-he-tried-to-retire-under-now-manchester-city-manager-enzo-maresca",
+      "summary": "Wesley Fofana has revealed he considered ending his playing career under Enzo Maresca during the Italian's time at Chelsea after suffering several injuries while at the Premier League club.",
+      "publishedAt": "2026-11-28T22:30:23.000Z"
     }
   },
   "https://clancatlab.com/": {
@@ -2376,14 +2376,14 @@
     "lastPublished": "2026-11-28",
     "feedUrl": "https://cryptonews.mobile/feed.xml",
     "latestArticle": {
-      "title": "XRP Ledger leads tokenized fund growth with $1 billion in 24 hours",
-      "url": "https://cryptonews.mobile/brief/xrp-ledger-leads-tokenized-fund-growth-with-1-billion-in-24-hours",
-      "summary": "The XRP Ledger led reported tokenized fund market capitalization growth over 24 hours, according to Token Terminal data cited in updates on November 28, 2026. XRPL additions were near $1 billion, ahe…",
-      "publishedAt": "2026-11-28T22:43:53.000Z"
+      "title": "Bank of Japan says stablecoins need regulated reserves and central bank links",
+      "url": "https://cryptonews.mobile/brief/bank-of-japan-says-stablecoins-need-regulated-reserves-and-central-bank-links",
+      "summary": "Bank of Japan Executive Director Kazushige Kamiyama said stablecoins need regulated reserves and well-designed links to central bank money. He spoke at an IMF seminar in Tokyo on November 27, 2026. K…",
+      "publishedAt": "2026-11-28T23:29:33.000Z"
     }
   },
   "https://css-tricks.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-27",
     "feedUrl": "https://css-tricks.com/feed/",
     "latestArticle": {
@@ -2493,7 +2493,7 @@
     "status": "unavailable"
   },
   "https://davideaversa.it/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-01",
     "feedUrl": "https://davideaversa.it/index.xml",
     "latestArticle": {
@@ -2715,7 +2715,7 @@
     }
   },
   "https://dinotoyblog.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-25",
     "feedUrl": "https://dinotoyblog.com/feed/",
     "latestArticle": {
@@ -2771,13 +2771,13 @@
   },
   "https://dom.blog/": {
     "status": "success",
-    "lastPublished": "2026-11-08",
+    "lastPublished": "2026-11-28",
     "feedUrl": "https://dom.blog/feed/",
     "latestArticle": {
-      "title": "(Accidental) Rotterdam",
-      "url": "https://dom.blog/2026/11/accidental-rotterdam/",
-      "summary": "Long-time readers will know that I’ve always been a passionate football fan, so it’s no surprise that I was there to see Arsenal vs. Lille in the Champions League last month. More specifically, I was…",
-      "publishedAt": "2026-11-08T11:59:09.000Z"
+      "title": "The Work Christmas Dinner++",
+      "url": "https://dom.blog/2026/11/the-work-christmas-dinner/",
+      "summary": "A few weeks ago, Randi and I were lucky enough to be invited to a very special seven-course dinner at Claridge’s. Specifically we ate at L’Epicerie – a private “chef’s table” restaurant with a single…",
+      "publishedAt": "2026-11-28T22:46:32.000Z"
     }
   },
   "https://dongwook.org/": {
@@ -2829,7 +2829,7 @@
     }
   },
   "https://drwho.virtadpt.net/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-18",
     "feedUrl": "https://drwho.virtadpt.net/atom/feed.atom",
     "latestArticle": {
@@ -2911,13 +2911,13 @@
   },
   "https://edoodless.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-11-26",
+    "lastPublished": "2026-11-28",
     "feedUrl": "https://edoodless.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Thanksgiving’s stickers 🤭",
-      "url": "https://edoodless.wordpress.com/2026/11/26/thanksgivings-stickers-%f0%9f%a4%ad/",
-      "summary": "After the somewhat soppy outburst of the previous post, I also needed to something the style I am most comfortable … More",
-      "publishedAt": "2026-11-26T15:41:31.000Z"
+      "title": "It’s just a muscle memory by now 🤭",
+      "url": "https://edoodless.wordpress.com/2026/11/29/its-just-a-muscle-memory-by-now-%f0%9f%a4%ad/",
+      "summary": "And even when it was downloaded, you’d never quite know you get. I will never forget the day I finally … More",
+      "publishedAt": "2026-11-28T23:00:41.000Z"
     }
   },
   "https://eien-melody.net/ami/index.php": {
@@ -3731,9 +3731,9 @@
     "lastPublished": "2026-11-28",
     "feedUrl": "https://hackernoon.com/feed",
     "latestArticle": {
-      "url": "https://hackernoon.com/i-taught-a-small-model-to-say-no-to-my-smart-home?source=rss",
-      "summary": "An open 3.8B model that decides whether a home AI assistant should act, ask an adult first or decline. 99.3% on a held-out test, and it runs locally.",
-      "publishedAt": "2026-11-28T17:00:52.000Z"
+      "url": "https://hackernoon.com/500-blog-posts-to-learn-about-cryptocurrency-investment?source=rss",
+      "summary": "Learn everything you need to know about Cryptocurrency Investment via these 500 free HackerNoon blog posts.",
+      "publishedAt": "2026-11-28T21:01:58.000Z"
     }
   },
   "https://hajarstext.wordpress.com/": {
@@ -3846,7 +3846,7 @@
     }
   },
   "https://heatherburns.tech/blog/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-15",
     "feedUrl": "https://heatherburns.tech/feed/",
     "latestArticle": {
@@ -3919,7 +3919,7 @@
     }
   },
   "https://hexedhearth.net/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-19",
     "feedUrl": "https://hexedhearth.net/feed/",
     "latestArticle": {
@@ -3952,7 +3952,7 @@
     }
   },
   "https://hometechhacker.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-11",
     "feedUrl": "https://hometechhacker.com/feed/",
     "latestArticle": {
@@ -4068,7 +4068,7 @@
     }
   },
   "https://iamafoodblog.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-27",
     "feedUrl": "https://iamafoodblog.com/feed/",
     "latestArticle": {
@@ -4368,7 +4368,7 @@
     }
   },
   "https://jaysbrickblog.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-27",
     "feedUrl": "https://jaysbrickblog.com/feed/",
     "latestArticle": {
@@ -4401,7 +4401,7 @@
     }
   },
   "https://jeffmackinnon.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-10-01",
     "feedUrl": "https://jeffmackinnon.com/feeds/all.atom.xml",
     "latestArticle": {
@@ -4720,7 +4720,7 @@
     }
   },
   "https://kaigulliksen.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-22",
     "feedUrl": "https://kaigulliksen.com/feed.xml"
   },
@@ -4739,7 +4739,7 @@
     }
   },
   "https://karlwilcox.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-22",
     "feedUrl": "https://karlwilcox.com/feed.xml",
     "latestArticle": {
@@ -5174,13 +5174,13 @@
   },
   "https://lifeandbrains.com/": {
     "status": "success",
-    "lastPublished": "2026-11-26",
+    "lastPublished": "2026-11-28",
     "feedUrl": "https://lifeandbrains.com/feed/",
     "latestArticle": {
-      "title": "Day 571, Just A Happy Critter",
-      "url": "https://lifeandbrains.com/2026/11/26/day-571-just-a-happy-critter/",
-      "summary": "Good day wonderful humans!!!! I do hope you are doing well and that world has not tasked you with pain. The days are getting colder and shorter as the winter moves in and the days become something th…",
-      "publishedAt": "2026-11-26T16:29:53.000Z"
+      "title": "Day 572, When A Universe Becomes A Home That Is Worth Exploring.",
+      "url": "https://lifeandbrains.com/2026/11/28/day-572-when-a-universe-becomes-a-home-that-is-worth-exploring/",
+      "summary": "I have often wondered what the means of existence is, What is the point of the life we have and why we have it. Many years have passed since the thought and dream of it first past my mind. I often co…",
+      "publishedAt": "2026-11-28T23:37:19.000Z"
     }
   },
   "https://lifeinaword.com/": {
@@ -5291,7 +5291,7 @@
     "feedUrl": "https://livelaugh.blog/rss.xml"
   },
   "https://livenowherenow.com/en": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-25",
     "feedUrl": "https://livenowherenow.com/?feed=rss2",
     "latestArticle": {
@@ -5335,13 +5335,13 @@
   },
   "https://loia.blog/": {
     "status": "success",
-    "lastPublished": "2026-11-27",
+    "lastPublished": "2026-11-28",
     "feedUrl": "https://loia.blog/feed/",
     "latestArticle": {
-      "title": "I’ll Never Forget Bobby 🇮🇳😁",
-      "url": "https://loia.blog/2026/11/27/ill-never-forget-bobby-%f0%9f%87%ae%f0%9f%87%b3%f0%9f%98%81%f0%9f%87%ba%f0%9f%87%b8/",
-      "summary": "Back in 2o11, I was serving as the resident director at Loving Hands Ministries in Bradenton Florida. I was also Pastor Wendell’s right-hand man. On top of all my normal overwhelming duties, I would …",
-      "publishedAt": "2026-11-27T08:02:56.000Z"
+      "title": "An Unimaginable Christmas",
+      "url": "https://loia.blog/2026/11/28/an-unimaginable-christmas/",
+      "summary": "I have a story for you today, and it’s a sad one. Unbelievably sad. I can’t imagine what my grandfather must have gone through during the Christmas season of 1936. For most families, Christmas is a t…",
+      "publishedAt": "2026-11-28T23:25:27.000Z"
     }
   },
   "https://londonist.com/": {
@@ -5774,7 +5774,7 @@
     }
   },
   "https://mervi.art/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-09-07",
     "feedUrl": "https://mervi.art/feed",
     "latestArticle": {
@@ -5785,7 +5785,7 @@
     }
   },
   "https://mervi.art/blog": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-09-07",
     "feedUrl": "https://mervi.art/feed.xml",
     "latestArticle": {
@@ -6155,14 +6155,14 @@
     }
   },
   "https://mtlcityweblog.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-28",
     "feedUrl": "https://mtlcityweblog.com/feed/",
     "latestArticle": {
-      "title": "Part of new Île-aux-Tourtes bridge opens soon",
-      "url": "https://mtlcityweblog.com/2026/11/28/part-of-new-ile-aux-tourtes-bridge-opens-soon/",
-      "summary": "Part of the new Île-aux-Tourtes bridge is to open on December 7 following a full closure of the old bridge from December 4–7. The new bridge has no official name yet, although there are hints it may …",
-      "publishedAt": "2026-11-28T18:53:39.000Z"
+      "title": "Anti-monarchist demo held",
+      "url": "https://mtlcityweblog.com/2026/11/28/anti-monarchist-demo-held/",
+      "summary": "A lot of people gathered Saturday downtown to protest the oath to the King. Appeals court judge Lori-Renée Weitzman is to rule on Monday whether PSPP’s government can sit without having taken the oat…",
+      "publishedAt": "2026-11-28T23:10:00.000Z"
     }
   },
   "https://mumofboysadventures.wordpress.com/": {
@@ -6725,7 +6725,7 @@
     "status": "unavailable"
   },
   "https://omaralshal.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-22",
     "feedUrl": "https://omaralshal.com/feed/",
     "latestArticle": {
@@ -7088,10 +7088,10 @@
     "lastPublished": "2026-11-28",
     "feedUrl": "https://picturethis203532735.wordpress.com/feed/",
     "latestArticle": {
-      "title": "A Ride in the Park – Part 5 – Black Gold",
-      "url": "https://picturethis203532735.wordpress.com/2026/11/27/a-ride-in-the-park-part-5-black-gold/",
-      "summary": "All photos were taken on September 16, 2026. We had a very big adventure in mind for the final part of today’s ride. We were going to try to ride the 4.8 km (3 miles) short Moss Lake Loop (moderate t…",
-      "publishedAt": "2026-11-28T00:17:00.000Z"
+      "title": "The Full Irish – Getting a-Head",
+      "url": "https://picturethis203532735.wordpress.com/2026/11/28/the-full-irish-getting-a-head/",
+      "summary": "All photos taken on September 24, 2026. We had several options to explore on our 2nd day in the Sligo area and Aiva had mentioned a few others. Seeing that we had explored up Rosses Point way yesterd…",
+      "publishedAt": "2026-11-28T23:08:00.000Z"
     }
   },
   "https://pilledtexts.com/": {
@@ -7493,7 +7493,7 @@
     }
   },
   "https://rarehistoricalphotos.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-27",
     "feedUrl": "https://rarehistoricalphotos.com/feed/",
     "latestArticle": {
@@ -8724,7 +8724,7 @@
     }
   },
   "https://stamphacks.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-14",
     "feedUrl": "https://stamphacks.com/wp/?feed=rss2",
     "latestArticle": {
@@ -8753,7 +8753,7 @@
     }
   },
   "https://stephenbodio.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-28",
     "feedUrl": "https://stephenbodio.com/feed/",
     "latestArticle": {
@@ -9262,9 +9262,9 @@
     "lastPublished": "2026-11-28",
     "feedUrl": "https://thebusbybabe.sbnation.com/rss/index.xml",
     "latestArticle": {
-      "url": "https://thebusbybabe.sbnation.com/latest-news/36548/manchester-united-bs-brentford-live-stream-time-how-to-watch",
-      "summary": "It has been a challenging start for Pochettino on his return to English football. A four-goal beating at Liverpool was followed by a chaotic midweek draw in Lisbon that saw his Man Utd side concede t…",
-      "publishedAt": "2026-11-28T14:24:12.000Z"
+      "url": "https://thebusbybabe.sbnation.com/general/36574/manchester-united-0-4-brentford-collapse-at-old-trafford-as-new-lows-keep-coming",
+      "summary": "The night is darkest just before the dawn, but when dawn arrives, we have to watch this Manchester United team again. Saturday morning brought us a new day for another match where Manchester United f…",
+      "publishedAt": "2026-11-28T17:35:16.000Z"
     }
   },
   "https://thecaptivereader.com/": {
@@ -9328,13 +9328,13 @@
   },
   "https://thediaryofdad.com/": {
     "status": "success",
-    "lastPublished": "2026-11-25",
+    "lastPublished": "2026-11-28",
     "feedUrl": "https://thediaryofdad.com/feed/",
     "latestArticle": {
-      "title": "Easy Toilet Roll Penguin Craft for Kids",
-      "url": "https://thediaryofdad.com/toilet-roll-penguin-craft/",
-      "summary": "Make an easy toilet roll penguin craft with the kids using a cardboard tube, coloured card and fluffy white pom-poms. A fun winter activity for toddlers and preschoolers.",
-      "publishedAt": "2026-11-25T23:00:45.000Z"
+      "title": "100 General Knowledge Questions for Kids",
+      "url": "https://thediaryofdad.com/general-knowledge-questions-for-kids/",
+      "summary": "Put the kids (and grown-ups!) to the test with 100 fun general knowledge questions across five quiz rounds. Includes answers and a free printable PDF, perfect for family quiz nights, car journeys and…",
+      "publishedAt": "2026-11-28T23:34:05.000Z"
     }
   },
   "https://thedirtbagdao.com/": {
@@ -9990,7 +9990,7 @@
     "status": "unavailable"
   },
   "https://tomsbiketrip.com/toms-bike-trip-continues-uk-edition/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-08-05",
     "feedUrl": "https://tomsbiketrip.com/feed/",
     "latestArticle": {
@@ -10071,7 +10071,7 @@
     }
   },
   "https://tracydurnell.com/mind-garden/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-28",
     "feedUrl": "https://tracydurnell.com/feed/",
     "latestArticle": {
@@ -10219,7 +10219,7 @@
     "feedUrl": "https://tyzbit.blog/rss.xml"
   },
   "https://ukprepperhub.co.uk/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-28",
     "feedUrl": "https://ukprepperhub.co.uk/feed/",
     "latestArticle": {
@@ -10480,9 +10480,9 @@
     "lastPublished": "2026-11-28",
     "feedUrl": "https://weaintgotnohistory.sbnation.com/rss/index.xml",
     "latestArticle": {
-      "url": "https://weaintgotnohistory.sbnation.com/premier-league/174407/xabi-alonso-reflects-on-the-predictably-tragic-consequences-of-his-own-decisions",
-      "summary": "After the week that he had had, there was surely no way Wesley Fofana was going to play, let alone start Chelsea’s match against Nottingham Forest last night, right? Even if we (somehow) ignored his …",
-      "publishedAt": "2026-11-28T07:06:30.000Z"
+      "url": "https://weaintgotnohistory.sbnation.com/bobby-ramblings/174403/the-daily-hilario-november-28th",
+      "summary": "Hmm No talk? Excited",
+      "publishedAt": "2026-11-28T08:00:00.000Z"
     }
   },
   "https://weareglobaltravellers.com/blog/": {
@@ -10704,7 +10704,7 @@
     }
   },
   "https://www.adamynyrardd.cymru/en/blog-en/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2025-07-31",
     "feedUrl": "https://www.adamynyrardd.cymru/en/feed/",
     "latestArticle": {
@@ -10776,7 +10776,7 @@
   },
   "https://www.anildash.com/": {
     "status": "success",
-    "lastPublished": "2026-11-24",
+    "lastPublished": "2026-11-28",
     "feedUrl": "https://www.anildash.com/feed.xml"
   },
   "https://www.annaeverywhere.com/": {
@@ -10794,7 +10794,7 @@
     "status": "unavailable"
   },
   "https://www.appplain.com/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://www.appplain.com/xmlrpc.php?rsd"
   },
   "https://www.arcadeattack.co.uk/": {
@@ -11137,10 +11137,10 @@
     "lastPublished": "2026-11-28",
     "feedUrl": "https://www.disneytouristblog.com/feed/",
     "latestArticle": {
-      "title": "Doctor Doom Character Coming to Three Disney Parks",
-      "url": "https://www.disneytouristblog.com/doctor-doom-character-coming-to-three-disney-parks/",
-      "summary": "Disney is taking no risks when it comes to promoting Avengers: Doomsday. The holiday tentpole is getting a full-court marketing press, and that includes a very healthy budget for synergy with Avenger…",
-      "publishedAt": "2026-11-28T19:02:43.000Z"
+      "title": "Magic Kingdom’s Christmas Party Entertainment “Free” for All Guests During Height of Holiday Crowds",
+      "url": "https://www.disneytouristblog.com/magic-kingdoms-christmas-party-entertainment-free-for-all-guests-during-height-of-holiday-crowds/",
+      "summary": "If you want to see Magic Kingdom’s Christmas entertainment anytime between now and December 22, 2026, it’ll cost you $209 to $229 per person to attend Mickey’s Very Merry Christmas Party. Vist after …",
+      "publishedAt": "2026-11-28T23:38:54.000Z"
     }
   },
   "https://www.dutchgenealogy.nl/blog/": {
@@ -11366,7 +11366,7 @@
     }
   },
   "https://www.ianvisits.co.uk/articles/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-27",
     "feedUrl": "https://www.ianvisits.co.uk/articles/feed/",
     "latestArticle": {
@@ -11411,7 +11411,7 @@
     }
   },
   "https://www.ispreview.co.uk/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-27",
     "feedUrl": "https://www.ispreview.co.uk/index.php/feed",
     "latestArticle": {
@@ -11502,7 +11502,7 @@
     }
   },
   "https://www.labrujulaverde.com/en/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-28",
     "feedUrl": "https://www.labrujulaverde.com/en/feed/",
     "latestArticle": {
@@ -11568,9 +11568,10 @@
     "lastPublished": "2026-11-28",
     "feedUrl": "https://www.manton.org/feed.xml",
     "latestArticle": {
-      "url": "https://www.manton.org/2026/11/28/bloomberg-reports-on-openais-countersuit.html",
-      "summary": "Bloomberg reports on OpenAI’s counter-suit against Apple : The trade-secrets fight between OpenAI and Apple Inc. is widening, with the artificial intelligence company accusing the iPhone maker of und…",
-      "publishedAt": "2026-11-28T19:13:01.000Z"
+      "title": "Markdown everywhere!",
+      "url": "https://www.manton.org/2026/11/28/markdown-everywhere.html",
+      "summary": "Something new and fun this weekend. I’ve released a Micro.blog plug-in that I’m calling “Markdown everywhere!” You can install it from the Micro.blog plug-in directory. The plug-in will add .md files…",
+      "publishedAt": "2026-11-28T23:18:18.000Z"
     }
   },
   "https://www.manunitedblogs.com/": {
@@ -11621,7 +11622,7 @@
     }
   },
   "https://www.mrsmummypenny.co.uk/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-26",
     "feedUrl": "https://www.mrsmummypenny.co.uk/feed/",
     "latestArticle": {
@@ -11654,7 +11655,7 @@
     }
   },
   "https://www.neverendingfootsteps.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-01",
     "feedUrl": "https://www.neverendingfootsteps.com/feed/",
     "latestArticle": {
@@ -11702,7 +11703,7 @@
     }
   },
   "https://www.nomadicmatt.com/travel-blog/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-07-28",
     "feedUrl": "https://www.nomadicmatt.com/feed/",
     "latestArticle": {
@@ -12102,7 +12103,7 @@
     }
   },
   "https://www.tabletenniscoaching.com/blog": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-23",
     "feedUrl": "https://www.tabletenniscoaching.com/rss.xml",
     "latestArticle": {
@@ -12281,13 +12282,13 @@
   },
   "https://www.themovieblog.com/": {
     "status": "success",
-    "lastPublished": "2026-11-27",
+    "lastPublished": "2026-11-28",
     "feedUrl": "https://www.themovieblog.com/feed/",
     "latestArticle": {
-      "title": "Ahsoka Season 2 Set for January 2027 Premiere on Disney+",
-      "url": "https://www.themovieblog.com/2026/11/ahsoka-season-2-january-2027-premiere/",
-      "summary": "The next chapter of the Star Wars Mandoverse is officially on the horizon. Lucasfilm has confirmed that Ahsoka season 2 will premiere in January 2027. The post Ahsoka Season 2 Set for January 2027 Pr…",
-      "publishedAt": "2026-11-27T19:50:00.000Z"
+      "title": "WWE WrestleMania 43 Plans: Three Booking Scenarios for 946",
+      "url": "https://www.themovieblog.com/2026/11/wwe-wrestlemania-43-plans-946-booking-scenarios/",
+      "summary": "With the upcoming WarGames match at Survivor Series 2026, speculation is mounting regarding the future of the 946 faction on the road to WrestleMania 43. The post WWE WrestleMania 43 Plans: Three Boo…",
+      "publishedAt": "2026-11-28T23:36:00.000Z"
     }
   },
   "https://www.themovieboards.net/": {
@@ -12357,7 +12358,7 @@
     }
   },
   "https://www.timboucher.ca/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-28",
     "feedUrl": "https://www.timboucher.ca/comments/feed/",
     "latestArticle": {
@@ -12461,7 +12462,7 @@
     }
   },
   "https://www.wansbroughs-cruise-blog.me.uk/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-25",
     "feedUrl": "https://www.wansbroughs-cruise-blog.me.uk/feed/",
     "latestArticle": {
@@ -12681,13 +12682,13 @@
   },
   "https://zerospace05.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-11-24",
+    "lastPublished": "2026-11-18",
     "feedUrl": "https://zerospace05.wordpress.com/feed/",
     "latestArticle": {
-      "title": "The benefits of no family around for Thanksgiving.",
-      "url": "https://zerospace05.wordpress.com/2026/11/24/the-benefits-of-no-family-around-for-thanksgiving/",
-      "summary": "I am looking forward to this Thanksgiving. I usually do not look forward to this holiday. For a person with any level of Avoidant Restrictive Food Intake Disorder (ARFID) (they really need to come up…",
-      "publishedAt": "2026-11-24T19:40:45.000Z"
+      "title": "Lizard Man Speaks",
+      "url": "https://zerospace05.wordpress.com/2026/11/18/lizard-man-speaks/",
+      "summary": "“The Democratic Party hierarchy will see the results not as a repudiation of Trump, but an endorsement of the flaccid and ineffectual position of a party that stands for little and fights for less. T…",
+      "publishedAt": "2026-11-18T19:25:03.000Z"
     }
   },
   "https://ziemie-odzyskane.pl/": {

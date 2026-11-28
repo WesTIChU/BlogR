@@ -469,7 +469,7 @@
     }
   },
   "https://alishawhittam.com/blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://alishawhittam.com/index.xml"
   },
   "https://alisonwilder.com/blog/": {
@@ -1899,9 +1899,9 @@
     }
   },
   "https://chrislt.nz/": {
-    "status": "unknown",
+    "status": "success",
     "lastPublished": "2026-11-27",
-    "feedUrl": "https://chrislt.nz/myhost-verify?r=%2findex%2exml%3f",
+    "feedUrl": "https://chrislt.nz/feed/",
     "latestArticle": {
       "title": "Between a rock and a hard place",
       "url": "https://chrislt.nz/between-a-rock-and-a-hard-place/",
@@ -2924,7 +2924,7 @@
     "status": "unavailable"
   },
   "https://ejesim.com/blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://ejesim.com/index.xml"
   },
   "https://eklausmeier.goip.de/": {
@@ -3439,7 +3439,7 @@
     }
   },
   "https://gifcities.org/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://gifcities.org/index.xml"
   },
   "https://gildedbearediting.wordpress.com/": {
@@ -5305,10 +5305,10 @@
     "lastPublished": "2026-11-28",
     "feedUrl": "https://livoragracely.com/feed/",
     "latestArticle": {
-      "title": "The News Spreads",
-      "url": "https://livoragracely.com/2026/11/29/the-news-spreads/",
-      "summary": "The square heard it before the bells. A Voice Below the Window Corlen ran into the square with a newspaper raised above his head. Before he could finish calling the headline, a window opened above hi…",
-      "publishedAt": "2026-11-28T21:44:30.000Z"
+      "title": "A Timely Arrival",
+      "url": "https://livoragracely.com/2026/11/29/a-timely-arrival/",
+      "summary": "The little tree found its way home. The Tree on the Roof Edwin loosened the last knot, and the tip of the little fir settled onto the snowy roof of the car. “Is it going to fit?” Fira asked from the …",
+      "publishedAt": "2026-11-28T21:50:52.000Z"
     }
   },
   "https://lizduckchong.com/blog.html": {
@@ -6090,7 +6090,7 @@
     }
   },
   "https://moviesoftheeighties.substack.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-11-28",
     "feedUrl": "https://moviesoftheeighties.substack.com/feed",
     "latestArticle": {
@@ -6148,9 +6148,9 @@
     "lastPublished": "2026-11-28",
     "feedUrl": "https://msamba.blog/feed/",
     "latestArticle": {
-      "title": "The Worlds Poorest President",
-      "url": "https://msamba.blog/2026/11/28/the-worlds-poorest-president/",
-      "publishedAt": "2026-11-28T16:02:09.000Z"
+      "title": "Thanksgiving is celebrated in many different countries of different days in different ways",
+      "url": "https://msamba.blog/2026/11/28/thanksgiving-is-celebrated-in-many-different-countries-of-different-days-in-different-ways/",
+      "publishedAt": "2026-11-28T21:48:13.000Z"
     }
   },
   "https://mtlcityweblog.com/": {
@@ -6898,7 +6898,7 @@
     }
   },
   "https://paul.totterman.name/": {
-    "status": "unknown",
+    "status": "success",
     "lastPublished": "2026-10-12",
     "feedUrl": "https://paul.totterman.name/index.xml",
     "latestArticle": {
@@ -7279,7 +7279,7 @@
     }
   },
   "https://pr3p.co.uk/pr3p-blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://pr3p.co.uk/index.xml"
   },
   "https://preppersonly.co.uk/survival-blog": {
@@ -8736,7 +8736,7 @@
     "status": "unavailable"
   },
   "https://startprepping.co.uk/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://startprepping.co.uk/index.xml"
   },
   "https://steffordiii.wordpress.com/": {
@@ -9916,7 +9916,7 @@
     }
   },
   "https://thoughts.uncountable.uk/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://thoughts.uncountable.uk/index.xml"
   },
   "https://threwmikeseyez.com/": {
@@ -10807,7 +10807,7 @@
     }
   },
   "https://www.architectural-review.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-11-27",
     "feedUrl": "https://www.architectural-review.com/feed",
     "latestArticle": {
@@ -11558,7 +11558,7 @@
     }
   },
   "https://www.madornomad.com/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://www.madornomad.com/index.xml"
   },
   "https://www.manton.org/": {
@@ -11643,7 +11643,7 @@
   "https://www.neatorama.com/": {
     "status": "unknown",
     "lastPublished": "2026-10-25",
-    "feedUrl": "https://www.neatorama.com/feed.xml",
+    "feedUrl": "https://www.neatorama.com/index.xml",
     "latestArticle": {
       "title": "The Other Pictures of Dorothea Lange's Migrant Mother",
       "url": "https://www.neatorama.com/2026/10/25/The-Other-Pictures-of-Dorothea-Langes-Migrant-Mother/",
@@ -12378,13 +12378,13 @@
   },
   "https://www.tootlepedal.com/": {
     "status": "success",
-    "lastPublished": "2026-11-27",
+    "lastPublished": "2026-11-28",
     "feedUrl": "https://tootlepedal.wordpress.com/feed/",
     "latestArticle": {
-      "title": "An old friend",
-      "url": "https://tootlepedal.wordpress.com/2026/11/27/an-old-friend-3/",
-      "summary": "This is a very sparse post today, and I am not dignifying it with a header or a guest picture. It was wet and extremely gloomy in the morning when Mrs Tootlepedal went off to have coffee at the Buccl…",
-      "publishedAt": "2026-11-27T19:40:10.000Z"
+      "title": "Another poor day for a photographer",
+      "url": "https://tootlepedal.wordpress.com/2026/11/28/another-poor-day-for-a-photographer/",
+      "summary": "Today’s guest picture comes from my sister Mary. She paid a brief visit to the London Museum which has just re-opened in new premises in the old Smithfield Market. Today started quite promisingly her…",
+      "publishedAt": "2026-11-28T21:49:23.000Z"
     }
   },
   "https://www.traingeek.ca/wp/": {

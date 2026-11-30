@@ -1277,13 +1277,13 @@
   },
   "https://blog.master.dev/": {
     "status": "success",
-    "lastPublished": "2026-11-27",
+    "lastPublished": "2026-11-30",
     "feedUrl": "https://blog.master.dev/feed/",
     "latestArticle": {
-      "title": "Button Sounds",
-      "url": "https://blog.master.dev/button-sounds/",
-      "summary": "Josh W. Comeau: A free collection of 50+ professionally-recorded multi-sampled clicks and toggles. Distributed as an NPM package with optional React bindings.",
-      "publishedAt": "2026-11-27T15:43:53.000Z"
+      "title": "Is Declaring Types for CSS Custom Properties with @property a Best Practice?",
+      "url": "https://blog.master.dev/is-declaring-types-for-css-custom-properties-with-property-a-best-practice/",
+      "summary": "Should registering custom properties with @property just be something you always do? Let's look at when it's actually required, what you get for it, and the foot guns that come along for the ride.",
+      "publishedAt": "2026-11-30T14:27:28.000Z"
     }
   },
   "https://blog.mollywhite.net/": {
@@ -1402,13 +1402,13 @@
   },
   "https://bogajourney.com/": {
     "status": "success",
-    "lastPublished": "2026-11-30",
+    "lastPublished": "2026-11-20",
     "feedUrl": "https://bogajourney.com/feed/",
     "latestArticle": {
-      "title": "Labuan Bajo",
-      "url": "https://bogajourney.com/2026/11/30/labuan-bajo-photo-gallery/",
-      "summary": "A collection of photographs from Labuan Bajo and Komodo National Park, Indonesia.",
-      "publishedAt": "2026-11-30T11:11:02.000Z"
+      "title": "The Airport and the Dreams I Carry",
+      "url": "https://bogajourney.com/2026/11/20/the-airport-and-the-dreams-i-carry/",
+      "summary": "I have always loved airports. It doesn’t really matter which airport I visit. Big or small, familiar or unfamiliar, I always feel excited whenever I arrive at one. There is something about airports t…",
+      "publishedAt": "2026-11-20T02:53:22.000Z"
     }
   },
   "https://bonniegjennings.wordpress.com/": {
@@ -1498,7 +1498,7 @@
     "latestArticle": {
       "title": "Exploring the Ministry of Magic: Combining Old and New LEGO Sets to Bring Scenes to Life",
       "url": "https://bricknerd.com/home/exploring-the-ministry-of-magic-combining-old-and-new-lego-sets-11-30-2026",
-      "summary": "What happens when two LEGO Ministries of Magic sets from different eras become one? Join us as we bring in its predecessor to expand the atrium, explore the offices, and make room for a little photog…",
+      "summary": "What happens when two LEGO Ministries of Magic sets from different eras become one? Join us as we bring in its predecessor to expand the atrium, explore the offices, and make room for the real photog…",
       "publishedAt": "2026-11-30T14:00:00.000Z"
     }
   },
@@ -1970,9 +1970,9 @@
     "lastPublished": "2026-11-30",
     "feedUrl": "https://cityxtra.co.uk/rss/CITYXTRA/full",
     "latestArticle": {
-      "url": "https://cityxtra.co.uk/CITYXTRA/match-coverage/match-officials-chris-kavanagh-to-referee-manchester-city-vs-leeds-united-premier-league",
-      "summary": "The Premier League have confirmed the team of match officials to oversee proceedings between Manchester City and Leeds United at the Etihad Stadium on Wednesday night.",
-      "publishedAt": "2026-11-30T12:15:28.000Z"
+      "url": "https://cityxtra.co.uk/CITYXTRA/features/gallery-alfie-haaland-jack-grealish-and-manchester-city-squad-react-to-controversial-arsenal-decisions",
+      "summary": "Manchester City players of the past and present have taken to social media to air their frustration with a number of hugely controversial decisions that somehow stopped them leaving the Emirates Stad…",
+      "publishedAt": "2026-11-30T14:15:15.000Z"
     }
   },
   "https://clancatlab.com/": {
@@ -2377,10 +2377,10 @@
     "lastPublished": "2026-11-30",
     "feedUrl": "https://cryptonews.mobile/feed.xml",
     "latestArticle": {
-      "title": "Forbes hall of shame includes three crypto figures among 11 entries",
-      "url": "https://cryptonews.mobile/brief/forbes-hall-of-shame-includes-three-crypto-figures-among-11-entries",
-      "summary": "Forbes has published a Hall of Shame naming 11 people, three of them former crypto executives. The crypto figures are Sam Bankman-Fried, Caroline Ellison and Do Kwon. Bankman-Fried and Ellison ran FT…",
-      "publishedAt": "2026-11-30T14:19:55.000Z"
+      "title": "Craig Wright says Bitcoin price must double every four years for miners",
+      "url": "https://cryptonews.mobile/brief/craig-wright-says-bitcoin-price-must-double-every-four-years-for-miners",
+      "summary": "Craig Wright said Bitcoin would need to roughly double in price every four years if transaction fees do not become a significant revenue source for miners. He said this would preserve miners' dollar-…",
+      "publishedAt": "2026-11-30T14:25:58.000Z"
     }
   },
   "https://css-tricks.com/": {
@@ -4274,9 +4274,9 @@
     "lastPublished": "2026-11-30",
     "feedUrl": "https://feed.itsfoss.com/",
     "latestArticle": {
-      "url": "https://feed.itsfoss.com/link/24361/17543502/linux-vme-user-driver-removal",
-      "summary": "Greg Kroah-Hartman says nobody uses vme_user, as he deleted it from Linux 7.4-rc5 because AI will not stop sending useless bug reports.",
-      "publishedAt": "2026-11-30T11:09:33.000Z"
+      "url": "https://feed.itsfoss.com/link/24361/17543588/virola-review",
+      "summary": "We ran Virola Server on the smallest DigitalOcean droplet and tested chat, task boards, user management and group video calls. Here's how it performed.",
+      "publishedAt": "2026-11-30T13:26:00.000Z"
     }
   },
   "https://itstartswithabirthstone.blogspot.com/": {
@@ -4655,13 +4655,13 @@
   },
   "https://judyhaiven.ca/": {
     "status": "success",
-    "lastPublished": "2026-11-25",
+    "lastPublished": "2026-11-30",
     "feedUrl": "https://judyhaiven.ca/feed/",
     "latestArticle": {
-      "title": "Hanukkah Contest",
-      "url": "https://judyhaiven.ca/2026/11/25/hanukkah-contest/",
-      "summary": "Step right this way. With Hanukkah around the corner, here is a way you can get a gift for you. The Contest If any Canadian Jew (or anyone else) walks into a synagogue and hears a Rabbi, a Cantor, a …",
-      "publishedAt": "2026-11-25T12:16:50.000Z"
+      "title": "‘None is Too Many’ All Over Again",
+      "url": "https://judyhaiven.ca/2026/11/30/none-is-too-many-all-over-again/",
+      "summary": "Remember the MS St Louis – the ocean liner that brought about 900 German-Jewish refugees from Nazi Germany to within a couple of days of the port of Halifax? In mid-June 1939 Canada’s prime minister …",
+      "publishedAt": "2026-11-30T14:37:04.000Z"
     }
   },
   "https://junkcarworth.com/": {
@@ -6155,13 +6155,13 @@
   },
   "https://mtlcityweblog.com/": {
     "status": "success",
-    "lastPublished": "2026-11-29",
+    "lastPublished": "2026-11-30",
     "feedUrl": "https://mtlcityweblog.com/feed/",
     "latestArticle": {
-      "title": "Outremont borough mayor quits Ensemble",
-      "url": "https://mtlcityweblog.com/2026/11/29/outremont-borough-mayor-quits-ensemble/",
-      "summary": "Outremont borough mayor Caroline Braun has announced she’s left Ensemble over SMF’s tax hike. La Presse emphasizes that this is the second borough mayor to abandon Ensemble recently.",
-      "publishedAt": "2026-11-29T23:53:04.000Z"
+      "title": "A look at the byelection in Rosemont",
+      "url": "https://mtlcityweblog.com/2026/11/30/a-look-at-the-byelection-in-rosemont/",
+      "summary": "Le Devoir looks at the federal byelection campaign in Rosemont, in which all three of the main candidates emphasize how they’re lefty like Alexandre Boulerice. The vote is December 7.",
+      "publishedAt": "2026-11-30T14:45:18.000Z"
     }
   },
   "https://mumofboysadventures.wordpress.com/": {
@@ -6271,10 +6271,10 @@
     "lastPublished": "2026-11-30",
     "feedUrl": "https://mymindmappings.com/feed/",
     "latestArticle": {
-      "title": "Six Sentence Story — A Full Plate",
-      "url": "https://mymindmappings.com/2026/11/30/six-sentence-story-a-full-plate/",
-      "summary": "Written for the Sunday Six Sentence Story prompt from Denise at Girlie on the Edge, where the prompt word is “plate.” Please leave me aloneI’ve got a lot on my plateI’ve got places to beI have people…",
-      "publishedAt": "2026-11-30T11:15:00.000Z"
+      "title": "Share Your World — 11/30/2026",
+      "url": "https://mymindmappings.com/2026/11/30/share-your-world-11-30-2026/",
+      "summary": "Di, at Pensitivity101, is once again our host for Share Your World. Here is what Di wants to know: 1. What is the worst decision you’ve ever made, or perhaps a very bad one? I don’t know if this was……",
+      "publishedAt": "2026-11-30T14:27:00.000Z"
     }
   },
   "https://mysidewaysview.com/": {
@@ -7029,13 +7029,13 @@
   },
   "https://philh52.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-11-29",
+    "lastPublished": "2026-11-30",
     "feedUrl": "https://philh52.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Palomar Tango – Chapter 6",
-      "url": "https://philh52.wordpress.com/2026/11/29/palomar-tango-chapter-6/",
-      "summary": "Hartwell set his empty plate on the serving tray and the other two followed suit. Diane loaded up the serving tray on one arm, collapsed the stand, walked toward the kitchen. “Drink?” Marie pushed he…",
-      "publishedAt": "2026-11-29T14:19:11.000Z"
+      "title": "Palomar Tango – Chapter 7",
+      "url": "https://philh52.wordpress.com/2026/11/30/palomar-tango-chapter-7/",
+      "summary": "Jimi’s continued – From Marie “I dunno. All I know is I could whop her one myself for doin’ what she’s doin’.” “Diane?” “I don’t see Twyla making the call for the girls any more than finding someone …",
+      "publishedAt": "2026-11-30T14:27:56.000Z"
     }
   },
   "https://philsworkbench.blogspot.com/": {
@@ -7217,10 +7217,10 @@
     "lastPublished": "2026-11-30",
     "feedUrl": "https://pohortai.com.ua/feed/",
     "latestArticle": {
-      "title": "Галерея в готелі, що слугує укриттям, знову прийматиме виставки",
-      "url": "https://pohortai.com.ua/statti/halereya-v-hoteli-shto-sluhuye-ukryttyam-znovu-pryymatyme-vystavky/",
-      "summary": "Bursa Gallery у Києві повертається до виставок 5 грудня: першою буде сольна виставка Кріс Войтків у приміщенні, що слугує укриттям.",
-      "publishedAt": "2026-11-30T09:35:14.000Z"
+      "title": "Видавці, маркетплейси й держава сядуть за один онлайн-стіл говорити про піратські книжки",
+      "url": "https://pohortai.com.ua/statti/vydavtsi-marketpleysy-y-derzhava-syaduty-za-odyn-onlayn-stil-hovoryty-pro-piratsyki-knyzhky/",
+      "summary": "Український інститут книги 1 грудня 2026 року о 16:00 проведе безкоштовну онлайн-дискусію про протидію книжковому піратству.",
+      "publishedAt": "2026-11-30T14:40:18.000Z"
     }
   },
   "https://pointersandhooksyt.wordpress.com/": {
@@ -7330,10 +7330,10 @@
     "lastPublished": "2026-11-30",
     "feedUrl": "https://projectswordtoys.blogspot.com/feeds/posts/default",
     "latestArticle": {
-      "title": "Move your Jagger",
-      "url": "https://projectswordtoys.blogspot.com/2026/11/move-your-jagger.html",
-      "summary": "Being a huge Bruce Lee films fan I wuz fascinated to see an actor I've seen in Game of Death pop up in White Christmas, 1954! Dean Jagger. Now I'm pretty sure I haven't seen White Christmas before, s…",
-      "publishedAt": "2026-11-30T12:35:00.000Z"
+      "title": "It's Just Not Cricket",
+      "url": "https://projectswordtoys.blogspot.com/2026/11/its-just-not-cricket.html",
+      "summary": "I saw this recently*, a white Cricket similar to the purple one in the SpaceX range. I know there's of a couple of these in readers' collections, but for me it's still very unusual. The front top is …",
+      "publishedAt": "2026-11-30T14:23:20.989Z"
     }
   },
   "https://publicclockthis.blogspot.com/": {
@@ -8593,10 +8593,10 @@
     "lastPublished": "2026-11-30",
     "feedUrl": "https://sluggerotoole.com/feed/",
     "latestArticle": {
-      "title": "Fine Gael starts to plan for unity in a way Sinn Féin never has…",
-      "url": "https://sluggerotoole.com/2026/11/30/fine-gael-starts-to-plan-for-unity-in-a-way-sinn-fein-never-has/",
-      "summary": "There is a real irony in the fact that the first party on this island to have put forward a careful, costed projected outline for moving towards Irish unity is Fine Gael, the Southern party tradition…",
-      "publishedAt": "2026-11-30T11:37:42.000Z"
+      "title": "The BBC is facing crisis. Who will speak up for it?  Does anybody care?",
+      "url": "https://sluggerotoole.com/2026/11/30/the-bbc-is-facing-crisis-who-will-speak-up-for-it-does-anybody-care/",
+      "summary": "The BBC is heading for a car crash. Daming it as a “Netflix tax” The Times reports a leak that.. The BBC licence fee could be cut to £150 per year in 2028 if a proposed Netflix tax is introduced, a r…",
+      "publishedAt": "2026-11-30T14:24:25.000Z"
     }
   },
   "https://smallmariofindings.tumblr.com/": {
@@ -10668,13 +10668,13 @@
   },
   "https://writingwrongs.blog/": {
     "status": "success",
-    "lastPublished": "2026-11-29",
+    "lastPublished": "2026-11-30",
     "feedUrl": "https://writingwrongs.blog/feed/",
     "latestArticle": {
-      "title": "30 Days of Bookish Gratitude: It’s a Miracle",
-      "url": "https://writingwrongs.blog/2026/11/29/30-days-of-bookish-gratitude-its-a-miracle/",
-      "summary": "And not just any miracle, but The Marigold Miracle. Way back on Day One, in addition to posting every day during November, I also wanted to finish revising The Marigold Miracle. And, ta-da! I have. I…",
-      "publishedAt": "2026-11-29T14:30:00.000Z"
+      "title": "30 Days of Bookish Gratitude: That’s a Wrap!",
+      "url": "https://writingwrongs.blog/2026/11/30/30-days-of-bookish-gratitude-thats-a-wrap/",
+      "summary": "It’s Day Thirty and … that’s a wrap! I suppose it’s a bit meta to be grateful for a gratitude challenge, but I am. Not only has it been a while since I’ve blogged for thirty days in a row, but I did …",
+      "publishedAt": "2026-11-30T14:30:00.000Z"
     }
   },
   "https://wrongquestions.blogspot.com/": {
@@ -10891,10 +10891,10 @@
     "lastPublished": "2026-11-30",
     "feedUrl": "https://www.brickfanatics.com/feed",
     "latestArticle": {
-      "title": "Final Cyber Monday discounts on eight retiring LEGO sets up to 40% off today",
-      "url": "https://www.brickfanatics.com/best-lego-black-friday-offers-remain-cyber-monday",
-      "summary": "The LEGO Black Friday sales are almost over",
-      "publishedAt": "2026-11-30T12:57:55.000Z"
+      "title": "LEGO Godzilla qualifies for the most gifts on Cyber Monday – four free sets",
+      "url": "https://www.brickfanatics.com/grab-four-gifts-with-lego-godzilla-cyber-monday",
+      "summary": "Patience is being rewarded",
+      "publishedAt": "2026-11-30T14:19:33.000Z"
     }
   },
   "https://www.brothers-brick.com/": {
@@ -10910,24 +10910,24 @@
   },
   "https://www.browserutils.dev/": {
     "status": "success",
-    "lastPublished": "2026-11-23",
+    "lastPublished": "2026-11-30",
     "feedUrl": "https://www.browserutils.dev/rss.xml",
     "latestArticle": {
-      "title": "Web Fonts: Loading, Performance, and Best Practices",
-      "url": "https://www.browserutils.dev/blog/web-fonts-guide/",
-      "summary": "Learn how to load web fonts efficiently with font-display, preloading, subsetting, and variable fonts. Avoid FOUT and FOIT while keeping your site fast.",
-      "publishedAt": "2026-11-23T00:00:00.000Z"
+      "title": "REST API Design: Conventions and Best Practices",
+      "url": "https://www.browserutils.dev/blog/rest-api-conventions/",
+      "summary": "Learn REST API design conventions including resource naming, HTTP methods, status codes, pagination, filtering, versioning, and error handling best practices.",
+      "publishedAt": "2026-11-30T00:00:00.000Z"
     }
   },
   "https://www.browserutils.dev/blog": {
     "status": "success",
-    "lastPublished": "2026-11-23",
+    "lastPublished": "2026-11-30",
     "feedUrl": "https://www.browserutils.dev/rss.xml",
     "latestArticle": {
-      "title": "Web Fonts: Loading, Performance, and Best Practices",
-      "url": "https://www.browserutils.dev/blog/web-fonts-guide/",
-      "summary": "Learn how to load web fonts efficiently with font-display, preloading, subsetting, and variable fonts. Avoid FOUT and FOIT while keeping your site fast.",
-      "publishedAt": "2026-11-23T00:00:00.000Z"
+      "title": "REST API Design: Conventions and Best Practices",
+      "url": "https://www.browserutils.dev/blog/rest-api-conventions/",
+      "summary": "Learn REST API design conventions including resource naming, HTTP methods, status codes, pagination, filtering, versioning, and error handling best practices.",
+      "publishedAt": "2026-11-30T00:00:00.000Z"
     }
   },
   "https://www.buttercupfestival.com/": {
@@ -11020,13 +11020,13 @@
   },
   "https://www.creepypasta.com/": {
     "status": "success",
-    "lastPublished": "2026-11-29",
+    "lastPublished": "2026-11-30",
     "feedUrl": "https://www.creepypasta.com/feed/",
     "latestArticle": {
-      "title": "5 Real-Life Video Chat Encounters That Turned Into Nightmares",
-      "url": "https://www.creepypasta.com/real-life-video-chat-encounters-that-turned-into-nightmares/",
-      "summary": "There’s nothing new or exciting about using video chats these days. Most of us use them almost every day to communicate with friends, attend online meetings, or get to know new people. But imagine yo…",
-      "publishedAt": "2026-11-29T14:55:32.000Z"
+      "title": "888 AMMA ROAD",
+      "url": "https://www.creepypasta.com/888-amma-road/",
+      "summary": "Sadie stares intently at Theo. It’s well past 10 PM, he’s still on his computer, and she’s getting antsy. Theo can feel the sweet little chocolate colored eyes locked on to the back of his head. The …",
+      "publishedAt": "2026-11-30T14:30:00.000Z"
     }
   },
   "https://www.dailycartoonist.com/": {
@@ -11333,13 +11333,13 @@
   },
   "https://www.horrorsociety.com/": {
     "status": "success",
-    "lastPublished": "2026-11-25",
+    "lastPublished": "2026-11-30",
     "feedUrl": "https://www.horrorsociety.com/feed/",
     "latestArticle": {
-      "title": "Horror Thriller THE TWISTED BRANCH by Fiona Southworth Now Available on Amazon",
-      "url": "https://www.horrorsociety.com/2026/11/25/horror-thriller-the-twisted-branch-by-fiona-southworth-now-available-on-amazon/",
-      "summary": "Likened to “The Monkey’s Paw” meets “The Twilight Zone,” the first installment in a chilling new series explores the terrifying consequences of getting exactly what you ask for. What would you do if …",
-      "publishedAt": "2026-11-25T21:59:41.000Z"
+      "title": "Dead Media (Review)",
+      "url": "https://www.horrorsociety.com/2026/11/30/dead-media-review/",
+      "summary": "My annual October horror binge got a little out of hand this year. I added several movies to my watch list that I was curious to see but I also had several dozen I needed to watch for review that was…",
+      "publishedAt": "2026-11-30T13:55:33.000Z"
     }
   },
   "https://www.ianbicking.org/": {
@@ -11893,12 +11893,12 @@
   },
   "https://www.rascal.news/": {
     "status": "success",
-    "lastPublished": "2026-11-27",
+    "lastPublished": "2026-11-30",
     "feedUrl": "https://www.rascal.news/rss/",
     "latestArticle": {
-      "url": "https://www.rascal.news/blades-68-drags-doskvol-kicking-and-screaming-into-the-light/",
-      "summary": "A different blade for a different play culture.",
-      "publishedAt": "2026-11-27T14:06:17.000Z"
+      "url": "https://www.rascal.news/reading-club-stars-without-number/",
+      "summary": "Roll 1d100 for subtitle.",
+      "publishedAt": "2026-11-30T14:30:00.000Z"
     }
   },
   "https://www.retrogarden.co.uk/": {
@@ -12636,13 +12636,13 @@
   },
   "https://yugenologyblog.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-11-29",
+    "lastPublished": "2026-11-30",
     "feedUrl": "https://yugenologyblog.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Wrong plan, wrong partner",
-      "url": "https://yugenologyblog.wordpress.com/2026/11/29/wrong-plan-wrong-partner/",
-      "summary": "“Star Light Star Bright First Star I see tonight I wish I may I wish I might Have this wish I wish tonight…” If but that I could I would Give to each all that they ask To widen the smiles And shrink …",
-      "publishedAt": "2026-11-29T13:46:51.000Z"
+      "title": "Life-long Learning",
+      "url": "https://yugenologyblog.wordpress.com/2026/11/30/life-long-learning/",
+      "summary": "When I was younger The answers all mattered And finding them led to the light Each question was asked Each answer was found And some actually made sense But when questions have answers Sometimes we a…",
+      "publishedAt": "2026-11-30T14:38:11.000Z"
     }
   },
   "https://zacharyzollman.com/": {

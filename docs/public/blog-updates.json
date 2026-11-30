@@ -211,7 +211,7 @@
     }
   },
   "https://70sscifiart.tumblr.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-29",
     "feedUrl": "https://70sscifiart.tumblr.com/rss",
     "latestArticle": {
@@ -469,7 +469,7 @@
     }
   },
   "https://alishawhittam.com/blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://alishawhittam.com/index.xml"
   },
   "https://alisonwilder.com/blog/": {
@@ -1899,9 +1899,9 @@
     }
   },
   "https://chrislt.nz/": {
-    "status": "unknown",
+    "status": "success",
     "lastPublished": "2026-11-27",
-    "feedUrl": "https://chrislt.nz/myhost-verify?r=%2findex%2exml%3f",
+    "feedUrl": "https://chrislt.nz/feed/",
     "latestArticle": {
       "title": "Between a rock and a hard place",
       "url": "https://chrislt.nz/between-a-rock-and-a-hard-place/",
@@ -2924,7 +2924,7 @@
     "status": "unavailable"
   },
   "https://ejesim.com/blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://ejesim.com/index.xml"
   },
   "https://eklausmeier.goip.de/": {
@@ -3440,7 +3440,7 @@
     }
   },
   "https://gifcities.org/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://gifcities.org/index.xml"
   },
   "https://gildedbearediting.wordpress.com/": {
@@ -3771,7 +3771,7 @@
     }
   },
   "https://handeaux.tumblr.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-24",
     "feedUrl": "https://handeaux.tumblr.com/rss",
     "latestArticle": {
@@ -5285,7 +5285,7 @@
   },
   "https://livelaugh.blog/": {
     "status": "success",
-    "lastPublished": "2026-11-22",
+    "lastPublished": "2026-11-29",
     "feedUrl": "https://livelaugh.blog/rss.xml"
   },
   "https://livenowherenow.com/en": {
@@ -5515,7 +5515,7 @@
     "feedUrl": "https://maisonkojira.com/"
   },
   "https://makeupandbeautyblog.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-01-19",
     "feedUrl": "https://makeupandbeautyblog.com/feed/",
     "latestArticle": {
@@ -6089,7 +6089,7 @@
     }
   },
   "https://moviesoftheeighties.substack.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-11-29",
     "feedUrl": "https://moviesoftheeighties.substack.com/feed",
     "latestArticle": {
@@ -6413,13 +6413,13 @@
   },
   "https://netzhi.com/": {
     "status": "success",
-    "lastPublished": "2026-11-29",
+    "lastPublished": "2026-11-30",
     "feedUrl": "https://netzhi.com/feed/",
     "latestArticle": {
-      "title": "泰国 TDAC 家人怎么一起填？逐人登记，再保存凭证",
-      "url": "https://netzhi.com/thailand-tdac-family-submit-save-document/",
-      "summary": "泰国 TDAC 可由一人给家人代填，但每位旅客包括儿童、婴儿都要登记，每批最多 10 条；只有相同旅程和住宿才可复用。提交后保存系统文档，按设备条件选择电子出示或打印，没收到邮件则向入境检查点人员说明。",
-      "publishedAt": "2026-11-29T09:32:00.000Z"
+      "title": "Windows 内存占用高，进程相加为何对不上？",
+      "url": "https://netzhi.com/windows-task-manager-memory-total-processes/",
+      "summary": "Windows 任务管理器的进程内存相加，不等于整机物理内存用量。先区分工作集、私有工作集与提交量，核对可用内存和提交上限，再用同一操作观察应用或内存池的变化，避免把缓存、压缩和系统分配重复计算。",
+      "publishedAt": "2026-11-30T02:58:00.000Z"
     }
   },
   "https://neuraljazz.blog/": {
@@ -6897,7 +6897,7 @@
     }
   },
   "https://paul.totterman.name/": {
-    "status": "unknown",
+    "status": "success",
     "lastPublished": "2026-10-12",
     "feedUrl": "https://paul.totterman.name/index.xml",
     "latestArticle": {
@@ -7278,7 +7278,7 @@
     }
   },
   "https://pr3p.co.uk/pr3p-blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://pr3p.co.uk/index.xml"
   },
   "https://preppersonly.co.uk/survival-blog": {
@@ -8736,7 +8736,7 @@
     "status": "unavailable"
   },
   "https://startprepping.co.uk/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://startprepping.co.uk/index.xml"
   },
   "https://steffordiii.wordpress.com/": {
@@ -11155,13 +11155,13 @@
   },
   "https://www.everydaycommentary.com/": {
     "status": "success",
-    "lastPublished": "2026-11-23",
+    "lastPublished": "2026-11-30",
     "feedUrl": "https://www.everydaycommentary.com/www.everydaycommentary.com?format=rss",
     "latestArticle": {
-      "title": "Vosteed Vombat Review",
-      "url": "https://www.everydaycommentary.com/www.everydaycommentary.com/2026/11/8/vosteed-vombat-review",
-      "summary": "Note : This review, as with all content I write on this site, is my opinion. It does not reflect the opinion of others, including the American Knife and Tool Institute (AKTI), the cutlery trade group…",
-      "publishedAt": "2026-11-23T00:36:14.000Z"
+      "title": "Civivi Knife or Power Ranger Villain?",
+      "url": "https://www.everydaycommentary.com/www.everydaycommentary.com/2026/11/24/civivi-knife-or-power-ranger-villain",
+      "summary": "Here is how this game works: I am going to give you a name and then you need to determine if it is: a) a knife in the Civivi line up; or b) a Power Rangers Villain. We are all familiar with the Eleme…",
+      "publishedAt": "2026-11-30T02:48:09.000Z"
     }
   },
   "https://www.feelgoodinfinity.com/": {
@@ -11644,7 +11644,7 @@
   "https://www.neatorama.com/": {
     "status": "unknown",
     "lastPublished": "2026-10-25",
-    "feedUrl": "https://www.neatorama.com/feed.xml",
+    "feedUrl": "https://www.neatorama.com/feed/",
     "latestArticle": {
       "title": "The Other Pictures of Dorothea Lange's Migrant Mother",
       "url": "https://www.neatorama.com/2026/10/25/The-Other-Pictures-of-Dorothea-Langes-Migrant-Mother/",
@@ -12657,7 +12657,7 @@
     }
   },
   "https://zatrzymajhazard.pl/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-09-07",
     "feedUrl": "https://zatrzymajhazard.pl/feed/",
     "latestArticle": {
@@ -12690,7 +12690,7 @@
     }
   },
   "https://ziemie-odzyskane.pl/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-10-04",
     "feedUrl": "https://ziemie-odzyskane.pl/feed/",
     "latestArticle": {

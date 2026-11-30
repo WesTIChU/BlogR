@@ -1071,13 +1071,13 @@
   },
   "https://jamesg.blog/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T10:44:31.327Z",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://granary.io/url?input=html&output=atom&url=https://jamesg.blog/longform-feed/",
     "latestArticle": {
-      "title": "growing",
-      "url": "https://jamesg.blog/2026/11/30/growing",
-      "summary": "Years of growth, same place — Changing with passing seasons. Reaching ever far.",
+      "title": "Web experiences and the physical world",
+      "url": "https://jamesg.blog/2026/11/30/web-experiences-and-the-physical-world",
+      "summary": "As I write, I am sitting at my desk. I have an ergonomic keyboard and a vertical mouse in front of me. I have a mat underneath both. I have a cup of tea next to me, as I so often do. It is half-full.…",
       "publishedAt": "2026-11-30T00:00:00.000Z"
     }
   },
@@ -1970,14 +1970,14 @@
     }
   },
   "https://www.smashingmagazine.com/": {
-    "lastPublished": "2026-11-17",
-    "lastChecked": "2026-11-17T15:44:31.048Z",
+    "lastPublished": "2026-11-30",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://www.smashingmagazine.com/feed/",
     "latestArticle": {
-      "url": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
-      "summary": "Roll up your sleeves! Meet shiny new [AI 2027 Conference](https://smashingconf.com/ai-2027-conference), a friendly online conference on AI-ready design systems, AI + Figma and AI design patterns. Wha…",
-      "publishedAt": "2026-11-17T12:00:00.000Z"
+      "url": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+      "summary": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you co…",
+      "publishedAt": "2026-11-30T10:00:00.000Z"
     }
   },
   "https://kryogenix.org/": {
@@ -2890,14 +2890,14 @@
   },
   "https://readceltic.com/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T13:44:29.746Z",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://readceltic.com/feed/",
     "latestArticle": {
-      "title": "Bobby Madden gave five reasons why Celtic should have had a penalty at Tynecastle – so what more did Nick Walsh need?",
-      "url": "https://readceltic.com/2026/11/30/madden-five-reasons-walsh-penalty-honest-mistakes/",
-      "summary": "Apparently, we weren’t the only ones who thought Nick Walsh got it badly wrong at Tynecastle yesterday. But The post Bobby Madden gave five reasons why Celtic should have had a penalty at Tynecastle …",
-      "publishedAt": "2026-11-30T12:52:56.000Z"
+      "title": "Tounekti could be heading for the Celtic exit door as January interest emerges",
+      "url": "https://readceltic.com/2026/11/30/tounekti-could-be-heading-for-the-celtic-exit-door-as-january-interest-emerges/",
+      "summary": "Celtic could already be preparing for life without Sebastian Tounekti, with Middlesbrough, Bristol City and Hamburg reportedly circling The post Tounekti could be heading for the Celtic exit door as …",
+      "publishedAt": "2026-11-30T14:07:23.000Z"
     }
   },
   "https://thecelticstar.com/": {
@@ -3013,14 +3013,14 @@
   },
   "https://www.timeextension.com/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T13:44:29.746Z",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://www.timeextension.com/feeds/latest",
     "latestArticle": {
-      "title": "New Analogue 3D Update Introduces Advanced Overclock Feature and Improved 32-Bit Colour Processing",
-      "url": "https://www.timeextension.com/#article-209780",
-      "summary": "(Plus Daikatana is 72% radder). Developer Analogue has released an update for its popular platform, Analogue 3D . The 3DOS 1.7.0 update brings a selection of powerful new processes to the sleek, FPGA…",
-      "publishedAt": "2026-11-30T13:00:00.000Z"
+      "title": "Chaotic 'n' Cutesy 'Puzzle Shooter' XeGrader Plus is now available on Nintendo Switch",
+      "url": "https://www.timeextension.com/#article-209783",
+      "summary": "Get your Pew-Pew On. XeGrader Plus , fresh from causing merry mayhem on Steam earlier this year, is now available to download on Nintendo Switch, bringing its wild shmup action and infectiously fun v…",
+      "publishedAt": "2026-11-30T14:00:00.000Z"
     }
   },
   "https://www.arcadeattack.co.uk/": {
@@ -3133,26 +3133,26 @@
   },
   "https://lwn.net/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T13:44:29.746Z",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://lwn.net/headlines/rss",
     "latestArticle": {
-      "title": "openSUSE 2026 board election results",
-      "url": "https://lwn.net/Articles/1110329/",
-      "summary": "The openSUSE Project has announced the results of its recent board election. There were five candidates for three open seats; the winners are Ihno Krumreich, Jeff Mahoney, and Martin Pluskal. 548 mem…",
-      "publishedAt": "2026-11-30T13:30:24.000Z"
+      "title": "Three stable kernels for Monday",
+      "url": "https://lwn.net/Articles/1109665/",
+      "summary": "Greg Kroah-Hartman has released the 7.3.7 , 6.18.66 , and 6.12.120 stable kernels. Each has more than 800 patches throughout the tree; users are advised to upgrade.",
+      "publishedAt": "2026-11-30T13:59:27.000Z"
     }
   },
   "https://www.disneytouristblog.com/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T13:44:29.746Z",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://www.disneytouristblog.com/feed/",
     "latestArticle": {
-      "title": "Top 100 Cyber Monday 2026 Disney Deals",
-      "url": "https://www.disneytouristblog.com/top-100-cyber-monday-2026-disney-deals/",
-      "summary": "It’s finally Cyber Monday 2026, the biggest shopping day of the year for internet bargain hunters. There are great Disney deals on LEGOs, games, toys, books, travel tools, tech gadgets, and more! Thi…",
-      "publishedAt": "2026-11-30T13:12:14.000Z"
+      "title": "New Rules Disney World Needs to Enforce for Guests",
+      "url": "https://www.disneytouristblog.com/new-rules-disney-world-needs-to-enforce-for-guests/",
+      "summary": "If there’s one thing that Walt Disney World needs, it’s even more rules, restrictions, policies and protocol! I know that’s exactly what every fan reading this headline was thinking, especially after…",
+      "publishedAt": "2026-11-30T14:16:40.000Z"
     }
   },
   "https://thehappiestblogonearth.com/": {
@@ -3515,15 +3515,15 @@
     }
   },
   "https://bricknerd.com/": {
-    "lastPublished": "2026-11-26",
-    "lastChecked": "2026-11-26T11:44:27.935Z",
+    "lastPublished": "2026-11-30",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://bricknerd.com/home?format=rss",
     "latestArticle": {
-      "title": "Miniland on Parade: Recreating LEGO’s Thanksgiving Floats",
-      "url": "https://bricknerd.com/home/miniland-on-parade-recreating-legos-thanksgiving-floats-11-26-26",
-      "summary": "LEGO has been part of the Thanksgiving Day Parade since 1967. Master Model Builder Daniel Zimmerman explores that history and shares how the LEGOLAND New York team recreated four floats for Miniland.",
-      "publishedAt": "2026-11-26T11:00:00.000Z"
+      "title": "Exploring the Ministry of Magic: Combining Old and New LEGO Sets to Bring Scenes to Life",
+      "url": "https://bricknerd.com/home/exploring-the-ministry-of-magic-combining-old-and-new-lego-sets-11-30-2026",
+      "summary": "What happens when two LEGO Ministries of Magic sets from different eras become one? Join us as we bring in its predecessor to expand the atrium, explore the offices, and make room for a little photog…",
+      "publishedAt": "2026-11-30T14:00:00.000Z"
     }
   },
   "https://www.brothers-brick.com/": {
@@ -3665,15 +3665,15 @@
     }
   },
   "https://www.penaddict.com/": {
-    "lastPublished": "2026-11-29",
-    "lastChecked": "2026-11-29T18:44:31.749Z",
+    "lastPublished": "2026-11-30",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://www.penaddict.com/blog?format=rss",
     "latestArticle": {
-      "title": "Misfill, Lesson from Japan Edition",
-      "url": "https://www.penaddict.com/blog/2026/11/29/misfill-lesson-from-japan-edition",
-      "summary": "Each week in Refill, the Pen Addict Members newsletter , I publish Ink Links as part of the additional content you receive for being a member. And each week, after 10 to 15 links, plus my added comme…",
-      "publishedAt": "2026-11-29T18:00:00.000Z"
+      "title": "Retro 51 Cosmic Swirl Pink & Orange Rollerball Pen Review",
+      "url": "https://www.penaddict.com/blog/2026/11/30/retro-51-cosmic-swirl-pink-amp-orange-rollerball-pen-review",
+      "summary": "A funny thing happened on the way to the fruit stand: I bought a lava lamp. True story, but the fruit stand in this case is the Retro 51 Tornado Fruit Series Banana Rollerball , which is one of the b…",
+      "publishedAt": "2026-11-30T14:00:00.000Z"
     }
   },
   "https://timmcmahon.com.au/": {
@@ -4505,15 +4505,15 @@
     }
   },
   "https://cabbieblog.com/": {
-    "lastPublished": "2026-11-29",
-    "lastChecked": "2026-11-29T14:44:28.756Z",
+    "lastPublished": "2026-11-30",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://cabbieblog.com/feed/",
     "latestArticle": {
-      "title": "London Trivia: The Thunderer goes full steam ahead",
-      "url": "https://cabbieblog.com/2026/11/29/london-trivia-the-thunderer-goes-full-steam-ahead-2/",
-      "summary": "Weekly nuggets of triviality posted every Sunday each with a short essay relating to the day in question along with 10 other pieces of useless information, read weekly or dip in and out",
-      "publishedAt": "2026-11-29T13:50:41.000Z"
+      "title": "London in Quotations: Thomas de Quincey",
+      "url": "https://cabbieblog.com/2026/11/30/london-in-quotations-thomas-de-quincey-2/",
+      "summary": "A bad day in London is still better than a good day anywhere else - Anon",
+      "publishedAt": "2026-11-30T13:50:00.000Z"
     }
   },
   "https://diamondgeezer.blogspot.com/": {
@@ -4655,15 +4655,15 @@
     }
   },
   "https://pantsaflame.blogspot.com/": {
-    "lastPublished": "2026-11-13",
-    "lastChecked": "2026-11-13T19:44:29.330Z",
+    "lastPublished": "2026-11-30",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://pantsaflame.blogspot.com/feeds/posts/default",
     "latestArticle": {
-      "title": "Friday Update: Sentencing, etc.",
-      "url": "https://pantsaflame.blogspot.com/2026/11/friday-update-sentencing-etc.html",
-      "summary": "Bill had two court dates this week; one yesterday, and one today. The purpose of yesterday's court date was for Bill to officially choose whether he'd like his (5*) new charges to be tried in the Ont…",
-      "publishedAt": "2026-11-13T19:19:07.733Z"
+      "title": "Monday Update: Pre-Trial Hearing, Etc.",
+      "url": "https://pantsaflame.blogspot.com/2026/11/monday-update-pre-trial-hearing-etc.html",
+      "summary": "It's November 30, which means Bill is back in court today, in a pre-trial appearance for his five new charges (1x Obstruction of Justice, 2x Failure to Comply, 2x Failure to Attend Court). I have no …",
+      "publishedAt": "2026-11-30T14:06:02.021Z"
     }
   },
   "https://scholars-stage.org/": {
@@ -5168,15 +5168,15 @@
     "feedUrl": "https://www.madornomad.com/index.xml"
   },
   "https://flamingpablum.com/": {
-    "lastPublished": "2026-11-18",
-    "lastChecked": "2026-11-24T14:44:34.042Z",
+    "lastPublished": "2026-11-30",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://flamingpablum.com/feed/",
     "latestArticle": {
-      "title": "Ducking Out to Dublin",
-      "url": "https://flamingpablum.com/2026/11/ducking-out-to-dublin/",
-      "summary": "Hey, all. It’s that time of year, again, wherein the end-of-year frenzy at my office works itself into a bloodthirsty fever pitch, so please excuse my absence for the rest of this week as I try to na…",
-      "publishedAt": "2026-11-18T17:01:20.000Z"
+      "title": "Back from Dublin",
+      "url": "https://flamingpablum.com/2026/11/back-from-dublin/",
+      "summary": "Hey there, all. I am indeed back in NYC after a lovely week in Ireland’s capital city, spending time with my family. We fully availed ourselves to the art, the history, the culture, the nightlife and…",
+      "publishedAt": "2026-11-30T13:50:40.000Z"
     }
   },
   "https://kylekukshtel.com/": {
@@ -5428,15 +5428,15 @@
     }
   },
   "https://digitalflapjack.com/blog/": {
-    "lastPublished": "2026-11-23",
-    "lastChecked": "2026-11-23T14:44:29.526Z",
+    "lastPublished": "2026-11-30",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://digitalflapjack.com/index.xml",
     "latestArticle": {
-      "title": "Weeknotes: 23rd November 2026",
-      "url": "https://digitalflapjack.com/weeknotes/2026-11-23/",
-      "summary": "Icelandic challenges I mentioned at the end of last week's weeknotes that for fun I'd build a habitat map of Iceland, and that off the bat it was a little obviously wrong, with glaciers appearing con…",
-      "publishedAt": "2026-11-23T09:00:00.000Z"
+      "title": "Weeknotes: 30th November 2026",
+      "url": "https://digitalflapjack.com/weeknotes/2026-11-30/",
+      "summary": "Watching the boats (and occasional SAR plane) I've been down with a cold that has reduced my reasoning ability, so for the last few days I switched to doing something that required low thought proces…",
+      "publishedAt": "2026-11-30T09:00:00.000Z"
     }
   },
   "https://googlemapsmania.blogspot.com/": {
@@ -5909,27 +5909,27 @@
     }
   },
   "https://www.theimpulsivebuy.com/wordpress/": {
-    "lastPublished": "2026-11-27",
-    "lastChecked": "2026-11-27T20:44:29.782Z",
+    "lastPublished": "2026-11-30",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://www.theimpulsivebuy.com/wordpress/feed/",
     "latestArticle": {
-      "title": "NOT FOOD: Hershey’s Kisses, Tootsie Pops, and Junior Mints Jumbo Erasers",
-      "url": "https://www.theimpulsivebuy.com/wordpress/2026/11/27/not-food-hersheys-kisses-tootsie-pops-and-junior-mints-jumbo-erasers/",
-      "summary": "I don’t even want to take a guess at how many licks it’ll take to get to the center of a Tootsie Roll Tootsie Pop Jumbo Eraser. (Spotted by Robbie at Dollar Tree.) If you spotted something new, send …",
-      "publishedAt": "2026-11-27T20:00:00.000Z"
+      "title": "New Seasonal Gifts and Snacks Spotted — November 30, 2026",
+      "url": "https://www.theimpulsivebuy.com/wordpress/2026/11/30/new-seasonal-gifts-and-snacks-spotted-november-30-2026/",
+      "summary": "Here are some interesting new products found on store shelves by your fellow readers. If you’ve tried any of them, share your thoughts in the comments. Spotted something new? Send your photos to thei…",
+      "publishedAt": "2026-11-30T14:00:00.000Z"
     }
   },
   "https://www.cakewrecks.com/": {
-    "lastPublished": "2026-11-29",
-    "lastChecked": "2026-11-29T14:44:28.756Z",
+    "lastPublished": "2026-11-30",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://www.cakewrecks.com/home?format=rss",
     "latestArticle": {
-      "title": "Sunday Sweets GOES SHOPPING!",
-      "url": "https://www.cakewrecks.com/home/sunday-sweets-goes-shopping-2026",
-      "summary": "With everyone in a shopping frenzy this weekend, I figured hey, why not make it a FEEDING frenzy... of shopping! Only, you know, in cake. (This, uh, sounded better in my head.) So, let's say you're s…",
-      "publishedAt": "2026-11-29T14:00:00.000Z"
+      "title": "My New Favorite Thing Ever: STICK A STICK IN IT",
+      "url": "https://www.cakewrecks.com/home/my-new-favorite-thing-ever-stick-a-stick-in-it-2026",
+      "summary": "Ahh, black and white weddings. So classic. So chic. Why, just look at this beribboned beauty here: LOOK AT IT. That's what the bride wanted. This is what the bride got: CLASSIC. And how about this li…",
+      "publishedAt": "2026-11-30T14:00:00.000Z"
     }
   },
   "https://itstartswithabirthstone.blogspot.com/": {
@@ -7107,15 +7107,15 @@
     }
   },
   "https://www.theimpulsivebuy.com/": {
-    "lastPublished": "2026-11-27",
-    "lastChecked": "2026-11-27T20:44:29.782Z",
+    "lastPublished": "2026-11-30",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://www.theimpulsivebuy.com/feed/",
     "latestArticle": {
-      "title": "NOT FOOD: Hershey’s Kisses, Tootsie Pops, and Junior Mints Jumbo Erasers",
-      "url": "https://www.theimpulsivebuy.com/wordpress/2026/11/27/not-food-hersheys-kisses-tootsie-pops-and-junior-mints-jumbo-erasers/",
-      "summary": "I don’t even want to take a guess at how many licks it’ll take to get to the center of a Tootsie Roll Tootsie Pop Jumbo Eraser. (Spotted by Robbie at Dollar Tree.) If you spotted something new, send …",
-      "publishedAt": "2026-11-27T20:00:00.000Z"
+      "title": "New Seasonal Gifts and Snacks Spotted — November 30, 2026",
+      "url": "https://www.theimpulsivebuy.com/wordpress/2026/11/30/new-seasonal-gifts-and-snacks-spotted-november-30-2026/",
+      "summary": "Here are some interesting new products found on store shelves by your fellow readers. If you’ve tried any of them, share your thoughts in the comments. Spotted something new? Send your photos to thei…",
+      "publishedAt": "2026-11-30T14:00:00.000Z"
     }
   },
   "https://nstperfume.com/": {
@@ -7486,14 +7486,14 @@
   },
   "https://www.cartoonbrew.com/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T13:44:29.746Z",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://www.cartoonbrew.com/feed",
     "latestArticle": {
-      "title": "European Animation Execs On What Theaters Can Still Do for Animation That YouTube Can’t",
-      "url": "https://www.cartoonbrew.com/events/european-animation-execs-theaters-youtube-269814.html",
-      "summary": "At Cartoon Business, France Télévisions, Studio 100, Mediawan Kids & Family, and the BBC discuss building franchises and keeping audiences engaged.",
-      "publishedAt": "2026-11-30T13:13:32.000Z"
+      "title": "‘Hexed’ Extends Disney’s Original Animation Curse With $32 Million Thanksgiving Debut",
+      "url": "https://www.cartoonbrew.com/box-office-report/hexed-flops-box-office-opening-weekend-269820.html",
+      "summary": "‘Hexed’ earned stronger audience scores than Disney's other recent originals, but that didn't make much of a difference at the ticket office.",
+      "publishedAt": "2026-11-30T14:15:09.000Z"
     }
   },
   "https://www.maproomblog.com/": {
@@ -8111,26 +8111,26 @@
   },
   "https://www.cleverdude.com/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T13:44:29.746Z",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://www.cleverdude.com/feed/",
     "latestArticle": {
-      "title": "Your Smart TV May Be Tracking What You Watch — Even When You’re Not Streaming",
-      "url": "https://www.cleverdude.com/content/your-smart-tv-may-be-tracking-what-you-watch-even-when-youre-not-streaming/",
-      "summary": "Your television doesn’t need Netflix, Hulu, or another streaming app to learn about your viewing habits. Depending on its settings, a smart TV can recognize what’s playing through a cable box, game c…",
-      "publishedAt": "2026-11-30T13:35:14.000Z"
+      "title": "That Old Printer Connected to Your Wi-Fi Could Be an Overlooked Security Risk",
+      "url": "https://www.cleverdude.com/content/that-old-printer-connected-to-your-wi-fi-could-be-an-overlooked-security-risk/",
+      "summary": "The printer that handles birthday invitations, shipping labels, and the occasional tax return might also offer hackers another way into your home network. It rarely gets the same security attention a…",
+      "publishedAt": "2026-11-30T14:22:41.000Z"
     }
   },
   "https://www.savingadvice.com/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T13:44:29.746Z",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://www.savingadvice.com/feed/",
     "latestArticle": {
-      "title": "The $50,000 Portfolio Question: How Many Stocks Do You Really Need to Own?",
-      "url": "https://www.savingadvice.com/articles/2026/11/30/10774583_the-50000-portfolio-question-how-many-stocks-do-you-really-need-to-own.html",
-      "summary": "Quick Read A $50,000 portfolio divided among 20 stocks gives each holding $2,500. That limits the damage one struggling company can inflict compared with a five-stock portfolio. Around 15 to 25 indiv…",
-      "publishedAt": "2026-11-30T13:34:03.000Z"
+      "title": "What Does a Comfortable Retirement Actually Look Like on $2,000 a Month?",
+      "url": "https://www.savingadvice.com/articles/2026/11/30/10774593_what-does-a-comfortable-retirement-actually-look-like-on-2000-a-month.html",
+      "summary": "Quick Read A paid-off home can make $2,000 monthly retirement income considerably more manageable. Renters face a much tighter budget, particularly in expensive housing markets. Medicare Part B costs…",
+      "publishedAt": "2026-11-30T14:19:30.000Z"
     }
   },
   "https://mchakriwrites.blogspot.com/": {
@@ -9149,15 +9149,15 @@
     }
   },
   "https://lookingforthelight.blog/": {
-    "lastPublished": "2026-11-29",
-    "lastChecked": "2026-11-30T13:44:29.746Z",
+    "lastPublished": "2026-11-30",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://lookingforthelight.blog/feed/",
     "latestArticle": {
-      "title": "Photos Of The Day",
-      "url": "https://lookingforthelight.blog/2026/11/29/photos-of-the-day-6/",
-      "summary": "The Christmas Cactus is blooming! Melinda",
-      "publishedAt": "2026-11-29T17:31:07.000Z"
+      "title": "December Awareness Months",
+      "url": "https://lookingforthelight.blog/2026/11/30/december-awareness-months/",
+      "summary": "December Awareness Months also includes awareness days and weeks. CLICK HERE to read the entire list. International Day of Persons with Disabilities HIV/AIDS Awareness Month National Drunk & Drugged …",
+      "publishedAt": "2026-11-30T13:51:42.000Z"
     }
   },
   "https://rutheh.com/": {
@@ -9341,14 +9341,14 @@
   },
   "https://booksofbrilliance.com/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T13:44:29.746Z",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://booksofbrilliance.com/feed/",
     "latestArticle": {
-      "title": "The Wise Man’s Fear Ending Explained: What Kvothe’s Final Step Really Means",
-      "url": "https://booksofbrilliance.com/2026/11/30/the-wise-mans-fear-ending-explained/?utm_source=rss&utm_medium=rss&utm_campaign=the-wise-mans-fear-ending-explained",
-      "summary": "Kvothe’s final step raises an intriguing question about his lost abilities. We explain the ending, Bast’s failed intervention and the mysteries Rothfuss leaves unresolved. The post The Wise Man’s Fea…",
-      "publishedAt": "2026-11-30T13:25:00.000Z"
+      "title": "London Falling Book Club Questions and Discussion Guide",
+      "url": "https://booksofbrilliance.com/2026/11/30/london-falling-book-club-questions/?utm_source=rss&utm_medium=rss&utm_campaign=london-falling-book-club-questions",
+      "summary": "Explore Patrick Radden Keefe's London Falling with 20 discussion questions covering wealth, identity, family, grief and the search for truth. The post London Falling Book Club Questions and Discussio…",
+      "publishedAt": "2026-11-30T14:20:00.000Z"
     }
   },
   "https://writingwrongs.blog/": {
@@ -9674,15 +9674,15 @@
     }
   },
   "https://observationblogger.com/": {
-    "lastPublished": "2026-11-29",
-    "lastChecked": "2026-11-29T12:31:30.764Z",
+    "lastPublished": "2026-11-30",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://observationblogger.com/feed/",
     "latestArticle": {
-      "title": "You In The Sky – The Waterboys",
-      "url": "https://observationblogger.com/2026/11/29/you-in-the-sky-the-waterboys/",
-      "summary": "I’ve been looking forward to presenting You in the Sky for a long time. I first heard it at Max’s blog, PowerPop, and I’ve been a fan ever since. It’s one of those tracks I could quite happily leave …",
-      "publishedAt": "2026-11-29T12:33:55.000Z"
+      "title": "China Roses – Enya",
+      "url": "https://observationblogger.com/2026/11/30/china-roses-enya/",
+      "summary": "Roma explained the song is based on the idea that “everyone has their own idea of heaven … it is a different treasure we embrace“ – Lyricist Roma Ryan Yes, another Enya song, y’all. I didn’t foresee …",
+      "publishedAt": "2026-11-30T14:19:30.000Z"
     }
   },
   "https://anyelement.wordpress.com/": {
@@ -10224,15 +10224,15 @@
     }
   },
   "https://whenwalking.com/": {
-    "lastPublished": "2026-11-29",
-    "lastChecked": "2026-11-29T13:44:29.945Z",
+    "lastPublished": "2026-11-30",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://whenwalking.com/feed/",
     "latestArticle": {
-      "title": "SEA WALL",
-      "url": "https://whenwalking.com/2026/11/29/sea-wall/",
-      "summary": "Shikoku 88 Temples – Day 28 Tonohama to Noichi (Temple 28): 25km (+12km train) Cereal for breakfast! Yogurt, blueberries, bread, a hard-boiled egg, sausages. No seaweed. Maybe my health will suffer f…",
-      "publishedAt": "2026-11-29T12:12:23.000Z"
+      "title": "EVERYTHING",
+      "url": "https://whenwalking.com/2026/11/30/everything/",
+      "summary": "Shikoku 88 Temples – Day 29 Noichi to Sekkei-ji (Temples 29-32): 27km (+8km car) What a day, and it’s only half past ten. No fish for breakfast again. I’m doing very well with no fish in Kochi, this …",
+      "publishedAt": "2026-11-30T13:08:38.000Z"
     }
   },
   "https://pdlyons.wordpress.com/": {
@@ -11638,14 +11638,14 @@
   },
   "https://salsagadgets.com/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T13:44:29.746Z",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://salsagadgets.com/feed/",
     "latestArticle": {
-      "title": "Samsung Galaxy S25 Series Faces Potential Sales Ban in the US",
-      "url": "https://salsagadgets.com/2026/11/30/samsung-galaxy-s25-series-faces-potential-sales-ban-in-the-us/",
-      "summary": "Salsa Gadgets Samsung’s Galaxy S25 series could face a sales ban in the United States following a recent ruling by the International Trade Commission (ITC). The decision comes after Samsung was found…",
-      "publishedAt": "2026-11-30T13:09:31.000Z"
+      "title": "WhatsApp’s Travel eSIM Feature Reveals More Details Ahead of Rollout",
+      "url": "https://salsagadgets.com/2026/11/30/whatsapps-travel-esim-feature-reveals-more-details-ahead-of-rollout/",
+      "summary": "Salsa Gadgets WhatsApp recently announced its Travel eSIM feature, designed to make it easier for users to purchase and install an eSIM when travelling internationally. Although the company has yet t…",
+      "publishedAt": "2026-11-30T14:14:18.000Z"
     }
   },
   "https://ssraii.art.blog/": {
@@ -11888,15 +11888,15 @@
     }
   },
   "https://hariombhai.wordpress.com/": {
-    "lastPublished": "2026-11-29",
-    "lastChecked": "2026-11-29T04:44:31.207Z",
+    "lastPublished": "2026-11-30",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://hariombhai.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Through the essence of nature, love, and culture, along with personal experiences, available resources, planning, and leisure, an individual explores the psychological and practical possibilities of undertaking a year-long journey in life. प्रकृति, प्रेम और संस्कृति की महक के साथ अपने तजुर्बों और माध्यमों एवं योजना और अवकाश से मानव अपने जीवन में एक साल जैसी लंबी यात्रा के मानसिक और हकीकती अवसरों की जांच देखता है।",
-      "url": "https://hariombhai.wordpress.com/2026/11/29/through-the-essence-of-nature-love-and-culture-along-with-personal-experiences-available-resources-planning-and-leisure-an-individual-explores-the-psychological-and-practical-possibilities-of-u/",
-      "summary": "What’s your dream travel itinerary for a year-long adventure? एक वर्ष तक चलने वाली रोमांचक यात्रा के लिए आपकी स्वप्निल यात्रा-योजना कैसी होगी?Ans.:-A journey around the entire world. समग्र विश्व की य…",
-      "publishedAt": "2026-11-29T04:10:01.000Z"
+      "title": "A book can transform a person’s opinion of a medium by refining seemingly forgotten perceptions, bringing awareness to the invisible influence of that medium on existing thoughts, expressing feelings of appreciation, love, hatred, or neutrality toward it, and sustaining meaningful perspectives through subtle signs of thought. विद्यमान विचारो पर अदृश्य लगते किसी माध्यम के अनुरूप लुप्त धारणा को निखार देती या अद्रश्यता से विचारो के लेखन माध्यम के प्रति सजगता, प्रेम या नफरत एवं अन्य की सभानता प्रस्तुत करती तथा माध्यमों की ओर दृष्टि के संकेतो को कायम बनाती पुस्तक मानव के किसी माध्यम के प्रति की राय को बदल सकती है।",
+      "url": "https://hariombhai.wordpress.com/2026/11/30/a-book-can-transform-a-persons-opinion-of-a-medium-by-refining-seemingly-forgotten-perceptions-bringing-awareness-to-the-invisible-influence-of-that-medium-on-existing-thoughts-expressing-feelings/",
+      "summary": "Have you ever read a book that changed your opinion on something? क्या आपने कभी ऐसी पुस्तक पढ़ी है, जिसने किसी विषय के प्रति आपकी सोच या राय को बदलकर रख दिया हो?Ans.:-I can’t seem to remember! याद नह…",
+      "publishedAt": "2026-11-30T14:17:01.000Z"
     }
   },
   "https://viewscape5.wordpress.com/": {
@@ -12247,14 +12247,14 @@
   },
   "https://wellafter50.page/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T00:44:28.835Z",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://sturdyyears.com/feed/",
     "latestArticle": {
-      "title": "The Pickleball Court Is Where Grown Folks Make Friends Now",
-      "url": "https://sturdyyears.com/pickleball-for-older-adults-friends/",
-      "summary": "Pickleball for older adults is about more than exercise. A 2025 survey tied it to less loneliness, and an Apple TV comedy shows why the court feels like home.",
-      "publishedAt": "2026-11-30T00:00:00.000Z"
+      "title": "A Cat for the Quiet House: Best Cats for Seniors Who Live Alone",
+      "url": "https://sturdyyears.com/cats-for-seniors/",
+      "summary": "A calm, easygoing cat with a coat that doesn't take much fussing. Ragdolls, British Shorthairs and American Shorthairs all fit a quiet house. And adopting a grown cat from the shelter means you can s…",
+      "publishedAt": "2026-11-30T14:00:00.000Z"
     }
   },
   "https://moneypulsar.com/": {
@@ -12880,13 +12880,13 @@
   },
   "https://rogerwhiteside.com/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T13:44:29.746Z",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://rogerwhiteside.com/feed/",
     "latestArticle": {
       "title": "The intro…",
       "url": "https://rogerwhiteside.com/2026/12/01/the-intro/",
-      "summary": "Roger R Whiteside is an independent artist, producer, and performer based in Whanganui, New Zealand, known for a massive catalog of alternative and electronic music. [1] (https://soundcloud.com/rrr-w…",
+      "summary": "Roger R Whiteside is an independent artist, producer, and performer based in Whanganui, New Zealand, known for a massive catalog of alternative and electronic music. Musical Style & Background • Genr…",
       "publishedAt": "2026-11-30T13:37:39.000Z"
     }
   },
@@ -12928,13 +12928,14 @@
   },
   "https://suryaprasanna.wordpress.com/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T04:44:28.558Z",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://suryaprasanna.wordpress.com/feed/",
     "latestArticle": {
-      "url": "https://suryaprasanna.wordpress.com/2026/11/30/731/",
-      "summary": "Have you ever read a book that changed your opinion on something? Yes, I read Influence. Before, I used to judge people by what they do. After reading it, I started understanding why they do it. It c…",
-      "publishedAt": "2026-11-30T03:53:12.000Z"
+      "title": "Free Methi From Kitchen Seeds!",
+      "url": "https://suryaprasanna.wordpress.com/2026/11/30/free-methi-from-kitchen-seeds/",
+      "summary": "https://youtube.com/shorts/1ECpR40wL7g?si=9AlBmi5fwCIgYcCy",
+      "publishedAt": "2026-11-30T14:18:25.000Z"
     }
   },
   "https://idontapologizeforthismess.com/": {
@@ -13640,14 +13641,14 @@
   },
   "https://cryptonews.mobile/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T12:44:29.109Z",
+    "lastChecked": "2026-11-30T14:22:20.652Z",
     "status": "success",
     "feedUrl": "https://cryptonews.mobile/feed.xml",
     "latestArticle": {
-      "title": "French Senate backs higher crypto fines in 2027 budget first part",
-      "url": "https://cryptonews.mobile/brief/french-senate-backs-higher-crypto-fines-in-2027-budget-first-part",
-      "summary": "The French Senate approved the first part of the 2027 budget on Sunday, including a higher proposed fine for crypto platforms that refuse tax authority information requests. Two identical amendments …",
-      "publishedAt": "2026-11-30T12:40:33.000Z"
+      "title": "Forbes hall of shame includes three crypto figures among 11 entries",
+      "url": "https://cryptonews.mobile/brief/forbes-hall-of-shame-includes-three-crypto-figures-among-11-entries",
+      "summary": "Forbes has published a Hall of Shame naming 11 people, three of them former crypto executives. The crypto figures are Sam Bankman-Fried, Caroline Ellison and Do Kwon. Bankman-Fried and Ellison ran FT…",
+      "publishedAt": "2026-11-30T14:19:55.000Z"
     }
   },
   "https://usefreetools.net/": {

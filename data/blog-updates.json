@@ -820,15 +820,15 @@
     }
   },
   "https://cupofjo.com/": {
-    "lastPublished": "2026-11-29",
-    "lastChecked": "2026-11-29T18:44:31.749Z",
+    "lastPublished": "2026-11-30",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://cupofjo.com/comments/feed/",
     "latestArticle": {
-      "title": "Comment on Have a Lovely Weekend. by Molly",
-      "url": "https://cupofjo.com/2026/11/20/have-a-lovely-weekend-72/#comment-3587409",
-      "summary": "In reply to rme . Alice, me too! I think of that pet peeve mentioned in these comments every time I take one last drink of water as I’m standing to leave a restaurant, and I don’t like the feeling I …",
-      "publishedAt": "2026-11-29T16:49:54.000Z"
+      "title": "Comment on How Was Your Thanksgiving? by JEH",
+      "url": "https://cupofjo.com/2026/11/27/how-was-your-thanksgiving/#comment-3587470",
+      "summary": "In reply to TheLadyM . That sounds like a lot on your plate, lady m. I’m sending a long virtual hug for you and I hope things can look up soon.",
+      "publishedAt": "2026-11-30T15:56:02.000Z"
     }
   },
   "https://dansinker.com/blog/": {
@@ -1747,14 +1747,14 @@
     }
   },
   "https://www.freecodecamp.org/news/": {
-    "lastPublished": "2026-11-25",
-    "lastChecked": "2026-11-25T22:44:27.232Z",
+    "lastPublished": "2026-11-30",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://www.freecodecamp.org/news/rss/",
     "latestArticle": {
-      "url": "https://www.freecodecamp.org/news/how-wearables-can-turn-your-body-into-a-dashboard/",
-      "summary": "Have you ever found yourself waking up feeling perfectly normal and then being told by your wearable app that you've slept poorly? And perhaps not only that, but somehow finding yourself starting to f",
-      "publishedAt": "2026-11-25T20:11:21.000Z"
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-production-ready-authentication-authorization-system-with-angular-and-nestjs/",
+      "summary": "Authentication is one of those topics that seems like it would be simple. A user submits a username and password, the server verifies the credentials, and the application returns a token. But a secure",
+      "publishedAt": "2026-11-30T14:58:03.000Z"
     }
   },
   "https://hackernoon.com/": {
@@ -1782,14 +1782,14 @@
   },
   "https://www.ispreview.co.uk/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T15:44:28.381Z",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://www.ispreview.co.uk/index.php/feed",
     "latestArticle": {
-      "title": "Telecoms Minister urges UK providers to complete analogue phone switch-off safely",
-      "url": "https://www.ispreview.co.uk/index.php/2026/11/telecoms-minister-urges-uk-providers-to-complete-analogue-phone-switch-off-safely.html",
-      "summary": "The UK Government’s Telecoms Minister, Ian Murray, has today written to the bosses of major broadband and phone providers including BT, Virgin Media ( O2 ), and KCOM in an effort to “ seek assurances…",
-      "publishedAt": "2026-11-30T15:32:29.000Z"
+      "title": "Ex-BBC boss calls for UK TV Licence fee to be funded by broadband tax, not streaming",
+      "url": "https://www.ispreview.co.uk/index.php/2026/11/ex-bbc-boss-calls-for-uk-tv-licence-fee-to-be-funded-by-broadband-tax-not-streaming.html",
+      "summary": "The BBC’s former Chairman, Michael Grade ( Lord Grade ), has today suggested that the Government should tax broadband providers to help fund the future BBC TV licence fee. The comments came just as e…",
+      "publishedAt": "2026-11-30T16:19:59.000Z"
     }
   },
   "https://itsfoss.com/": {
@@ -2323,9 +2323,9 @@
   },
   "https://www.thebrokebackpacker.com/": {
     "lastPublished": null,
-    "lastChecked": "2026-11-30T02:44:34.944Z",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "unknown",
-    "feedUrl": "https://www.thebrokebackpacker.com/"
+    "feedUrl": "https://www.thebrokebackpacker.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.thebrokebackpacker.com%2F&format=xml"
   },
   "https://thebrutallyhonesttraveler.com/": {
     "lastPublished": "2025-10-31",
@@ -3121,26 +3121,26 @@
   },
   "https://9to5linux.com/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T15:44:28.381Z",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://9to5linux.com/feed",
     "latestArticle": {
-      "title": "New Raspberry Pi OS Release Brings Quality-of-Life Improvements and Fixes",
-      "url": "https://9to5linux.com/new-raspberry-pi-os-release-brings-quality-of-life-improvements-and-fixes",
-      "summary": "Raspberry Pi OS 2026-11-30 is now available for download with Control Centre improvements, a new browser-choice application, and Linux kernel 6.18.60 LTS. The post New Raspberry Pi OS Release Brings …",
-      "publishedAt": "2026-11-30T15:02:38.000Z"
+      "title": "Armbian 26.11 Released with Debian Trixie Build Base, Bootable UEFI Live ISOs",
+      "url": "https://9to5linux.com/armbian-26-11-released-with-debian-trixie-build-base-bootable-uefi-live-isos",
+      "summary": "Armbian 26.11 Linux distribution based on Debian and designed for ARM devices is now available for download with support for new boards, Debian 13 base, and revamped installer. The post Armbian 26.11…",
+      "publishedAt": "2026-11-30T15:45:52.000Z"
     }
   },
   "https://lwn.net/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T15:44:28.381Z",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://lwn.net/headlines/rss",
     "latestArticle": {
-      "title": "code.opensuse.org shutting down",
-      "url": "https://lwn.net/Articles/1110585/",
-      "summary": "The announcement of the shutdown of the code.opensuse.org forge system has gone out, with an effective date of December 7. \" It has long been in violation of our policy, and is likely already of limi…",
-      "publishedAt": "2026-11-30T14:53:14.000Z"
+      "title": "[$] DNF4 and modularity slated to go away in Fedora 46",
+      "url": "https://lwn.net/Articles/1108358/",
+      "summary": "The Fedora Project switched to DNF5 , a C++ rewrite of the DNF package manager , with the Fedora 41 release in October 2024. However, remnants of the legacy DNF4 stack remain in the distribution as w…",
+      "publishedAt": "2026-11-30T16:25:11.000Z"
     }
   },
   "https://www.disneytouristblog.com/": {
@@ -3988,8 +3988,8 @@
     }
   },
   "https://moviepalace.blogspot.com/": {
-    "lastPublished": "2026-11-29",
-    "lastChecked": "2026-11-29T18:44:31.749Z",
+    "lastPublished": "2026-11-30",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://moviepalace.blogspot.com/feeds/posts/default",
     "latestArticle": {
@@ -4530,14 +4530,14 @@
   },
   "https://www.ianvisits.co.uk/articles/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T15:44:28.381Z",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://www.ianvisits.co.uk/articles/feed/",
     "latestArticle": {
-      "title": "Christmas-themed tours of Shakespeare’s Globe Theatre",
-      "url": "https://www.ianvisits.co.uk/articles/christmas-themed-tours-of-shakespeares-globe-theatre-4-94455/",
-      "summary": "Hear how people observed Christmas in Shakespeare’s time, and the folk traditions they practised to welcome winter. Read more ›",
-      "publishedAt": "2026-11-30T14:00:09.000Z"
+      "title": "More tickets released to see the Bayeux Tapestry",
+      "url": "https://www.ianvisits.co.uk/articles/more-tickets-released-to-see-the-bayeux-tapestry-94502/",
+      "summary": "The British Museum periodically releases spare tickets to see the Bayeux Tapestry, and it has announced new dates. Read more ›",
+      "publishedAt": "2026-11-30T16:35:28.000Z"
     }
   },
   "https://trueadventureseeker.com/": {
@@ -4799,27 +4799,27 @@
     }
   },
   "https://priorprobability.com/": {
-    "lastPublished": "2026-11-29",
-    "lastChecked": "2026-11-29T16:44:28.915Z",
+    "lastPublished": "2026-11-30",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://priorprobability.com/feed/",
     "latestArticle": {
-      "title": "Sunday song: I get around",
-      "url": "https://priorprobability.com/2026/11/29/sunday-song-i-get-around/",
-      "summary": "Mike Love, one of the original co-founders of the legendary Beach Boys, died yesterday (28 Nov.) at age 85. Here is his less-than-flaterring NYT obituary.",
-      "publishedAt": "2026-11-29T05:20:12.000Z"
+      "title": "A word about Montaigne",
+      "url": "https://priorprobability.com/2026/11/30/a-word-about-montaigne/",
+      "summary": "To date, I have read the first of 19 essays in ‘Book One’ of The Complete Essays of Montaigne, but I must make a solemn confession: of all my readings this fall (see here and here), those of Montaign…",
+      "publishedAt": "2026-11-30T16:41:17.000Z"
     }
   },
   "https://www.joeydevilla.com/": {
-    "lastPublished": "2026-11-29",
-    "lastChecked": "2026-11-29T04:44:31.207Z",
+    "lastPublished": "2026-11-30",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://www.joeydevilla.com/feed/",
     "latestArticle": {
-      "title": "Sunday picdump for Sunday, November 29",
-      "url": "https://www.joeydevilla.com/2026/11/29/sunday-picdump-for-sunday-november-29/",
-      "summary": "It’s Sunday, and it’s time for another “picdump!” Here are the memes, pictures, and cartoons floating around the internet that I found interesting or relevant this week. Share and enjoy! Screenshot S…",
-      "publishedAt": "2026-11-29T04:00:20.000Z"
+      "title": "Now that Elon Musk says he’s “Not MAGA”, he’s stopped peddling the “Great Replacement Theory”, right?",
+      "url": "https://www.joeydevilla.com/2026/11/30/now-that-elon-musk-says-hes-not-maga-hes-stopped-peddling-the-great-replacement-theory-right/",
+      "summary": "Wrong. When he’s not busy defending what DOGE did to USAID, he’s still promoting a white nationalist conspiracy theory: The post Now that Elon Musk says he’s “Not MAGA”, he’s stopped peddling the “Gr…",
+      "publishedAt": "2026-11-30T16:44:24.000Z"
     }
   },
   "https://johnquiggin.com/": {
@@ -5389,13 +5389,13 @@
   },
   "https://cityxtra.co.uk/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T14:44:30.785Z",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://cityxtra.co.uk/rss/CITYXTRA/full",
     "latestArticle": {
-      "url": "https://cityxtra.co.uk/CITYXTRA/features/gallery-alfie-haaland-jack-grealish-and-manchester-city-squad-react-to-controversial-arsenal-decisions",
-      "summary": "Manchester City players of the past and present have taken to social media to air their frustration with a number of hugely controversial decisions that somehow stopped them leaving the Emirates Stad…",
-      "publishedAt": "2026-11-30T14:15:15.000Z"
+      "url": "https://cityxtra.co.uk/CITYXTRA/news/why-enzo-maresca-ran-onto-emirates-stadium-pitch-after-officiating-controversies-in-arsenal-draw",
+      "summary": "Manchester City manager Enzo Maresca has explained why he ran onto the pitch after full-time in his side's 2-2 draw with Arsenal at the Emirates Stadium on Sunday.",
+      "publishedAt": "2026-11-30T16:15:20.000Z"
     }
   },
   "https://www.sarasoueidan.com/": {
@@ -5418,13 +5418,13 @@
   },
   "https://kimberlyhirsh.com/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T06:44:30.997Z",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://kimberlyhirsh.com/feed.xml",
     "latestArticle": {
-      "url": "https://kimberlyhirsh.com/2026/11/30/watched-guarding-stars-this-is.html",
-      "summary": "Watched: Guarding Stars 🍿 This is a straight-down-the-middle holiday romance that hits all the beats you want it to. Great cast giving great performances.",
-      "publishedAt": "2026-11-30T05:54:46.000Z"
+      "url": "https://kimberlyhirsh.com/2026/11/30/watched-a-dogs-perfect-christmas.html",
+      "summary": "Watched: A Dog’s Perfect Christmas 🍿 The moral of this story is that getting a corgi puppy will solve all your family’s problems. Please adopt a corgi and let me hang out with you. I don’t care for t…",
+      "publishedAt": "2026-11-30T16:12:25.000Z"
     }
   },
   "https://digitalflapjack.com/blog/": {
@@ -5512,14 +5512,14 @@
   },
   "https://humanizingthevacuum.wordpress.com/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T00:44:28.835Z",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://humanizingthevacuum.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Ranking #22 singles, U.S. edition: 1968-1970",
-      "url": "https://humanizingthevacuum.wordpress.com/2026/11/29/ranking-22-singles-u-s-edition-1968-1970-2/",
-      "summary": "Unprecedented: for the first time, two songs written and produced by the leader of two autonomous but related collectives charted in the same position. I’m not sure what else I can say about “Stand!,…",
-      "publishedAt": "2026-11-30T00:05:40.000Z"
+      "title": "November 2026 reading",
+      "url": "https://humanizingthevacuum.wordpress.com/2026/11/30/november-2026-reading/",
+      "summary": "“What we recognize as protofascist ideology in 1916 had its origin in the hegemonic ideology of the antebellum South,” Joseph Kelly writes in the essential The Biggest Lie: The Prehistory of American…",
+      "publishedAt": "2026-11-30T16:15:40.000Z"
     }
   },
   "https://neveenwood.com/": {
@@ -5720,14 +5720,14 @@
   },
   "https://www.brickfanatics.com/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T15:44:28.381Z",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://www.brickfanatics.com/feed",
     "latestArticle": {
-      "title": "The new LEGO Ideas Godzilla needs a huge city display to look this good",
-      "url": "https://www.brickfanatics.com/lego-ideas-godzilla-needs-huge-city-look-this-good",
-      "summary": "Modular buildings for scale",
-      "publishedAt": "2026-11-30T15:06:48.000Z"
+      "title": "LEGO Cyber Monday deal: nearly £20 off the Game Boy in lowest current price",
+      "url": "https://www.brickfanatics.com/lego-cyber-monday-deal-nearly-20-off-the-game-boy",
+      "summary": "Missed out during Black Friday? Amazon's got you covered",
+      "publishedAt": "2026-11-30T16:23:36.000Z"
     }
   },
   "https://blog.firestartoys.com/": {
@@ -6382,15 +6382,15 @@
     "feedUrl": null
   },
   "https://bits.gobino.be/": {
-    "lastPublished": "2026-11-29",
-    "lastChecked": "2026-11-29T13:44:29.945Z",
+    "lastPublished": "2026-11-30",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://bits.gobino.be/posts_feed",
     "latestArticle": {
-      "title": "📷 316/365 - Indoor basketball...",
-      "url": "https://bits.gobino.be/posts/2026-11-29-316365-indoor",
-      "summary": "📷 316/365 - Indoor basketball. One of the many activities at an indoor sports activity centre.",
-      "publishedAt": "2026-11-29T13:08:42.000Z"
+      "title": "📷 317/365 - My son’s creation after hours...",
+      "url": "https://bits.gobino.be/posts/2026-11-30-317365-my",
+      "summary": "📷 317/365 - My son’s creation after hours of building together.",
+      "publishedAt": "2026-11-30T16:32:30.000Z"
     }
   },
   "https://marblethoughts.bearblog.dev/": {
@@ -7132,14 +7132,14 @@
   },
   "https://www.askamanager.org/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T05:44:27.590Z",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://www.askamanager.org/feed",
     "latestArticle": {
-      "title": "I saw my boss in the apartment of my one-night stand, employee named her puppy after a coworker’s baby, and more",
-      "url": "https://www.askamanager.org/2026/11/i-saw-my-boss-in-the-apartment-of-my-one-night-stand-employee-named-her-puppy-after-a-coworkers-baby-and-more.html",
-      "summary": "I’m on vacation. Here are some past letters that I’m making new again, rather than leaving them to wilt in the archives. 1. I ran into my new boss in the apartment of my one-night stand I recently en…",
-      "publishedAt": "2026-11-30T05:03:51.000Z"
+      "title": "update: head of HR is waging a pressure campaign to make me adopt a puppy",
+      "url": "https://www.askamanager.org/2026/11/update-head-of-hr-is-waging-a-pressure-campaign-to-make-me-adopt-a-puppy.html",
+      "summary": "Welcome to “where are you now?” season at Ask a Manager! The rest of the year, I’ll be running updates from people who had their letters here answered in the past. Remember the letter-writer whose he…",
+      "publishedAt": "2026-11-30T15:59:12.000Z"
     }
   },
   "https://blog.avas.space/": {
@@ -7510,26 +7510,26 @@
   },
   "https://hackaday.com/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T15:44:28.381Z",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://hackaday.com/feed/",
     "latestArticle": {
-      "title": "Teardown: Audiovox MVX-450",
-      "url": "https://hackaday.com/2026/11/30/teardown-audiovox-mvx-450/",
-      "summary": "The modern smartphone is a wonder of engineering — perhaps the ultimate demonstration of not only the incredible economies of scale, but of miniaturization. A computing device capable of going …read …",
-      "publishedAt": "2026-11-30T15:00:41.000Z"
+      "title": "Giant Tetris Built from LED Strips",
+      "url": "https://hackaday.com/2026/11/30/giant-tetris-built-from-led-strips/",
+      "summary": "There’s perhaps no more iconic video game than Tetris. First built for the Soviet Elektronika 60 computer, then ported to the IBM PC and, most famously, the NES and Game …read more",
+      "publishedAt": "2026-11-30T16:30:49.000Z"
     }
   },
   "https://marcel.io/": {
-    "lastPublished": "2026-11-29",
-    "lastChecked": "2026-11-29T16:44:28.915Z",
+    "lastPublished": "2026-11-30",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://marcel.io/posts.xml",
     "latestArticle": {
-      "title": "🎨 November 10, 2026",
-      "url": "https://marcel.io/dailies/2026-11-10",
-      "summary": "My dentist is great, but somehow we're both a bit weird when it comes to normal human small talk. We get ourselves tangled up in conversational cul-de-sacs that I imagine would be hard to endure for …",
-      "publishedAt": "2026-11-29T16:00:00.000Z"
+      "title": "🎨 November 11, 2026",
+      "url": "https://marcel.io/dailies/2026-11-11",
+      "summary": "Did you notice that this was one of those days when not much happened? A little inside baseball about drawing a daily comic about your life: It's pretty hard to come up with something each and every …",
+      "publishedAt": "2026-11-30T16:00:00.000Z"
     }
   },
   "https://www.fromthemurkydepths.co.uk/": {
@@ -7700,8 +7700,8 @@
   },
   "https://alishawhittam.com/blog/": {
     "lastPublished": null,
-    "lastChecked": "2026-11-30T15:44:28.381Z",
-    "status": "unknown",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
+    "status": "unavailable",
     "feedUrl": "https://alishawhittam.com/index.xml"
   },
   "https://thesicktimes.org/": {
@@ -7742,9 +7742,9 @@
   },
   "https://www.neatorama.com/": {
     "lastPublished": "2026-10-25",
-    "lastChecked": "2026-11-30T12:44:29.109Z",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "unknown",
-    "feedUrl": "https://www.neatorama.com/feed.xml",
+    "feedUrl": "https://www.neatorama.com/feed/",
     "latestArticle": {
       "title": "The Other Pictures of Dorothea Lange's Migrant Mother",
       "url": "https://www.neatorama.com/2026/10/25/The-Other-Pictures-of-Dorothea-Langes-Migrant-Mother/",
@@ -7802,8 +7802,8 @@
   },
   "https://ejesim.com/blog/": {
     "lastPublished": null,
-    "lastChecked": "2026-11-30T15:44:28.381Z",
-    "status": "unknown",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
+    "status": "unavailable",
     "feedUrl": "https://ejesim.com/index.xml"
   },
   "https://meeow.org/": {
@@ -8111,26 +8111,26 @@
   },
   "https://www.cleverdude.com/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T15:44:28.381Z",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://www.cleverdude.com/feed/",
     "latestArticle": {
-      "title": "Plumbers Wish Homeowners Would Stop Doing These 8 Things in the Bathroom",
-      "url": "https://www.cleverdude.com/content/plumbers-wish-homeowners-would-stop-doing-these-8-things-in-the-bathroom/",
-      "summary": "A bathroom can look nice and clean while quietly developing an expensive plumbing problem. Sometimes the culprit isn’t an aging pipe or a faulty fixture. It’s a homeowner trying to make life easier w…",
-      "publishedAt": "2026-11-30T15:07:31.000Z"
+      "title": "Dodge Recalls 2026 Durango SUVs Over Powertrain Error That Could Cause Sudden Loss of Power",
+      "url": "https://www.cleverdude.com/content/dodge-recalls-2026-durango-suvs-over-powertrain-error-that-could-cause-sudden-loss-of-power/",
+      "summary": "Buying a brand-new SUV should mean spending more time on the road and less time at the repair shop. However, a manufacturing error affecting certain 2026 Dodge Durango SUVs could leave some owners fa…",
+      "publishedAt": "2026-11-30T16:15:24.000Z"
     }
   },
   "https://www.savingadvice.com/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T14:22:20.652Z",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://www.savingadvice.com/feed/",
     "latestArticle": {
-      "title": "What Does a Comfortable Retirement Actually Look Like on $2,000 a Month?",
-      "url": "https://www.savingadvice.com/articles/2026/11/30/10774593_what-does-a-comfortable-retirement-actually-look-like-on-2000-a-month.html",
-      "summary": "Quick Read A paid-off home can make $2,000 monthly retirement income considerably more manageable. Renters face a much tighter budget, particularly in expensive housing markets. Medicare Part B costs…",
-      "publishedAt": "2026-11-30T14:19:30.000Z"
+      "title": "Can You Eat a Heart-Healthy Diet on $75 a Week? We Break Down the Grocery List",
+      "url": "https://www.savingadvice.com/articles/2026/11/30/10774516_can-you-eat-a-heart-healthy-diet-on-75-a-week-we-break-down-the-grocery-list.html",
+      "summary": "Quick Read Eating a heart-healthy diet on approximately $75 a week is possible for one person with careful meal planning and affordable grocery staples. Oats, beans, lentils, frozen vegetables, whole…",
+      "publishedAt": "2026-11-30T16:22:56.000Z"
     }
   },
   "https://mchakriwrites.blogspot.com/": {
@@ -8572,20 +8572,20 @@
   },
   "https://ukprepperhub.co.uk/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T10:44:31.327Z",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://ukprepperhub.co.uk/feed/",
     "latestArticle": {
-      "title": "Daily UK Prepper News — 30 November 2026",
-      "url": "https://ukprepperhub.co.uk/daily-uk-prepper-news-30-november-2026/",
-      "summary": "DWP online services still down as extra phone staff start today, and yellow rain warnings for Scotland, Wales and the west bring rail and ferry cuts.",
-      "publishedAt": "2026-11-30T09:54:08.000Z"
+      "title": "New School Emergency Guidance: What It Means for Parents, and Why Schools Really Close",
+      "url": "https://ukprepperhub.co.uk/school-emergency-guidance/",
+      "summary": "The new school emergency guidance asks schools in England to plan for children staying overnight. Here's what changed, and why schools really close.",
+      "publishedAt": "2026-11-30T16:22:09.000Z"
     }
   },
   "https://startprepping.co.uk/": {
     "lastPublished": null,
-    "lastChecked": "2026-11-30T15:44:28.381Z",
-    "status": "unknown",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
+    "status": "unavailable",
     "feedUrl": "https://startprepping.co.uk/index.xml"
   },
   "https://www.thebugout.co.uk/blog": {
@@ -8596,8 +8596,8 @@
   },
   "https://pr3p.co.uk/pr3p-blog/": {
     "lastPublished": null,
-    "lastChecked": "2026-11-30T15:44:28.381Z",
-    "status": "unknown",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
+    "status": "unavailable",
     "feedUrl": "https://pr3p.co.uk/index.xml"
   },
   "https://preppersonly.co.uk/survival-blog": {
@@ -8654,15 +8654,15 @@
     }
   },
   "https://theseconddisc.com/": {
-    "lastPublished": "2026-11-29",
-    "lastChecked": "2026-11-30T02:44:34.944Z",
+    "lastPublished": "2026-11-30",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://theseconddisc.com/comments/feed/",
     "latestArticle": {
-      "title": "Comment on Review: Vince Guaraldi Trio, “A Charlie Brown Christmas (2012 Remaster)” by Scott",
-      "url": "https://theseconddisc.com/2012/10/09/review-vince-guaraldi-trio-a-charlie-brown-christmas-2012-remaster/#comment-654574",
-      "summary": "The crazy thing is (from my perspective at least) is the \"mistake\" release actually has the CORRECT version of Linus and Lucy! The original soundtrack release was the mistake. The version on it was t…",
-      "publishedAt": "2026-11-29T04:53:00.000Z"
+      "title": "Comment on In Memoriam: Mike Love (1941-2026) by Robert Lett",
+      "url": "https://theseconddisc.com/2026/11/30/in-memoriam-mike-love-1941-2026/#comment-654577",
+      "summary": "Nice tribute Joe. Everyone knows the stories about Mike but the one time I met him couldn't have been nicer. RIP",
+      "publishedAt": "2026-11-30T15:57:17.000Z"
     }
   },
   "https://kmflett.blog/": {
@@ -8689,13 +8689,13 @@
   },
   "https://www.rascal.news/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T14:44:30.785Z",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://www.rascal.news/rss/",
     "latestArticle": {
-      "url": "https://www.rascal.news/reading-club-stars-without-number/",
-      "summary": "Roll 1d100 for subtitle.",
-      "publishedAt": "2026-11-30T14:30:00.000Z"
+      "url": "https://www.rascal.news/on-metagames/",
+      "summary": "Essays and interviews on games that are about games.",
+      "publishedAt": "2026-11-30T16:30:00.000Z"
     }
   },
   "https://comicsdc.blogspot.com/": {
@@ -9088,15 +9088,15 @@
     }
   },
   "https://travelsthroughmylens.com/": {
-    "lastPublished": "2026-11-26",
-    "lastChecked": "2026-11-26T18:44:28.841Z",
+    "lastPublished": "2026-11-30",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://travelsthroughmylens.com/feed/",
     "latestArticle": {
-      "title": "Northern California and Southern Oregon Coast Road Trip",
-      "url": "https://travelsthroughmylens.com/2026/11/26/northern-california-and-southern-oregon-coast-road-trip/",
-      "summary": "After leaving the Redwoods which I blogged about last week, we headed up the coast on highway 101, making several stops along the way. We stopped at Wilson Creek Beach near Crescent City, CA, where w…",
-      "publishedAt": "2026-11-26T17:39:54.000Z"
+      "title": "Nature Quote",
+      "url": "https://travelsthroughmylens.com/2026/11/30/nature-quote-13/",
+      "summary": "Sunsets are proof that no matter what happens, every day can end beautifully. Kristen Butler",
+      "publishedAt": "2026-11-30T16:03:12.000Z"
     }
   },
   "https://bushboy.blog/": {
@@ -9209,14 +9209,14 @@
   },
   "https://viewfromtheback.com/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T11:44:30.135Z",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://viewfromtheback.com/feed/",
     "latestArticle": {
-      "title": "The Numbers Game 63, Monday 30 November 2026",
-      "url": "https://viewfromtheback.com/2026/11/30/the-numbers-game-63-monday-30-november-2026/",
-      "summary": "Today’s lucky number yielded 203 photos from which I’ve selected 6 at random. The challenge is kindly hosted by Life Lessons – a blog by Judy Dykstra-Brown To play along, go to your WP Media file and…",
-      "publishedAt": "2026-11-30T10:53:00.000Z"
+      "title": "Musical Monday: Soundtracks #39",
+      "url": "https://viewfromtheback.com/2026/11/30/musical-monday-soundtracks/",
+      "summary": "Less of an advert and more of a rom com which started last Christmas. The Perfect Gift, a Christmas romcom we never knew we needed. When Phil (Joe Wilkinson), an ordinary guy with a quiet life, runs …",
+      "publishedAt": "2026-11-30T16:15:05.000Z"
     }
   },
   "https://sandyroybessbugzy.com/": {
@@ -9424,14 +9424,14 @@
   },
   "https://talkingupscotlandtwo.com/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T11:44:30.135Z",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://talkingupscotlandtwo.com/feed/",
     "latestArticle": {
-      "title": "An absolute feeding frenzy on the BBC website exposes its 100% political nature",
-      "url": "https://talkingupscotlandtwo.com/2026/11/30/an-absolute-feeding-frenzy-on-the-bbc-website-exposes-its-100-political-nature/",
-      "summary": "By Liz S It’s an absolute feeding frenzy on the BBC website . BBC Scotland Politics page headlined articles: “Health watchdog reviewing death certificates at scandal-hit hospital” “Swinney insists Sc…",
-      "publishedAt": "2026-11-30T11:16:07.000Z"
+      "title": "Something really bad for our health in Scotland – The UK Labour Government hand-in-hand with private equity",
+      "url": "https://talkingupscotlandtwo.com/2026/11/30/something-really-bad-for-our-health-in-scotland-the-uk-labour-government-hand-in-hand-with-private-equity/",
+      "summary": "By Liz S Here’s what the BBC, as a supposed ‘UK’ news provider, should be in a frenzy to feed off. I saw this online: “In the US, private equity is responsible for 60% of the manufacturing bankruptci…",
+      "publishedAt": "2026-11-30T16:38:08.000Z"
     }
   },
   "https://cloakinginequity.com/": {
@@ -9495,15 +9495,15 @@
     }
   },
   "https://mitchteemley.com/": {
-    "lastPublished": "2026-11-29",
-    "lastChecked": "2026-11-29T15:44:26.868Z",
+    "lastPublished": "2026-11-30",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://mitchteemley.com/feed/",
     "latestArticle": {
-      "title": "Be the Light!",
-      "url": "https://mitchteemley.com/be-the-light-2/?utm_source=rss&utm_medium=rss&utm_campaign=be-the-light-2",
-      "summary": "Be the Light! Continue reading → The post Be the Light! appeared first on Mitch Teemley .",
-      "publishedAt": "2026-11-29T15:25:55.000Z"
+      "title": "Big Choices Are Hard",
+      "url": "https://mitchteemley.com/big-choices-are-hard-2/?utm_source=rss&utm_medium=rss&utm_campaign=big-choices-are-hard-2",
+      "summary": "Big Choices Are Hard. Jesus doesn't say that the majority of people choose the wrong path in life, but that the majority don’t choose at all. Continue reading → The post Big Choices Are Hard appeared…",
+      "publishedAt": "2026-11-30T15:55:25.000Z"
     }
   },
   "https://1sigfridsson.com/": {
@@ -9543,13 +9543,13 @@
   },
   "https://msamba.blog/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T12:44:29.109Z",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://msamba.blog/feed/",
     "latestArticle": {
-      "title": "Street Art Utopia (@streetartutopia.mastodon.online.ap.brid.gy) | Bottle of Notes — by Claes Oldenburg and Coosje van Bruggen in Middlesbrough, UK 🇬🇧",
-      "url": "https://msamba.blog/2026/11/30/street-art-utopia-ap-proxima-brid-gy-bottle-of-notes-by-claes-oldenburg-and-coosje-van-bruggen-in-middlesbrough-uk-%f0%9f%87%ac%f0%9f%87%a7/",
-      "publishedAt": "2026-11-30T12:36:54.000Z"
+      "title": "At -40°C This is How Mongolian Nomads Outsmart the Cold and the Wolves….",
+      "url": "https://msamba.blog/2026/11/30/at-40c-this-is-how-mongolian-nomads-outsmart-the-cold-and-the-wolves/",
+      "publishedAt": "2026-11-30T16:36:36.000Z"
     }
   },
   "https://acorneredgurl.wordpress.com/": {
@@ -11434,14 +11434,14 @@
   },
   "https://davidgpearce205.blog/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T11:44:30.135Z",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://davidgpearce205.blog/feed/",
     "latestArticle": {
-      "title": "My Christmas Classics 2 20 Facts about Christmas",
-      "url": "https://davidgpearce205.blog/2026/11/30/my-christmas-classics-2-20-facts-about-christmas-2/",
-      "summary": "Do you want to entertain/irritate friends and relatives with your Christmas knowledge? Do you have a quiz to set over the next few weeks? If you do, this could prove to be invaluable. 20 facts, well …",
-      "publishedAt": "2026-11-30T10:51:07.000Z"
+      "title": "My Blogmas Entries 2026",
+      "url": "https://davidgpearce205.blog/2026/11/30/my-blogmas-entries-2026/",
+      "summary": "30 NOVEMBER 2026 I start Blogmas 2026 tomorrow with 7 posts already written and an 8th underway! My first 5 days will follow the development of the Christmas TV adverts with the 5th day reflecting on…",
+      "publishedAt": "2026-11-30T16:17:56.000Z"
     }
   },
   "https://divinepedia.wordpress.com/": {
@@ -12281,15 +12281,15 @@
     }
   },
   "https://creditguruhq.com/": {
-    "lastPublished": "2026-11-26",
-    "lastChecked": "2026-11-26T14:44:28.667Z",
+    "lastPublished": "2026-11-30",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://creditguruhq.com/feed.xml",
     "latestArticle": {
-      "title": "5 return rules for Black Friday gift shoppers",
-      "url": "https://creditguruhq.com/blog/black-friday-gift-return-rules",
-      "summary": "Before you wrap a Black Friday gift, check whether it can go back, when it's due, what a return costs, and what the recipient needs to bring.",
-      "publishedAt": "2026-11-26T12:00:00.000Z"
+      "title": "3 virtual card checks for Capital One shoppers",
+      "url": "https://creditguruhq.com/blog/capital-one-virtual-card-checks",
+      "summary": "Before you pay online with a Capital One virtual card, confirm eligibility, check whether the number is tied to one store, and keep the receipt.",
+      "publishedAt": "2026-11-30T12:00:00.000Z"
     }
   },
   "https://pohortai.com.ua/": {
@@ -12444,25 +12444,26 @@
   },
   "https://animosbones.com/": {
     "lastPublished": "2026-11-26",
-    "lastChecked": "2026-11-26T03:03:45.975Z",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://animosbones.com/feed/",
     "latestArticle": {
-      "title": "Soon.",
-      "url": "https://animosbones.com/2026/11/25/soon/",
-      "publishedAt": "2026-11-26T02:47:53.000Z"
+      "title": "Deck the Halls in Shadows",
+      "url": "https://animosbones.com/2026/11/26/deck-the-halls-in-shadows/",
+      "summary": "Today I am thankful that I finally decided to change the way I celebrate the holidays. It may be darker; it will be filled with music and books. Why did it take me so long to get to this point? Why h…",
+      "publishedAt": "2026-11-26T16:15:21.000Z"
     }
   },
   "https://steviet3.wordpress.com/": {
-    "lastPublished": "2026-11-28",
-    "lastChecked": "2026-11-28T11:44:32.037Z",
+    "lastPublished": "2026-11-30",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://steviet3.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Another Money-Making Scheme",
-      "url": "https://steviet3.wordpress.com/2026/11/28/another-money-making-scheme/",
-      "summary": "Draft2Digital (D2D) have a new money-making scheme. They have thought up a ‘maintenance fee’, which authors have to pay annually. … Continue reading →",
-      "publishedAt": "2026-11-28T11:19:19.000Z"
+      "title": "Happy Days",
+      "url": "https://steviet3.wordpress.com/2026/11/30/happy-days-4/",
+      "summary": "Have you ever read a book that changed your opinion on something? View all responses It was after reading ‘The … Continue reading →",
+      "publishedAt": "2026-11-30T16:42:59.000Z"
     }
   },
   "https://thezeegalaxy.wordpress.com/": {
@@ -13551,8 +13552,8 @@
   },
   "https://uniqfox.me/": {
     "lastPublished": "2026-11-23",
-    "lastChecked": "2026-11-23T16:44:29.076Z",
-    "status": "success",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
+    "status": "unavailable",
     "feedUrl": "https://uniqfox.me/zine/rss.php?kind=main",
     "latestArticle": {
       "title": "Vicky 404",
@@ -13640,14 +13641,14 @@
   },
   "https://cryptonews.mobile/": {
     "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T15:44:28.381Z",
+    "lastChecked": "2026-11-30T16:44:29.453Z",
     "status": "success",
     "feedUrl": "https://cryptonews.mobile/feed.xml",
     "latestArticle": {
-      "title": "Strive buys 48 bitcoin for $3 million as holdings reach 43,452 BTC",
-      "url": "https://cryptonews.mobile/brief/strive-buys-48-bitcoin-for-3-million-as-holdings-reach-43452-btc",
-      "summary": "Strive bought 48 bitcoin for about $3 million last week at an average of $62,257 per coin, lifting its holdings to 43,452 BTC. The purchase was disclosed in an 8-K filing and a post from CEO Matt Col…",
-      "publishedAt": "2026-11-30T15:17:36.000Z"
+      "title": "Bitcoin ETFs post fifth weekly outflow of $1.64 billion",
+      "url": "https://cryptonews.mobile/brief/bitcoin-etfs-post-fifth-weekly-outflow-of-164-billion",
+      "summary": "U.S. spot Bitcoin ETFs recorded $1.64 billion in net outflows during Nov. 23 to 27, extending their weekly losing streak. Every trading session was negative. November withdrawals reached $5.78 billio…",
+      "publishedAt": "2026-11-30T16:03:43.000Z"
     }
   },
   "https://usefreetools.net/": {

@@ -227,14 +227,14 @@
   },
   "https://liberalengland.blogspot.com/": {
     "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-01T10:44:30.851Z",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://liberalengland.blogspot.com/feeds/posts/default",
     "latestArticle": {
-      "title": "Italian court fines Netflix over movie joke about Michelangelo’s David’s penis",
-      "url": "https://liberalengland.blogspot.com/2026/12/italian-court-fines-netflix-over-movie.html",
-      "summary": "The Guardian wins our Headline of the Day Award. As one of the judges remarked, €400,000 is a stiff fine.",
-      "publishedAt": "2026-12-01T10:38:46.698Z"
+      "title": "The Joy of Six 1615",
+      "url": "https://liberalengland.blogspot.com/2026/12/the-joy-of-six-1615.html",
+      "summary": "\"Living through a global resurgence of fascism, the greatest difficulty has proved to be not arguing against it, but convincing non-fascists that fascism’s adherents really mean it. That they believe…",
+      "publishedAt": "2026-12-01T16:50:12.281Z"
     }
   },
   "https://literarybritain.co.uk/blog/": {
@@ -400,8 +400,8 @@
   },
   "https://davidgerard.co.uk/blockchain/": {
     "lastPublished": "2026-11-10",
-    "lastChecked": "2026-12-01T16:44:31.496Z",
-    "status": "success",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
+    "status": "unavailable",
     "feedUrl": "https://davidgerard.co.uk/blockchain/feed/",
     "latestArticle": {
       "title": "The Ethereum Foundation is officially a corporate suicide cult",
@@ -820,14 +820,14 @@
   },
   "https://cupofjo.com/": {
     "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-01T16:44:31.496Z",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://cupofjo.com/comments/feed/",
     "latestArticle": {
-      "title": "Comment on 8 Readers Gush Over Their Adorable Pets by ABN",
-      "url": "https://cupofjo.com/2026/11/30/cup-of-jo-readers-share-their-pets/#comment-3587668",
-      "summary": "In reply to Grace . Yes, that actually made me laugh out loud when I read it!",
-      "publishedAt": "2026-12-01T16:28:26.000Z"
+      "title": "Comment on 8 Readers Gush Over Their Adorable Pets by Lori",
+      "url": "https://cupofjo.com/2026/11/30/cup-of-jo-readers-share-their-pets/#comment-3587678",
+      "summary": "In reply to Lindsay . Why is it that the sound of a person chewing is truly disgusting. Yet hearing a dog crunch through a treat, mouth open wide is incredibly endearing!",
+      "publishedAt": "2026-12-01T17:19:19.000Z"
     }
   },
   "https://dansinker.com/blog/": {
@@ -1258,8 +1258,8 @@
   },
   "https://paulgraham.com/articles.html": {
     "lastPublished": null,
-    "lastChecked": "2026-12-01T16:44:31.496Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
+    "status": "unknown",
     "feedUrl": "https://paulgraham.com/"
   },
   "https://notes.peteashton.com/": {
@@ -1657,15 +1657,15 @@
     }
   },
   "https://css-tricks.com/": {
-    "lastPublished": "2026-11-30",
-    "lastChecked": "2026-12-01T12:44:31.012Z",
+    "lastPublished": "2026-12-01",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://css-tricks.com/feed/",
     "latestArticle": {
-      "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
-      "url": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
-      "summary": "When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope. O…",
-      "publishedAt": "2026-11-30T14:51:09.000Z"
+      "title": "alpha()",
+      "url": "https://css-tricks.com/almanac/functions/a/alpha/",
+      "summary": "The CSS alpha() function takes a relative color and adds transparency to it. alpha() originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+      "publishedAt": "2026-12-01T17:39:54.000Z"
     }
   },
   "https://davidwalsh.name/": {
@@ -1758,13 +1758,13 @@
   },
   "https://hackernoon.com/": {
     "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-01T11:44:31.786Z",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://hackernoon.com/feed",
     "latestArticle": {
-      "url": "https://hackernoon.com/modernizing-ai-written-codebases-without-a-rewrite?source=rss",
-      "summary": "Shipping an MVP with an AI coding agent over a rainy weekend feels like magic. Maintaining that same codebase six months later feels like defusing a bomb.",
-      "publishedAt": "2026-12-01T10:24:52.000Z"
+      "url": "https://hackernoon.com/the-day-an-ai-raised-an-ai-and-i-became-the-lab-assistant-shouting-klingon?source=rss",
+      "summary": "How an AI agent and an engineer built an offline Klingon speech recognizer for Android using frozen encoders, synthetic voices, and scarce human recordings.",
+      "publishedAt": "2026-12-01T17:00:02.000Z"
     }
   },
   "https://www.homeautomationguy.io/": {
@@ -1781,14 +1781,14 @@
   },
   "https://www.ispreview.co.uk/": {
     "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-01T15:44:33.479Z",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://www.ispreview.co.uk/index.php/feed",
     "latestArticle": {
-      "title": "Sure’s 5G rollout on Guernsey, Jersey and the Isle of Man boosted by new fibre links",
-      "url": "https://www.ispreview.co.uk/index.php/2026/12/sures-5g-rollout-on-guernsey-jersey-and-the-isle-of-man-boosted-by-new-fibre-links.html",
-      "summary": "Broadband and mobile operator Sure , which is busy deploying their latest 5G mobile network across the islands of Guernsey, Jersey and the Isle of Man, has confirmed that they’re adopting Adtran’s FS…",
-      "publishedAt": "2026-12-01T15:05:41.000Z"
+      "title": "BT Business customers struggling to pay bills as UK account page still offline",
+      "url": "https://www.ispreview.co.uk/index.php/2026/12/bt-business-customers-struggling-to-pay-bills-as-uk-account-page-still-offline.html",
+      "summary": "Customers of communications and broadband provider BT Business have been unable to easily pay their bills and manage their accounts for several days, which began after the UK telecoms provider’s onli…",
+      "publishedAt": "2026-12-01T17:16:26.000Z"
     }
   },
   "https://itsfoss.com/": {
@@ -2889,14 +2889,14 @@
   },
   "https://readceltic.com/": {
     "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-01T16:44:31.496Z",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://readceltic.com/feed/",
     "latestArticle": {
-      "title": "Celtic’s Nancy AGM revelations leave Nicholson’s credibility in tatters",
-      "url": "https://readceltic.com/2026/12/01/celtic-agm-nancy-revelations-michael-nicholson/",
-      "summary": "The revelations surrounding Wilfried Nancy’s appointment at today’s Celtic AGM should have serious consequences for those responsible for The post Celtic’s Nancy AGM revelations leave Nicholson’s cre…",
-      "publishedAt": "2026-12-01T16:42:52.000Z"
+      "title": "Celtic board’s resistance to scrutiny exposes its staggering hypocrisy",
+      "url": "https://readceltic.com/2026/12/01/celtic-board-agm-security-review-hypocrisy/",
+      "summary": "Of everything discussed at today’s Celtic AGM, Resolution 17 arguably exposes one of the most disturbing aspects of The post Celtic board’s resistance to scrutiny exposes its staggering hypocrisy app…",
+      "publishedAt": "2026-12-01T16:48:58.000Z"
     }
   },
   "https://thecelticstar.com/": {
@@ -3006,20 +3006,20 @@
   },
   "https://retrogametalk.com/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-01T11:44:31.786Z",
-    "status": "unknown",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
+    "status": "unavailable",
     "feedUrl": "https://retrogametalk.com/data/assets/logo/RGT_Icon_Black.svg"
   },
   "https://www.timeextension.com/": {
     "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-01T16:44:31.496Z",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://www.timeextension.com/feeds/latest",
     "latestArticle": {
-      "title": "Arcade Archives Winter Sale Has Officially Kicked Off, Offering Up To 50% Off 20 Of Its Reissued Classics",
-      "url": "https://www.timeextension.com/#article-209846",
-      "summary": "The sale lasts until December 21st, 2026. Arcade Archives' Winter sale is officially upon us, giving players a chance to pick up 20 titles from the long-running series of arcade reissues at reduced p…",
-      "publishedAt": "2026-12-01T16:30:00.000Z"
+      "title": "Interview: 'I Have Never Stopped Being Creative' - What Rare Co-Founder Tim Stamper Did Next",
+      "url": "https://www.timeextension.com/#article-209680",
+      "summary": "\"Our desire to expand onto mobile devices had been thwarted where we were\". It's no exaggeration to say that Tim and Chris Stamper are two of the most important figures in the world of video game dev…",
+      "publishedAt": "2026-12-01T17:00:00.000Z"
     }
   },
   "https://www.arcadeattack.co.uk/": {
@@ -3060,8 +3060,8 @@
   },
   "https://humbledollar.com/": {
     "lastPublished": "2026-11-29",
-    "lastChecked": "2026-11-29T17:44:29.067Z",
-    "status": "success",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
+    "status": "unavailable",
     "feedUrl": "https://humbledollar.com/feed/",
     "latestArticle": {
       "title": "2029 Tax Changes?",
@@ -3120,14 +3120,14 @@
   },
   "https://9to5linux.com/": {
     "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-01T14:44:31.004Z",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://9to5linux.com/feed",
     "latestArticle": {
-      "title": "OpenSSL 4.1.1 Is Out as a Security Patch Release Addressing 16 Vulnerabilities",
-      "url": "https://9to5linux.com/openssl-4-1-1-is-out-as-a-security-patch-release-addressing-16-vulnerabilities",
-      "summary": "OpenSSL 4.1.1 open-source TLS/SSL and crypto library is now available for download with various security patches and bug fixes. The post OpenSSL 4.1.1 Is Out as a Security Patch Release Addressing 16…",
-      "publishedAt": "2026-12-01T14:39:03.000Z"
+      "title": "COSMIC 1.12 Desktop Environment Released with COSMIC Theme Constellations",
+      "url": "https://9to5linux.com/cosmic-1-12-desktop-environment-released-with-cosmic-theme-constellations",
+      "summary": "COSMIC 1.12 desktop environment is now available with built-in themes bundled with wallpaper, colors, icons, and fonts, for both dark and light modes. The post COSMIC 1.12 Desktop Environment Release…",
+      "publishedAt": "2026-12-01T16:49:08.000Z"
     }
   },
   "https://lwn.net/": {
@@ -3538,15 +3538,15 @@
     }
   },
   "https://thefigureinquestion.com/": {
-    "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T17:44:28.572Z",
+    "lastPublished": "2026-12-01",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://thefigureinquestion.com/feed/",
     "latestArticle": {
-      "title": "#4168: Kylun",
-      "url": "https://thefigureinquestion.com/2026/11/30/4168-kylun/",
-      "summary": "KYLUN X-MEN (TOY BIZ) “When young Colin McKay passed through an interdimensional rift, he found himself in a barbaric alternate universe. Growing up to become the warrior Kylun, he championed the cau…",
-      "publishedAt": "2026-11-30T17:00:14.000Z"
+      "title": "#4169: Batgirl",
+      "url": "https://thefigureinquestion.com/2026/12/01/4169-batgirl/",
+      "summary": "BATGIRL SUPER POWERS (McFARLANE) “Barbara Gordon redefined what it meant to be a self-made hero when she crafted her own costume and joined Batman’s crusade right under her father’s nose” While I hav…",
+      "publishedAt": "2026-12-01T17:00:31.000Z"
     }
   },
   "https://figureoftheday.blogspot.com/": {
@@ -3755,8 +3755,8 @@
   },
   "https://www.suppermariobroth.com/": {
     "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-01T04:44:31.668Z",
-    "status": "success",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
+    "status": "unavailable",
     "feedUrl": "https://www.suppermariobroth.com/rss",
     "latestArticle": {
       "title": "In Super Mario 64, one of the Red Coins in Cool, Cool Mountain is found next to an ice pillar. This&hellip;",
@@ -4529,14 +4529,14 @@
   },
   "https://www.ianvisits.co.uk/articles/": {
     "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-01T16:44:31.496Z",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://www.ianvisits.co.uk/articles/feed/",
     "latestArticle": {
-      "title": "Help an ex-London Underground steam train return to passenger service",
-      "url": "https://www.ianvisits.co.uk/articles/help-an-ex-london-underground-steam-train-return-to-passenger-service-93996/",
-      "summary": "A nearly 130-year old steam locomotive that once hauled passengers on the London Underground could return to passenger service once again. Read more ›",
-      "publishedAt": "2026-12-01T16:00:22.000Z"
+      "title": "The London Buzz – 1st Dec 2026",
+      "url": "https://www.ianvisits.co.uk/articles/the-london-buzz-1st-dec-2026-94525/",
+      "summary": "Today’s London news round-up: Read more ›",
+      "publishedAt": "2026-12-01T17:00:58.000Z"
     }
   },
   "https://trueadventureseeker.com/": {
@@ -4786,14 +4786,14 @@
   },
   "https://londonist.com/": {
     "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-01T10:44:30.851Z",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://londonist.com/feed/",
     "latestArticle": {
-      "title": "Stony Jack And The Lost Jewels of Cheapside: An Extract",
-      "url": "https://londonist.com/london/books-and-poetry/stone-jack-and-the-lost-jewels-of-cheapside",
-      "summary": "\"The stuff of boyhood dreams.\"",
-      "publishedAt": "2026-12-01T10:30:02.000Z"
+      "title": "Michael Caine Was The Quintessential London Actor",
+      "url": "https://londonist.com/london/features/michael-caine-london",
+      "summary": "\"I'm watching London being built back up, and it's so lovely.\"",
+      "publishedAt": "2026-12-01T17:21:02.000Z"
     }
   },
   "https://priorprobability.com/": {
@@ -5363,14 +5363,14 @@
   },
   "https://www.ibroxnoise.co.uk/": {
     "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-01T16:44:31.496Z",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://www.ibroxnoise.co.uk/feed/",
     "latestArticle": {
-      "title": "Early days, but top of the league is seismic for Rangers",
-      "url": "https://www.ibroxnoise.co.uk/2026/12/rangers-title-turnaround/",
-      "summary": "Did the SPL title change hands on the weekend of the 28th of November? Rangers, as we all know, secured a massive and critical victory over Falkirk in the dying seconds thanks to VAR. Let’s not kid o…",
-      "publishedAt": "2026-12-01T15:53:35.000Z"
+      "title": "Kevin Kelsy at Rangers: Six goals in and McInnes wants more",
+      "url": "https://www.ibroxnoise.co.uk/2026/12/kevin-kelsy-at-rangers/",
+      "summary": "Derek McInnes sounds genuinely pleased with Kevin Kelsy, and you can see why. The Venezuelan came off the bench against Falkirk and gave Rangers the goal they desperately needed. However, McInnes als…",
+      "publishedAt": "2026-12-01T17:19:41.000Z"
     }
   },
   "https://mancityblog.com/": {
@@ -5387,13 +5387,13 @@
   },
   "https://cityxtra.co.uk/": {
     "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-01T16:44:31.496Z",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://cityxtra.co.uk/rss/CITYXTRA/full",
     "latestArticle": {
-      "url": "https://cityxtra.co.uk/CITYXTRA/news/clever-intelligent-humble---enzo-maresca-praises-ayyoub-bouaddi-following-starring-performance-against-arsenal",
-      "summary": "Enzo Maresca has praised Ayyoub Bouaddi following his remarkable performance for Manchester City against Arsenal and says he seems as though he has been playing in England since he was born.",
-      "publishedAt": "2026-12-01T15:45:18.000Z"
+      "url": "https://cityxtra.co.uk/CITYXTRA/transfers/manchester-city-scouts-travel-to-under-17-world-cup-in-qatar-for-bayer-leverkusen-and-inter-milan-starlets",
+      "summary": "Talent spotters at Manchester City have identified three young Algerian starlets and are now expected to send officials to check in on their on-field progress at the ongoing 2026 FIFA Under-17 World …",
+      "publishedAt": "2026-12-01T16:45:19.000Z"
     }
   },
   "https://www.sarasoueidan.com/": {
@@ -5511,14 +5511,14 @@
   },
   "https://humanizingthevacuum.wordpress.com/": {
     "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-01T15:44:33.479Z",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://humanizingthevacuum.wordpress.com/feed/",
     "latestArticle": {
-      "title": "‘Their deaths have left me less defined’: World AIDS Day 2026",
-      "url": "https://humanizingthevacuum.wordpress.com/2026/12/01/their-deaths-have-left-me-less-defined-world-aids-day-2026/",
-      "summary": "Only James Merrill rivaled Thom Gunn as a chronicler of male gay life in the late twentieth century. In 1992, the British poet published a slim remarkable volume called The Man with Night Sweats abou…",
-      "publishedAt": "2026-12-01T15:04:00.000Z"
+      "title": "Chronicle of a life foreclosed",
+      "url": "https://humanizingthevacuum.wordpress.com/2026/12/01/chronicle-of-a-life-foreclosed-2/",
+      "summary": "(NB: Every year I add a new autobiographical crinkle. Thanks for reading) The boy spent hours bouncing a rubber ball against a wall. The boy had problems. At the time, my mom said, she minded her mot…",
+      "publishedAt": "2026-12-01T17:29:49.000Z"
     }
   },
   "https://neveenwood.com/": {
@@ -5945,13 +5945,13 @@
   },
   "https://www.manton.org/": {
     "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-01T15:44:33.479Z",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://www.manton.org/feed.xml",
     "latestArticle": {
-      "url": "https://www.manton.org/2026/12/01/manual-play-is-a-clever.html",
-      "summary": "Manual Play is a clever idea: discover music by following RSS feeds, then it matches up the song in Apple Music for playback. We need more apps like this built on the open web.",
-      "publishedAt": "2026-12-01T15:25:00.000Z"
+      "url": "https://www.manton.org/2026/12/01/browsing-the-filmography-for-michael.html",
+      "summary": "Browsing the filmography for Michael Caine. It’s ridiculously long. What a career, lots of favorites in there. And it’s the season for a rewatch of Muppet Christmas Carol. Rest in peace.",
+      "publishedAt": "2026-12-01T17:37:54.000Z"
     }
   },
   "https://prettyspooky.life/": {
@@ -6570,14 +6570,14 @@
   },
   "https://marginalrevolution.com/": {
     "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-01T12:44:31.012Z",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://marginalrevolution.com/feed",
     "latestArticle": {
-      "title": "The Further Misadventures of Cliff Booth",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-further-misadventures-of-cliff-booth.html?utm_source=rss&utm_medium=rss&utm_campaign=the-further-misadventures-of-cliff-booth",
-      "summary": "The Further Mis-Adventures of Cliff Booth—written by Quentin Tarantino and directed by David Fincher—is a sequel of sorts to Once Upon a Time… in Hollywood, and it’s a blast: a thoroughly enjoyable 2…",
-      "publishedAt": "2026-12-01T12:17:11.000Z"
+      "title": "Michael Caine, RIP",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/michael-caine-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=michael-caine-rip",
+      "summary": "Sleuth (1972) is a wonderful movie. Of course he had many others. The post Michael Caine, RIP appeared first on Marginal REVOLUTION .",
+      "publishedAt": "2026-12-01T17:38:32.000Z"
     }
   },
   "https://leancrew.com/all-this/": {
@@ -7084,14 +7084,14 @@
   },
   "https://galacticjourney.org/": {
     "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-01T11:44:31.786Z",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://galacticjourney.org/comments/feed/",
     "latestArticle": {
-      "title": "Comment on [February 14, 1969]  Like a circle in a spiral; like a wheel within a wheel (Star Trek:  \"The Lights of Zetar\") by Goa Game",
-      "url": "https://galacticjourney.org/february-14-1969-like-a-circle-in-a-spiral-like-a-wheel-within-a-wheel-star-trek-the-lights-of-zetar/#comment-279545",
-      "summary": "What a fascinating exploration of \"The Lights of Zetar\"! The imagery of circles and spirals perfectly encapsulates the complexities of time and memory in Star Trek. I love how you connected these the…",
-      "publishedAt": "2026-12-01T11:15:53.000Z"
+      "title": "Comment on [November 30, 1971]  Just Peace (December 1971 Analog) by 89 Chemistry",
+      "url": "https://galacticjourney.org/november-30-1971-just-peace-december-1971-analog/#comment-279550",
+      "summary": "Launching satellites from an oil rig was a surprising development for me. Oh, the range of implications!... You missed a magazine back in February or March: The 196-page Worlds of Tomorrow (issue 26;…",
+      "publishedAt": "2026-12-01T17:31:50.000Z"
     }
   },
   "https://www.thephoblographer.com/": {
@@ -7120,26 +7120,26 @@
   },
   "https://nstperfume.com/": {
     "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-01T16:44:31.496Z",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://nstperfume.com/feed/",
     "latestArticle": {
-      "title": "She’s here",
-      "url": "https://nstperfume.com/2026/12/01/shes-here/",
-      "summary": "Mariah Carey for the (perfume-free) Gucci Holiday spot.",
-      "publishedAt": "2026-12-01T15:32:53.000Z"
+      "title": "The daily lemming",
+      "url": "https://nstperfume.com/2026/12/01/the-daily-lemming-1977/",
+      "summary": "From Chloé, Atelier des Fleurs Santalum Perfumed Soap: \"Upon contact with water, this perfumed soap lathers into an airy, skin-soothing foam. Infused with the line's signature fragrance Santalum, it …",
+      "publishedAt": "2026-12-01T15:42:04.000Z"
     }
   },
   "https://www.askamanager.org/": {
     "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-01T16:44:31.496Z",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://www.askamanager.org/feed",
     "latestArticle": {
-      "title": "update: my boss’s ADHD wastes our charity’s money",
-      "url": "https://www.askamanager.org/2026/12/update-my-bosss-adhd-wastes-our-charitys-money.html",
-      "summary": "It’s “where are you now?” month at Ask a Manager, and all December I’m running updates from people who had their letters here answered in the past. There will be more posts than usual this week, so k…",
-      "publishedAt": "2026-12-01T15:59:13.000Z"
+      "title": "employee’s drinking is affecting her work",
+      "url": "https://www.askamanager.org/2026/12/employees-drinking-is-affecting-her-work.html",
+      "summary": "There will be more posts than usual this week, so keep checking back throughout the day. A reader writes: An employee at our organization, Jane, is outstanding at her job … and also clearly needs hel…",
+      "publishedAt": "2026-12-01T17:29:45.000Z"
     }
   },
   "https://blog.avas.space/": {
@@ -7546,14 +7546,14 @@
   },
   "https://www.worldofreel.com/": {
     "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-01T16:44:31.496Z",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://www.worldofreel.com/blog?format=rss",
     "latestArticle": {
-      "title": "Sight and Sound's Top 10 of 2026 Led by ‘Fatherland,' ‘All of a Sudden' and ‘You Can See Everything'",
-      "url": "https://www.worldofreel.com/blog/2026/12/1/sight-and-sound",
-      "summary": "Hundreds of critics sent their top tens to Sight and Sound magazine. This year's results have leaked, and Paweł Pawlikowski's \"Fatherland\" takes the top spot.",
-      "publishedAt": "2026-12-01T16:45:59.000Z"
+      "title": "New York Film Critics Circle 2026 Winners (Updating Live): Antonio Banderas Wins Supporting Actor for ‘Tony’!",
+      "url": "https://www.worldofreel.com/blog/2026/12/1/new-york-film-critics-circle-2026-winners-updating-live-james-gray-wins-best-director-for-paper-tiger",
+      "summary": "The New York Film Critics Circle (NYFCC), the most important critics group in the country, is voting on its 2026 awards right now. Voting started at around 9am ET. Winners are announced one at a time",
+      "publishedAt": "2026-12-01T17:30:00.000Z"
     }
   },
   "https://fossilhuntress.blogspot.com/": {
@@ -7706,14 +7706,14 @@
   },
   "https://thesicktimes.org/": {
     "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-01T16:44:31.496Z",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://thesicktimes.org/feed/",
     "latestArticle": {
-      "title": "National COVID-19 trends, December 1",
-      "url": "https://thesicktimes.org/2026/12/01/national-covid-19-trends-december-1/?utm_source=rss&utm_medium=rss&utm_campaign=national-covid-19-trends-december-1",
-      "summary": "COVID-19 levels are high and rising across much of the U.S., as we are already well into the second wave of the year. Levels are likely higher in many places than the latest data reflect, as our numb…",
-      "publishedAt": "2026-12-01T16:41:57.000Z"
+      "title": "Research updates, December 1",
+      "url": "https://thesicktimes.org/2026/12/01/research-updates-december-1/?utm_source=rss&utm_medium=rss&utm_campaign=research-updates-december-1",
+      "summary": "COVID-19 can increase the risk of first-time blood clots as long as 4.5 years after infection, according to a new study in the Journal of the American Heart Association. The post Research updates, De…",
+      "publishedAt": "2026-12-01T17:04:48.000Z"
     }
   },
   "https://clothesinbooks.blogspot.com/": {
@@ -7742,9 +7742,9 @@
   },
   "https://www.neatorama.com/": {
     "lastPublished": "2026-10-25",
-    "lastChecked": "2026-12-01T16:44:31.496Z",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "unknown",
-    "feedUrl": "https://www.neatorama.com/feed.xml",
+    "feedUrl": "https://www.neatorama.com/feed/",
     "latestArticle": {
       "title": "The Other Pictures of Dorothea Lange's Migrant Mother",
       "url": "https://www.neatorama.com/2026/10/25/The-Other-Pictures-of-Dorothea-Langes-Migrant-Mother/",
@@ -8584,8 +8584,8 @@
   },
   "https://startprepping.co.uk/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-01T16:44:31.496Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
+    "status": "unknown",
     "feedUrl": "https://startprepping.co.uk/index.xml"
   },
   "https://www.thebugout.co.uk/blog": {
@@ -8596,8 +8596,8 @@
   },
   "https://pr3p.co.uk/pr3p-blog/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-01T16:44:31.496Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
+    "status": "unknown",
     "feedUrl": "https://pr3p.co.uk/index.xml"
   },
   "https://preppersonly.co.uk/survival-blog": {
@@ -8667,13 +8667,13 @@
   },
   "https://kmflett.blog/": {
     "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-01T14:44:31.004Z",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://kmflett.blog/feed/atom/",
     "latestArticle": {
-      "url": "https://kmflett.blog/2026/12/01/historians-say-goldsmiths-college-tour-of-destruction-must-end-as-history-dept-threatened-with-closure/",
-      "summary": "The London Socialist Historians Group which organises the socialist history seminar at the Institute of Historical Research has called for Goldsmiths College to end its tour of destruction as it prop…",
-      "publishedAt": "2026-12-01T14:31:53.000Z"
+      "url": "https://kmflett.blog/2026/12/01/michael-caine-1933-2026-his-impact-on-britain-in-the-mid-1960s/",
+      "summary": "Michael Caine who has died aged 93 was without question one of the most impactful of post 1945 British actors and perhaps particularly in the 1960s. The impact may not always have been what Caine was…",
+      "publishedAt": "2026-12-01T17:36:22.000Z"
     }
   },
   "https://mleddy.blogspot.com/": {
@@ -8777,15 +8777,15 @@
     }
   },
   "https://thesquigglelinecafe.wordpress.com/": {
-    "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T17:44:28.572Z",
+    "lastPublished": "2026-12-01",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://thesquigglelinecafe.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Christmas Tunes: Hawaiian Style",
-      "url": "https://thesquigglelinecafe.wordpress.com/2026/11/30/christmas-tunes-hawaiian-style/",
-      "summary": "Mondays are for Multimedia What do you think of when I say the words Christmas Season? Do you automatically think of a winter wonderland? Chestnuts roasting on an open fire? Jack Frost nipping at you…",
-      "publishedAt": "2026-11-30T16:56:29.000Z"
+      "title": "Back to 1994…",
+      "url": "https://thesquigglelinecafe.wordpress.com/2026/12/01/back-to-1994/",
+      "summary": "Tuesdays are for Tunes I can’t believe it has taken me until December to throw Green Day into the mix of Tuesdays are for Tunes. I have been enjoying listening to all the suggestions that came in fro…",
+      "publishedAt": "2026-12-01T16:55:27.000Z"
     }
   },
   "https://bloomplantednorth.blog/": {
@@ -9426,14 +9426,14 @@
   },
   "https://talkingupscotlandtwo.com/": {
     "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-01T15:44:33.479Z",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://talkingupscotlandtwo.com/feed/",
     "latestArticle": {
-      "title": "80% or more of those awaiting psychological treatment seen on time for four years",
-      "url": "https://talkingupscotlandtwo.com/2026/12/01/80-or-more-of-those-awaiting-psychological-treatment-seen-on-time-for-four-years/",
-      "summary": "From Psychological therapies waiting times Quarter ending September 2026, published today, the above and: This quarterly release by Public Health Scotland (PHS) provides an update on how long people …",
-      "publishedAt": "2026-12-01T15:36:49.000Z"
+      "title": "Once more NHS Scotland is resourced to carry out 98% of planned operations in a 5 year trend of generally increasing numbers",
+      "url": "https://talkingupscotlandtwo.com/2026/12/01/once-more-nhs-scotland-is-resourced-to-carry-out-98-of-planned-operations-in-a-5-year-trend-of-generally-increasing-numbers/",
+      "summary": "From Cancelled planned operations Month ending 31 October 2026 published today, the above and: There were 26,195 operations planned to take place across NHS Scotland. This is 6% lower (-1,667) than t…",
+      "publishedAt": "2026-12-01T17:18:32.000Z"
     }
   },
   "https://cloakinginequity.com/": {
@@ -9665,11 +9665,11 @@
   },
   "https://2e0mca.uk/": {
     "lastPublished": "2026-11-26",
-    "lastChecked": "2026-12-01T14:44:31.004Z",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://2e0mca.uk/feed/",
     "latestArticle": {
-      "title": "Street views — Street corner views — CFFC",
+      "title": "Street views — Street corner views — CFFC",
       "url": "https://2e0mca.uk/2026/11/26/street-views-street-corner-views-cffc/",
       "summary": "We’re meeting on the corner for this week’s Fun Foto Challenge 😎 On the corner of Hendon Lane and Victoria Avenue stands the old Manor Farm Dairy shop… O’Doherty’s Volvo reverses a lowbed trailer int…",
       "publishedAt": "2026-11-26T13:26:49.000Z"
@@ -9688,15 +9688,15 @@
     }
   },
   "https://anyelement.wordpress.com/": {
-    "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T15:44:28.381Z",
+    "lastPublished": "2026-12-01",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://anyelement.wordpress.com/feed/",
     "latestArticle": {
-      "title": "You Get Down To Their Level Just to Get To Them",
-      "url": "https://anyelement.wordpress.com/2026/11/30/you-get-down-to-their-level-just-to-get-to-them/",
-      "summary": "Sometimes being your usual self cannot help you reach the people you want to reach. Most would try to get down to their level because they believe that is the necessity to get to them. It’s pretty ir…",
-      "publishedAt": "2026-11-30T14:57:46.000Z"
+      "title": "The Dead Ringer",
+      "url": "https://anyelement.wordpress.com/2026/12/01/the-dead-ringer/",
+      "summary": "A sight, that you have seen before But by bit, straight out of the lore One fist and action, reminds you of someone The one who has the same fist, but it was the one The reminder of what you witness,…",
+      "publishedAt": "2026-12-01T16:32:57.000Z"
     }
   },
   "https://occupy25.com/": {
@@ -9928,14 +9928,14 @@
   },
   "https://retiredkalam.com/": {
     "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-01T07:44:28.648Z",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://retiredkalam.com/feed/",
     "latestArticle": {
-      "title": "Celebration of Team Spirit and Passion..",
-      "url": "https://retiredkalam.com/2026/12/01/celebration-of-team-spirit-and-passion/",
-      "summary": "What’s something you’re proud of that doesn’t come with Winning trophy ! View all responses Hello, dear friends! I hope this blog finds you in a cheerful and energetic mood. Today’s writing prompt, “…",
-      "publishedAt": "2026-12-01T07:11:43.000Z"
+      "title": "# एक कोशिश और…",
+      "url": "https://retiredkalam.com/2026/12/01/%e0%a4%8f%e0%a4%95-%e0%a4%95%e0%a5%8b%e0%a4%b6%e0%a4%bf%e0%a4%b6-%e0%a4%94%e0%a4%b0-3/",
+      "summary": "यह कविता बीते हुए पलों, अधूरे सपनों और टूटती उम्मीदों के बीच जीवन को नए सिरे से जीने का संदेश देती है। अतीत की यादों में खोने के बजाय, उनसे सीख लेकर आगे बढ़ना ही जीवन का सार है। क्योंकि... Read More ›",
+      "publishedAt": "2026-12-01T17:06:12.000Z"
     }
   },
   "https://lovetravellingblog.com/": {
@@ -10633,15 +10633,15 @@
     }
   },
   "https://womenenvironmentcom.travel.blog/": {
-    "lastPublished": "2026-11-30",
-    "lastChecked": "2026-11-30T18:44:32.307Z",
+    "lastPublished": "2026-12-01",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://womenenvironmentcom.travel.blog/feed/",
     "latestArticle": {
-      "title": "Chipko’s Women: How a Village Movement Taught India to Protect Its Trees",
-      "url": "https://womenenvironmentcom.travel.blog/2026/11/30/chipkos-women-how-a-village-movement-taught-india-to-protect-its-trees/",
-      "summary": "The Spark at Reni The village of Reni (also spelled Raini) in Chamoli district, Uttarakhand, sits above the Alaknanda river. After devastating floods in 1970, local people were already anxious about …",
-      "publishedAt": "2026-11-30T18:24:52.000Z"
+      "title": "Maiti Andolan: Uttarakhand’s Tradition of Planting a Tree at Weddings",
+      "url": "https://womenenvironmentcom.travel.blog/2026/12/01/maiti-andolan-uttarakhands-tradition-of-planting-a-tree-at-weddings/",
+      "summary": "What “Maiti” Means In Garhwali and Kumaoni, maiti refers to a married woman’s parental home. The Maiti Andolan, or Maiti movement, began as a way to connect that emotional bond with the forest. How I…",
+      "publishedAt": "2026-12-01T17:41:34.000Z"
     }
   },
   "https://kevinandry.wordpress.com/": {
@@ -12045,15 +12045,15 @@
     }
   },
   "https://kentwayne.com/": {
-    "lastPublished": "2026-11-29",
-    "lastChecked": "2026-11-29T13:44:29.945Z",
+    "lastPublished": "2026-12-01",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://kentwayne.com/feed/",
     "latestArticle": {
-      "title": "On my creative process…",
-      "url": "https://kentwayne.com/2026/11/29/on-my-creative-process-38/",
-      "summary": "I feel like it’s a common misconception that writers must be able to write great stuff right off the bat–that they must be able to write well without effort. I don’t think that’s true at all. If anyt…",
-      "publishedAt": "2026-11-29T13:00:00.000Z"
+      "title": "Musings",
+      "url": "https://kentwayne.com/2026/12/01/musings-1848/",
+      "summary": "I suspect there's a difference between negativity that naturally arises, without any prompting or deliberation, and negativity that arises through willful focus. I suspect natural negativity is meant…",
+      "publishedAt": "2026-12-01T13:00:00.000Z"
     }
   },
   "https://mohawkvalleygirl.com/": {
@@ -12274,11 +12274,11 @@
   },
   "https://dafy.site/en/": {
     "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-01T16:44:31.496Z",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://dafy.site/feed/",
     "latestArticle": {
-      "title": "«Хроники Морграда»: как устроен ролевой сервер по Gothic II",
+      "title": "«Хроники Морграда» — как устроен ролевой сервер по Gothic II",
       "url": "https://dafy.site/gothic-2-news-morgrad-rts/",
       "summary": "«Хроники Морграда» (Chronicles of Morgrad) – ролевой сервер по Gothic II, где игроки создают общую историю от лица своих персонажей. Как устроена такая игра и зачем ее ведущему управлять целыми отряд…",
       "publishedAt": "2026-12-01T16:37:47.000Z"
@@ -14059,13 +14059,13 @@
   },
   "https://harmonicdissent.com/": {
     "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-01T16:44:31.496Z",
+    "lastChecked": "2026-12-01T17:44:32.927Z",
     "status": "success",
     "feedUrl": "https://harmonicdissent.com/index.xml",
     "latestArticle": {
-      "title": "Making Things Without Permission",
-      "url": "https://harmonicdissent.com/posts/making-things-without-permission/",
-      "publishedAt": "2026-12-01T16:01:19.000Z"
+      "title": "The Rebrand",
+      "url": "https://harmonicdissent.com/posts/the-rebrand/",
+      "publishedAt": "2026-12-01T17:34:08.000Z"
     }
   },
   "https://musicaldemon.com/": {

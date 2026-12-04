@@ -591,9 +591,9 @@
   },
   "https://drwho.virtadpt.net/": {
     "lastPublished": "2026-11-18",
-    "lastChecked": "2026-12-01T12:44:31.012Z",
+    "lastChecked": "2026-12-04T11:44:28.875Z",
     "status": "success",
-    "feedUrl": "https://drwho.virtadpt.net/atom/feed.atom",
+    "feedUrl": "https://drwho.virtadpt.net/rss/feed.xml",
     "latestArticle": {
       "title": "Meandering vaguely toward stability.",
       "url": "https://drwho.virtadpt.net/archive/2026-11-18/meandering-vaguely-toward-stability/",
@@ -1072,15 +1072,15 @@
     }
   },
   "https://jamesg.blog/": {
-    "lastPublished": "2026-12-03",
-    "lastChecked": "2026-12-03T13:44:31.074Z",
+    "lastPublished": "2026-12-04",
+    "lastChecked": "2026-12-04T11:44:28.875Z",
     "status": "success",
     "feedUrl": "https://granary.io/url?input=html&output=atom&url=https://jamesg.blog/longform-feed/",
     "latestArticle": {
-      "title": "Websites and home",
-      "url": "https://jamesg.blog/2026/12/03/websites-and-home",
-      "summary": "To my right, frost blankets the slope of the nearest hill; the fallen leaves make space for me to see the blue-ish white of the horizon shine between their branches. Inside, I am close to my guitar –…",
-      "publishedAt": "2026-12-03T00:00:00.000Z"
+      "title": "December Adventure: Day 4",
+      "url": "https://jamesg.blog/2026/12/04/december-adventure-4",
+      "summary": "While browsing the indie web this morning, I came across Ellie’s Unsettled Mind. When I saw the web page, whose central container is designed like a receipt, I wondered could I make a border like the…",
+      "publishedAt": "2026-12-04T00:00:00.000Z"
     }
   },
   "https://www.jamesreeves.co/notebook/": {
@@ -1463,15 +1463,15 @@
     }
   },
   "https://stratechery.com/": {
-    "lastPublished": "2026-12-03",
-    "lastChecked": "2026-12-03T11:44:29.754Z",
+    "lastPublished": "2026-12-04",
+    "lastChecked": "2026-12-04T11:44:28.875Z",
     "status": "success",
     "feedUrl": "https://stratechery.com/feed/",
     "latestArticle": {
-      "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
-      "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
-      "summary": "An interview with AWS CEO Matt Garman about building AWS, and building AWS for AI.",
-      "publishedAt": "2026-12-03T11:00:00.000Z"
+      "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
+      "url": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
+      "summary": "Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
+      "publishedAt": "2026-12-04T11:34:51.000Z"
     }
   },
   "https://thebloggess.com/": {
@@ -2664,8 +2664,8 @@
   },
   "https://stephenbodio.com/": {
     "lastPublished": "2026-12-03",
-    "lastChecked": "2026-12-03T17:44:28.453Z",
-    "status": "success",
+    "lastChecked": "2026-12-04T11:44:28.875Z",
+    "status": "unavailable",
     "feedUrl": "https://stephenbodio.com/feed/",
     "latestArticle": {
       "title": "Enormous wildlife crossing opens in Los Angeles",
@@ -2892,14 +2892,14 @@
   },
   "https://readceltic.com/": {
     "lastPublished": "2026-12-04",
-    "lastChecked": "2026-12-04T06:44:32.646Z",
+    "lastChecked": "2026-12-04T11:44:28.875Z",
     "status": "success",
     "feedUrl": "https://readceltic.com/feed/",
     "latestArticle": {
-      "title": "Celtic’s Dens Park revolt puts Nicholson on the spot",
-      "url": "https://readceltic.com/2026/12/04/celtic-supporter-bans-nicholson-dens-park-protest/",
-      "summary": "Celtic supporters gave Michael Nicholson two demands at Dens Park. The banner in the away end called for The post Celtic’s Dens Park revolt puts Nicholson on the spot appeared first on Read Celtic .",
-      "publishedAt": "2026-12-04T06:12:52.000Z"
+      "title": "Rodgers vs Ange: Celtic’s Saudi Derby Awaits",
+      "url": "https://readceltic.com/2026/12/04/rodgers-vs-ange-celtics-saudi-derby-awaits/",
+      "summary": "There is a fixture taking place tonight that should have every Celtic supporter tuning in. For the first The post Rodgers vs Ange: Celtic’s Saudi Derby Awaits appeared first on Read Celtic .",
+      "publishedAt": "2026-12-04T11:36:09.000Z"
     }
   },
   "https://thecelticstar.com/": {
@@ -3481,15 +3481,15 @@
     }
   },
   "https://theunconventionalgardener.com/blog/": {
-    "lastPublished": "2026-12-03",
-    "lastChecked": "2026-12-03T15:44:30.878Z",
+    "lastPublished": "2026-12-04",
+    "lastChecked": "2026-12-04T11:44:28.875Z",
     "status": "success",
     "feedUrl": "https://theunconventionalgardener.com/feed/",
     "latestArticle": {
-      "title": "A dual timeline",
-      "url": "https://theunconventionalgardener.com/blog/a-dual-timeline/",
-      "summary": "It seems like a lot of books take place over dual timelines, to be honest.",
-      "publishedAt": "2026-12-03T15:20:35.000Z"
+      "title": "A non-fiction bestseller",
+      "url": "https://theunconventionalgardener.com/blog/a-non-fiction-bestseller/",
+      "summary": "What would be your choice for a bestselling non-fiction book?",
+      "publishedAt": "2026-12-04T11:30:47.000Z"
     }
   },
   "http://www.16bit.com/": {
@@ -4257,8 +4257,8 @@
   },
   "https://www.celticquicknews.co.uk/": {
     "lastPublished": "2026-12-04",
-    "lastChecked": "2026-12-04T11:15:00.632Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-04T11:44:28.875Z",
+    "status": "success",
     "feedUrl": "https://www.celticquicknews.co.uk/feed/",
     "latestArticle": {
       "title": "McLEAN IN CHARGE",
@@ -4406,8 +4406,8 @@
   },
   "https://sluggerotoole.com/": {
     "lastPublished": "2026-12-03",
-    "lastChecked": "2026-12-03T20:44:29.878Z",
-    "status": "success",
+    "lastChecked": "2026-12-04T11:44:28.875Z",
+    "status": "unavailable",
     "feedUrl": "https://sluggerotoole.com/feed/",
     "latestArticle": {
       "title": "If you’re serious about a united Ireland, set your own critieria for the voters to rally round",
@@ -5039,8 +5039,8 @@
   },
   "https://www.wansbroughs-cruise-blog.me.uk/": {
     "lastPublished": "2026-11-25",
-    "lastChecked": "2026-12-01T12:44:31.012Z",
-    "status": "success",
+    "lastChecked": "2026-12-04T11:44:28.875Z",
+    "status": "unavailable",
     "feedUrl": "https://www.wansbroughs-cruise-blog.me.uk/feed/",
     "latestArticle": {
       "title": "Diamond Princess Postcard #19 – Tokyo (Yokohama) & Disembarking",
@@ -5366,15 +5366,15 @@
     "feedUrl": null
   },
   "https://www.ibroxnoise.co.uk/": {
-    "lastPublished": "2026-12-03",
-    "lastChecked": "2026-12-03T14:44:31.021Z",
+    "lastPublished": "2026-12-04",
+    "lastChecked": "2026-12-04T11:44:28.875Z",
     "status": "success",
     "feedUrl": "https://www.ibroxnoise.co.uk/feed/",
     "latestArticle": {
-      "title": "£35M as Rangers attacking depth enjoys an embarrassment of riches",
-      "url": "https://www.ibroxnoise.co.uk/2026/12/rangers-attacking-depth/",
-      "summary": "In an upcoming entry, we discuss Rangers’ absolute embarrassment of riches in both full back positions. However, even before that, Rangers have an embarrassment of riches elsewhere too. And that woul…",
-      "publishedAt": "2026-12-03T14:11:33.000Z"
+      "title": "EXCL: £25M expected as Rangers star’s value hits new heights",
+      "url": "https://www.ibroxnoise.co.uk/2026/12/ryan-naderi-transfer-value/",
+      "summary": "Yesterday we revealed to you that Ryan Naderi’s market value is set to spike significantly. That will be in the next Transfermarkt Scottish Premiership update. The current transfer value for the Germ…",
+      "publishedAt": "2026-12-04T11:43:33.000Z"
     }
   },
   "https://mancityblog.com/": {
@@ -5442,15 +5442,15 @@
     }
   },
   "https://googlemapsmania.blogspot.com/": {
-    "lastPublished": "2026-12-03",
-    "lastChecked": "2026-12-03T09:44:29.367Z",
+    "lastPublished": "2026-12-04",
+    "lastChecked": "2026-12-04T11:44:28.875Z",
     "status": "success",
     "feedUrl": "http://feeds.feedburner.com/GoogleMapsMania",
     "latestArticle": {
-      "title": "Tiny Airport Dioramas",
-      "url": "http://googlemapsmania.blogspot.com/2026/12/tiny-airport-dioramas.html",
-      "summary": "Despite yesterday's report on the sudden trend of Civilization-inspired maps , I wouldn't like to suggest that SimCity-inspired pixel art maps are now a thing of the past. In fact, Tiny SFO suggests …",
-      "publishedAt": "2026-12-03T08:45:31.929Z"
+      "title": "This Shapeshifting Map Provides a Real Bird's-Eye View",
+      "url": "http://googlemapsmania.blogspot.com/2026/12/this-shapeshifting-map-provides-real.html",
+      "summary": "Until today, I hadn't realised that what my life was missing was a map that allowed me to virtually fly over any location in the world as a bird. Thanks to Wikimapia Viewer , I now can. To take to th…",
+      "publishedAt": "2026-12-04T10:16:02.892Z"
     }
   },
   "https://joshreads.com/": {
@@ -5723,14 +5723,14 @@
   },
   "https://www.brickfanatics.com/": {
     "lastPublished": "2026-12-04",
-    "lastChecked": "2026-12-04T10:44:33.785Z",
+    "lastChecked": "2026-12-04T11:44:28.875Z",
     "status": "success",
     "feedUrl": "https://www.brickfanatics.com/feed",
     "latestArticle": {
-      "title": "Official LEGO sale adds new sets: rare discounts on Gizmo and Shuttle Carrier Aircraft",
-      "url": "https://www.brickfanatics.com/lego-rare-discounts-gizmo-shuttle-carrier-aircraft",
-      "summary": "These don't go on sale very often",
-      "publishedAt": "2026-12-04T09:58:31.000Z"
+      "title": "Lumibricks' new 17020 Neoncity Club has one of the best lighting kits we've ever seen",
+      "url": "https://www.brickfanatics.com/lumibricks-17020-neoncity-club-review",
+      "summary": "Lumibricks 17020 Neoncity Club dazzles with a towering construct that’s illuminated with one of the best light kits we’ve seen to date.",
+      "publishedAt": "2026-12-04T11:15:48.000Z"
     }
   },
   "https://blog.firestartoys.com/": {
@@ -6397,15 +6397,15 @@
     }
   },
   "https://marblethoughts.bearblog.dev/": {
-    "lastPublished": "2026-12-03",
-    "lastChecked": "2026-12-03T13:44:31.074Z",
+    "lastPublished": "2026-12-04",
+    "lastChecked": "2026-12-04T11:44:28.875Z",
     "status": "success",
     "feedUrl": "https://marblethoughts.bearblog.dev/feed/",
     "latestArticle": {
-      "title": "235. “Walking pneumonia”",
-      "url": "https://marblethoughts.bearblog.dev/walking-pneumonia/",
-      "summary": "Very lightheaded today. I went to the clinic and the doctor told me I’ve been having “walking pneumonia” (which sounds rather casual for something that has apparently been making me feel like a Victo…",
-      "publishedAt": "2026-12-03T13:35:00.000Z"
+      "title": "236. Love builds its own momentum",
+      "url": "https://marblethoughts.bearblog.dev/love-builds-momentum/",
+      "summary": "Love builds momentum when small, consistent acts of care stack up and make showing up easier over time. My partner and I were discussing how relationships develop, and how sometimes the things you ex…",
+      "publishedAt": "2026-12-04T11:39:43.116Z"
     }
   },
   "https://greatawakeningreport.com/": {
@@ -7703,8 +7703,8 @@
   },
   "https://alishawhittam.com/blog/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-03T23:44:29.527Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-04T11:44:28.875Z",
+    "status": "unknown",
     "feedUrl": "https://alishawhittam.com/index.xml"
   },
   "https://thesicktimes.org/": {
@@ -7769,8 +7769,8 @@
   },
   "https://stamphacks.com/": {
     "lastPublished": "2026-11-14",
-    "lastChecked": "2026-12-02T06:44:30.071Z",
-    "status": "success",
+    "lastChecked": "2026-12-04T11:44:28.875Z",
+    "status": "unavailable",
     "feedUrl": "https://stamphacks.com/wp/?feed=rss2",
     "latestArticle": {
       "title": "Fun With Fonts",
@@ -8767,15 +8767,15 @@
     }
   },
   "https://peaceful-threads.com/": {
-    "lastPublished": "2026-12-03",
-    "lastChecked": "2026-12-03T11:44:29.754Z",
+    "lastPublished": "2026-12-04",
+    "lastChecked": "2026-12-04T11:44:28.875Z",
     "status": "success",
     "feedUrl": "https://peaceful-threads.com/feed/",
     "latestArticle": {
-      "title": "Stare & Share",
-      "url": "https://peaceful-threads.com/2026/12/03/stare-share/",
-      "summary": "Anyone who stops learning is old, whether at twenty or eighty. Anyone who keeps learning stays young. The greatest thing in life is to keep your mind young.Henry Ford Electric Evolution Update As I s…",
-      "publishedAt": "2026-12-03T11:17:19.000Z"
+      "title": "Hush Your Mouth",
+      "url": "https://peaceful-threads.com/2026/12/04/hush-your-mouth/",
+      "summary": "Roses are red, violets are blue, I’m schizophrenic, and so am I.Oscar Levant Pride is a tricky thing that if not carefully applied will flat out bite you in the ass. As far as recognition, that usual…",
+      "publishedAt": "2026-12-04T11:31:46.000Z"
     }
   },
   "https://thesquigglelinecafe.wordpress.com/": {
@@ -9031,15 +9031,15 @@
     }
   },
   "https://byshelby.blog/": {
-    "lastPublished": "2026-12-03",
-    "lastChecked": "2026-12-03T09:44:29.367Z",
+    "lastPublished": "2026-12-04",
+    "lastChecked": "2026-12-04T11:44:28.875Z",
     "status": "success",
     "feedUrl": "https://byshelby.blog/feed/",
     "latestArticle": {
-      "title": "The 3:00 AM Command Desk: Why a Night-Shift NOC Engineer Is the Ultimate Career Pivot",
-      "url": "https://byshelby.blog/2026/12/03/the-300-am-command-desk-why-a-night-shift-noc-engineer-is-the-ultimate-career-pivot/",
-      "summary": "The writer would trade management for a solitary night-shift NOC role, valuing quiet focus, technical problem-solving, minimal interaction, and responsibility for keeping infrastructure operational.",
-      "publishedAt": "2026-12-03T09:17:19.000Z"
+      "title": "The Unseen Discipline: Training a Controlled Reaction in Every Situation",
+      "url": "https://byshelby.blog/2026/12/04/the-unseen-discipline-training-a-controlled-reaction-in-every-situation/",
+      "summary": "Emotional control is an invisible strength, built through practice: pausing before reacting protects judgment, relationships, and composure during both adversity and success.",
+      "publishedAt": "2026-12-04T11:32:26.000Z"
     }
   },
   "https://neardeathexperiences.art.blog/": {
@@ -9523,14 +9523,14 @@
   },
   "https://justabitfurther.wordpress.com/": {
     "lastPublished": "2026-12-04",
-    "lastChecked": "2026-12-04T11:15:00.632Z",
+    "lastChecked": "2026-12-04T11:44:28.875Z",
     "status": "success",
     "feedUrl": "https://justabitfurther.wordpress.com/feed/",
     "latestArticle": {
-      "title": "The Importance of Christmas Traditions",
-      "url": "https://justabitfurther.wordpress.com/2026/12/04/the-importance-of-christmas-traditions-8/",
-      "summary": "As I work on this post on this cold, dark Friday morning, it‘s three weeks to Christmas Day. That’s right, three freaking weeks and if that doesn’t start to light a small fire under you to get a move…",
-      "publishedAt": "2026-12-04T11:00:00.000Z"
+      "title": "Perfect Spot For A Day Off",
+      "url": "https://justabitfurther.wordpress.com/2026/12/04/perfect-spot-for-a-day-off/",
+      "summary": "Today is Friday, and I must admit, whoever does the school calendar for our region is “top drawer” in my book. What a perfect day to schedule a PD day for teachers. So, no school and no work for your…",
+      "publishedAt": "2026-12-04T11:30:00.000Z"
     }
   },
   "https://theorkneynews.scot/": {
@@ -9581,15 +9581,15 @@
     }
   },
   "https://takeiteasyblog.uk/": {
-    "lastPublished": "2026-12-03",
-    "lastChecked": "2026-12-03T11:44:29.754Z",
+    "lastPublished": "2026-12-04",
+    "lastChecked": "2026-12-04T11:44:28.875Z",
     "status": "success",
     "feedUrl": "https://takeiteasyblog.uk/feed/",
     "latestArticle": {
-      "title": "Goodbye Mike (and Sir Michael)",
-      "url": "https://takeiteasyblog.uk/2026/12/03/goodbye-mike-and-sir-michael/",
-      "summary": "Last Saturday saw the passing of Mike Love, one of the founding members of The Beach Boys. Having read several reports and obituaries I have formed an image of him as being a difficult person, who wa…",
-      "publishedAt": "2026-12-03T11:00:38.000Z"
+      "title": "An Advent Calendar Reprise",
+      "url": "https://takeiteasyblog.uk/2026/12/04/an-advent-calendar-reprise/",
+      "summary": "As I mentioned on Wednesday I’m going to be sharing with you again some of the posts from the three years when I ran my Advent Calendar, i.e. from 2020 to 2022. This one is from the last of those, an…",
+      "publishedAt": "2026-12-04T11:27:25.000Z"
     }
   },
   "https://ivorplumberpoet.press/": {
@@ -9894,13 +9894,13 @@
   },
   "https://parisexpat2012.wordpress.com/": {
     "lastPublished": "2026-12-02",
-    "lastChecked": "2026-12-04T00:44:30.684Z",
+    "lastChecked": "2026-12-04T11:44:28.875Z",
     "status": "success",
     "feedUrl": "https://parisexpat2012.wordpress.com/feed/",
     "latestArticle": {
       "title": "Fianarantsoa",
       "url": "https://parisexpat2012.wordpress.com/2026/12/02/fianarantsoa/",
-      "summary": "Fianarantsoa est une ville d’importance située à environ 400 kilomètres au sud de la capitale, dans les hautes terres de … Continue reading →",
+      "summary": "Fianarantsoa est une ville d’importance située à environ 400 kilomètres au sud de la capitale, dans les hautes terres de Madagascar. Elle fut fondée en 1831 par la reine Ranavolana Ière pour en faire…",
       "publishedAt": "2026-12-02T11:44:52.000Z"
     }
   },
@@ -9930,14 +9930,14 @@
   },
   "https://retiredkalam.com/": {
     "lastPublished": "2026-12-04",
-    "lastChecked": "2026-12-04T06:44:32.646Z",
+    "lastChecked": "2026-12-04T11:44:28.875Z",
     "status": "success",
     "feedUrl": "https://retiredkalam.com/feed/",
     "latestArticle": {
-      "title": "Geet Gata Chal #amazing #song #trending #sorts",
-      "url": "https://retiredkalam.com/2026/12/04/geet-gata-chal-amazing-song-trending-sorts/",
-      "summary": "https://youtube.com/shorts/FXdrMVgq8Yw?si=lXZTL8zdeMRj6aud",
-      "publishedAt": "2026-12-04T06:31:47.000Z"
+      "title": "# I Rise Again with Hope …",
+      "url": "https://retiredkalam.com/2026/12/04/i-rise-again-with-hope/",
+      "summary": "Every morning, I choose to rise with renewed hope, courage and gratitude. Through this poem, I express my belief in myself, my faith in the Almighty and my desire to embrace life with a positive hear…",
+      "publishedAt": "2026-12-04T11:40:03.000Z"
     }
   },
   "https://lovetravellingblog.com/": {
@@ -11788,13 +11788,13 @@
   },
   "https://wondyfox.blogspot.com/": {
     "lastPublished": "2026-12-04",
-    "lastChecked": "2026-12-04T11:15:00.632Z",
+    "lastChecked": "2026-12-04T11:44:28.875Z",
     "status": "success",
     "feedUrl": "https://wondyfox.blogspot.com/rss.xml",
     "latestArticle": {
-      "title": "Asteroid Bennu Reveals Life-Related Chemistry Can Form Without Life",
-      "summary": "Scientists studying samples returned from asteroid Bennu have discovered something remarkable: chemical compounds related to the chemistry of DNA and metabolism can form without the involvement of li…",
-      "publishedAt": "2026-12-04T10:50:58.000Z"
+      "title": "How Ancient People Turned a Desert Into a Green Corridor That Helped the Silk Road Flourish",
+      "summary": "For thousands of years, one of the harshest desert regions on Earth was home to thriving settlements, farms and trading communities. Now, a new scientific study suggests that the people who lived the…",
+      "publishedAt": "2026-12-04T11:26:25.000Z"
     }
   },
   "https://scribbles.biz/": {
@@ -12958,15 +12958,15 @@
     }
   },
   "https://nitchal.wordpress.com/": {
-    "lastPublished": "2026-12-03",
-    "lastChecked": "2026-12-03T20:44:29.878Z",
+    "lastPublished": "2026-12-04",
+    "lastChecked": "2026-12-04T11:44:28.875Z",
     "status": "success",
     "feedUrl": "https://nitchal.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Bloody Busy While Minding My Own Business",
-      "url": "https://nitchal.wordpress.com/2026/12/04/bloody-busy-while-minding-my-own-business/",
-      "summary": "What’s something you’re proud of that doesn’t come with any trophy or recognition? I’m going to pick one out of many 😉 I am completely okay when I am with myself. Not merely okay, I am actually very …",
-      "publishedAt": "2026-12-03T20:02:11.000Z"
+      "title": "The Man Who Made a Religion Out of Machismo",
+      "url": "https://nitchal.wordpress.com/2026/12/04/the-man-who-made-a-religion-out-of-machismo/",
+      "summary": "I have always wondered why Hemingway committed suicide. And just like the suicide of Robin Williams, no one wants to discuss it. The moment such a thing appears in public debate, a lid is placed on i…",
+      "publishedAt": "2026-12-04T11:32:26.000Z"
     }
   },
   "https://abritoomuch.blog/": {
@@ -13148,15 +13148,15 @@
     "feedUrl": "https://chinaopc.com/assets/v2/chinaopc-logo.svg"
   },
   "https://blog.autoset.org/ko": {
-    "lastPublished": "2026-12-03",
-    "lastChecked": "2026-12-04T08:55:52.384Z",
+    "lastPublished": "2026-12-04",
+    "lastChecked": "2026-12-04T11:44:28.875Z",
     "status": "success",
     "feedUrl": "https://blog.autoset.org/ko/rss.xml",
     "latestArticle": {
-      "title": "AI 에이전트 시대, 기술 선택의 기준도 달라져야 하지 않을까?",
-      "url": "https://blog.autoset.org/ko/choosing-a-tech-stack-in-the-ai-agent-era/",
-      "summary": "AI 에이전트가 코드를 작성하는 시대, ORM과 프레임워크의 이점과 비용을 다시 따져보고 기술 선택의 기준을 묻는다.",
-      "publishedAt": "2026-12-03T10:05:49.000Z"
+      "title": "언젠가 웹사이트에 human.txt가 생기지 않을까?",
+      "url": "https://blog.autoset.org/ko/will-websites-have-a-human-txt/",
+      "summary": "AI가 탐색과 비교를 맡으면서 사람의 웹사이트 방문은 확신이 필요한 순간으로 옮겨간다. 그 판단까지 위임되면 웹사이트는 무엇을 해야 할까?",
+      "publishedAt": "2026-12-04T11:36:10.000Z"
     }
   },
   "https://blog.dreamcs6.com/": {
@@ -13173,8 +13173,8 @@
   },
   "https://sacredpeak.ink/": {
     "lastPublished": "2026-12-03",
-    "lastChecked": "2026-12-04T08:55:52.384Z",
-    "status": "success",
+    "lastChecked": "2026-12-04T11:44:28.875Z",
+    "status": "unavailable",
     "feedUrl": "https://sacredpeak.ink/feed/",
     "latestArticle": {
       "title": "thursday, sleep, sleep!",

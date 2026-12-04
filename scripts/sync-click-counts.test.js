@@ -20,12 +20,12 @@ test('applies one D1 total to duplicate catalogue listings', () => {
     ])
   )
   assert.deepEqual(
-    result.map(({ clicks }) => clicks),
+    result.map(({ reliableClicks }) => reliableClicks),
     [12, 12, 0]
   )
 })
 
-test('initializes missing click counts without changing catalogue metadata', () => {
+test('initializes missing reliable click counts without changing history', () => {
   const entry = {
     name: 'New blog',
     url: 'https://new.example/',
@@ -34,7 +34,7 @@ test('initializes missing click counts without changing catalogue metadata', () 
   }
 
   assert.deepEqual(applyClickCounts([entry], new Map()), [
-    { ...entry, clicks: 0 }
+    { ...entry, reliableClicks: 0 }
   ])
 })
 
@@ -45,7 +45,9 @@ test('preserves existing click totals when D1 has no matching row', () => {
     clicks: 9
   }
 
-  assert.deepEqual(applyClickCounts([entry], new Map()), [entry])
+  assert.deepEqual(applyClickCounts([entry], new Map()), [
+    { ...entry, reliableClicks: 0 }
+  ])
 })
 
 test('synchronizes all three catalogues', () => {
@@ -58,7 +60,7 @@ test('synchronizes all three catalogues', () => {
     [{ id: 'forum', url: 'https://forums.example/' }],
     new Map([['https://forums.example/', 7]])
   )
-  assert.equal(result[0].clicks, 7)
+  assert.equal(result[0].reliableClicks, 7)
 })
 
 test('rejects unsuccessful D1 responses', async () => {

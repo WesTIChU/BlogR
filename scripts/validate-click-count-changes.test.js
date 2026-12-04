@@ -12,12 +12,17 @@ const entry = (overrides = {}) => ({
   description: 'Description',
   category: 'technology',
   clicks: 0,
+  reliableClicks: 0,
   ...overrides
 })
 
 test('allows click changes in a single catalogue file', () => {
   assert.doesNotThrow(() =>
-    validateClickChanges([entry()], [entry({ clicks: 42 })], 'data/blogs.json')
+    validateClickChanges(
+      [entry()],
+      [entry({ reliableClicks: 42 })],
+      'data/blogs.json'
+    )
   )
 })
 
@@ -40,7 +45,7 @@ test('rejects catalogue entry additions and invalid click fields', () => {
 })
 
 test('keeps the approved field allowlist explicit', () => {
-  assert.deepEqual([...ALLOWED_CLICK_FIELDS], ['clicks'])
+  assert.deepEqual([...ALLOWED_CLICK_FIELDS], ['clicks', 'reliableClicks'])
 })
 
 test('workflow allows either catalogue file without requiring both', async () => {

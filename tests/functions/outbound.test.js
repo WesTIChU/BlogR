@@ -1,10 +1,20 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { onRequestGet } from '../../functions/api/outbound.js'
+import { onRequestGet, onRequestPost } from '../../functions/api/outbound.js'
 
 /* global Request */
 
-test('tracks a listed URL and redirects to the original destination', async () => {
+const post = (url, env, headers = {}) =>
+  onRequestPost({
+    request: new Request('https://blogr.directory/api/outbound', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', ...headers },
+      body: JSON.stringify({ url })
+    }),
+    env
+  })
+
+test('tracks a listed URL through POST exactly once per request', async () => {
   let sql = ''
   let bound = []
   const env = {
@@ -20,16 +30,10 @@ test('tracks a listed URL and redirects to the original destination', async () =
       }
     }
   }
-  const response = await onRequestGet({
-    request: new Request(
-      'https://blogr.directory/api/outbound?url=https%3A%2F%2Fwheelsbot.dev%2F'
-    ),
-    env
-  })
-  assert.equal(response.status, 302)
-  assert.equal(response.headers.get('location'), 'https://wheelsbot.dev/')
-  assert.match(sql, /ON CONFLICT\(site_key\) DO UPDATE/)
-  assert.match(sql, /total_clicks = outbound_clicks\.total_clicks \+ 1/)
+  const response = await post('https://wheelsbot.dev/', env)
+  assert.equal(response.status, 204)
+  assert.match(sql, /reliable_clicks/)
+  assert.match(sql, /reliable_clicks = outbound_clicks\.reliable_clicks \+ 1/)
   assert.equal(bound[0], 'https://wheelsbot.dev/')
 })
 
@@ -47,30 +51,45 @@ test('tracks a listed community URL through the same D1 counter', async () => {
       }
     }
   }
-  const response = await onRequestGet({
-    request: new Request(
-      'https://blogr.directory/api/outbound?url=https%3A%2F%2Fforums.overclockers.co.uk%2F'
-    ),
-    env
-  })
-  assert.equal(response.status, 302)
+  const response = await post('https://forums.overclockers.co.uk/', env)
+  assert.equal(response.status, 204)
   assert.equal(boundKey, 'https://forums.overclockers.co.uk/')
 })
 
 test('rejects unlisted destinations without touching D1', async () => {
   let called = false
-  const response = await onRequestGet({
-    request: new Request(
-      'https://blogr.directory/api/outbound?url=https%3A%2F%2Fevil.example%2F'
-    ),
-    env: {
-      OUTBOUND_CLICKS: {
-        prepare() {
-          called = true
-        }
+  const response = await post('https://evil.example/', {
+    OUTBOUND_CLICKS: {
+      prepare() {
+        called = true
       }
     }
   })
   assert.equal(response.status, 404)
   assert.equal(called, false)
+})
+
+test('GET requests never increment counters', async () => {
+  const response = await onRequestGet({
+    request: new Request(
+      'https://blogr.directory/api/outbound?url=https%3A%2F%2Fwheelsbot.dev%2F'
+    ),
+    env: {
+      OUTBOUND_CLICKS: {
+        prepare() {
+          throw new Error('GET must not touch D1')
+        }
+      }
+    }
+  })
+  assert.equal(response.status, 405)
+})
+
+test('obvious automated clients are rejected', async () => {
+  const response = await post(
+    'https://wheelsbot.dev/',
+    {},
+    { 'user-agent': 'Googlebot/2.1' }
+  )
+  assert.equal(response.status, 403)
 })

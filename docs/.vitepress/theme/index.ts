@@ -19,6 +19,7 @@ import type { Theme } from 'vitepress'
 import DefaultTheme from 'vitepress/theme'
 import { enhanceBlogDetails } from '../components/blog-details-enhancer.js'
 import BlogHealthLink from '../components/BlogHealthLink.vue'
+import { installOutboundClickTracking } from '../components/outbound-click-tracking'
 import BlogSubmissionForm from './components/BlogSubmissionForm.vue'
 import { loadProgress } from './composables/nprogress'
 import {
@@ -109,6 +110,7 @@ export default {
       const lastTrackedPath = { value: getInitialAnalyticsPath() }
 
       applySeasonalBranding()
+      installOutboundClickTracking()
       requestAnimationFrame(applySeasonalBranding)
 
       const originalBefore = router.onBeforeRouteChange

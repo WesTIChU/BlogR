@@ -25,7 +25,7 @@ export async function fetchClickCounts({ token, accountId, databaseId }) {
         'content-type': 'application/json'
       },
       body: JSON.stringify({
-        sql: 'SELECT site_key, total_clicks FROM outbound_clicks'
+        sql: 'SELECT site_key, reliable_clicks FROM outbound_clicks'
       })
     }
   )
@@ -37,7 +37,7 @@ export async function fetchClickCounts({ token, accountId, databaseId }) {
   return new Map(
     rows.map((row) => [
       canonicalOutboundUrl(row.site_key),
-      Number(row.total_clicks)
+      Number(row.reliable_clicks)
     ])
   )
 }
@@ -46,12 +46,15 @@ export function applyClickCounts(entries, counts) {
   return entries.map((entry) => {
     const count = counts.get(canonicalOutboundUrl(entry.url))
     if (Number.isSafeInteger(count) && count >= 0) {
-      return { ...entry, clicks: count }
+      return { ...entry, reliableClicks: count }
     }
-    if (Number.isSafeInteger(entry.clicks) && entry.clicks >= 0) {
+    if (
+      Number.isSafeInteger(entry.reliableClicks) &&
+      entry.reliableClicks >= 0
+    ) {
       return entry
     }
-    return { ...entry, clicks: 0 }
+    return { ...entry, reliableClicks: 0 }
   })
 }
 

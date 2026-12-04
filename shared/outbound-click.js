@@ -10,8 +10,10 @@ export const OUTBOUND_CLICK_ENDPOINT = '/api/outbound'
 
 export const canonicalOutboundUrl = (value) => comparableBlogUrl(value)
 
-export const outboundTrackingUrl = (value) =>
-  `${OUTBOUND_CLICK_ENDPOINT}?url=${encodeURIComponent(canonicalOutboundUrl(value))}`
+export const outboundTrackingUrl = (value) => canonicalOutboundUrl(value)
+
+export const outboundTrackingPayload = (value) =>
+  JSON.stringify({ url: canonicalOutboundUrl(value) })
 
 export const catalogueByCanonicalUrl = (entries) => {
   const catalogue = new Map()

@@ -5,7 +5,7 @@ export const CLICK_COUNT_FILES = [
   'data/websites.json',
   'data/communities.json'
 ]
-export const ALLOWED_CLICK_FIELDS = new Set(['clicks'])
+export const ALLOWED_CLICK_FIELDS = new Set(['clicks', 'reliableClicks'])
 
 const withoutClickFields = (entry) => {
   const copy = { ...entry }
@@ -32,8 +32,15 @@ export function validateClickChanges(before, after, file = 'catalogue') {
         `${file} contains a non-click metadata change at index ${index}`
       )
     }
-    if (!Number.isSafeInteger(current.clicks) || current.clicks < 0) {
-      throw new Error(`${file} has an invalid clicks value at index ${index}`)
+    for (const field of ALLOWED_CLICK_FIELDS) {
+      if (
+        current[field] !== undefined &&
+        (!Number.isSafeInteger(current[field]) || current[field] < 0)
+      ) {
+        throw new Error(
+          `${file} has an invalid ${field} value at index ${index}`
+        )
+      }
     }
   }
 }

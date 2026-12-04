@@ -212,7 +212,7 @@
     }
   },
   "https://70sscifiart.tumblr.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-03",
     "feedUrl": "https://70sscifiart.tumblr.com/rss",
     "latestArticle": {
@@ -1909,9 +1909,9 @@
     }
   },
   "https://chrislt.nz/": {
-    "status": "success",
+    "status": "unknown",
     "lastPublished": "2026-12-01",
-    "feedUrl": "https://chrislt.nz/feed/",
+    "feedUrl": "https://chrislt.nz/myhost-verify?r=%2findex%2exml%3f",
     "latestArticle": {
       "title": "I’m going back to a private newsletter",
       "url": "https://chrislt.nz/back-to-a-private-newsletter/",
@@ -1979,9 +1979,9 @@
     "lastPublished": "2026-12-04",
     "feedUrl": "https://cityxtra.co.uk/rss/CITYXTRA/full",
     "latestArticle": {
-      "url": "https://cityxtra.co.uk/CITYXTRA/news/jeremy-doku-calls-for-consistency-as-manchester-city-finally-return-to-winning-ways-against-leeds-united",
-      "summary": "Manchester City winger Jeremy Doku has urged his teammates to build on their 2-0 win over Leeds United, insisting consistency is the key as Enzo Maresca’s side look to chase down the leaders Arsenal …",
-      "publishedAt": "2026-12-04T06:30:28.000Z"
+      "url": "https://cityxtra.co.uk/CITYXTRA/news/marc-guehi-credits-behind-the-scenes-work-as-manchester-city-end-five-game-winless-streak-in-premier-league",
+      "summary": "Manchester City vice-captain Marc Guehi has reflected on a hard-earned 2-0 win over Leeds United that ended the side's winless league run and, with Arsenal slipping up, moved them two points closer t…",
+      "publishedAt": "2026-12-04T08:00:53.000Z"
     }
   },
   "https://clancatlab.com/": {
@@ -2386,10 +2386,10 @@
     "lastPublished": "2026-12-04",
     "feedUrl": "https://cryptonews.mobile/feed.xml",
     "latestArticle": {
-      "title": "Bitcoin ETFs lose $716 million in a day as quantum fears hit",
-      "url": "https://cryptonews.mobile/news/bitcoin-etf-outflows-716-million-quantum-fears",
-      "summary": "US spot Bitcoin ETFs recorded $715.6 million in net outflows on December 3, wiping out the previous day's inflow. BlackRock's IBIT led the exits with $420.4 million as Bitcoin fell to its lowest sinc…",
-      "publishedAt": "2026-12-04T07:36:03.000Z"
+      "title": "Spot Ether ETFs Lose $155 Million as Outflow Streak Hits 13 Days",
+      "url": "https://cryptonews.mobile/news/ethereum-etf-outflows-hit-13th-straight-day",
+      "summary": "Spot Ether ETFs posted $155.3 million in net outflows on December 3, the 13th straight day of redemptions and the worst day of the streak. BlackRock's ETHA accounted for $101.2 million of the total, …",
+      "publishedAt": "2026-12-04T07:56:03.000Z"
     }
   },
   "https://css-tricks.com/": {
@@ -2514,7 +2514,7 @@
     }
   },
   "https://davidgerard.co.uk/blockchain/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-11-10",
     "feedUrl": "https://davidgerard.co.uk/blockchain/feed/",
     "latestArticle": {
@@ -3451,7 +3451,7 @@
     }
   },
   "https://gifcities.org/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://gifcities.org/index.xml"
   },
   "https://gildedbearediting.wordpress.com/": {
@@ -3548,13 +3548,13 @@
   },
   "https://gorillasdontblog.blogspot.com/": {
     "status": "success",
-    "lastPublished": "2026-12-03",
+    "lastPublished": "2026-12-04",
     "feedUrl": "https://gorillasdontblog.blogspot.com/feeds/posts/default",
     "latestArticle": {
-      "title": "Christmas in Disneyland, 1963",
-      "url": "https://gorillasdontblog.blogspot.com/2026/12/christmas-in-disneyland-1963.html",
-      "summary": "It's December! And that means I can start sharing some Christmas-related Disneyland photos that I've been saving for months. Today's examples are nice enough, but there is better stuff to come. I pro…",
-      "publishedAt": "2026-12-03T08:01:00.000Z"
+      "title": "Night Photos, November 1961",
+      "url": "https://gorillasdontblog.blogspot.com/2026/12/night-photos-november-1961.html",
+      "summary": "Here's a pair of Disneyland photos that are a bit different from the usual lot; starting with this night shot of the Flying Saucer ride! I wonder if the photographer had a particularly powerful flash…",
+      "publishedAt": "2026-12-04T08:01:00.000Z"
     }
   },
   "https://gourabtravel.wordpress.com/": {
@@ -4359,13 +4359,13 @@
   },
   "https://japannuggets.com/": {
     "status": "success",
-    "lastPublished": "2026-11-27",
+    "lastPublished": "2026-12-04",
     "feedUrl": "https://japannuggets.com/feed/",
     "latestArticle": {
-      "title": "What about smoking in Tokyo?",
-      "url": "https://japannuggets.com/2026/11/27/what-about-smoking-in-tokyo/",
-      "summary": "Cigarette butts littering the streets? Or sitting in an outdoor café and getting the smoke from your neighbor’s table? None of that in Tokyo. Large non-smoking signs on sidewalks leave no doubt. Smok…",
-      "publishedAt": "2026-11-27T08:15:00.000Z"
+      "title": "Does Japanese food need spicing up?",
+      "url": "https://japannuggets.com/2026/12/04/does-japanese-food-need-spicing-up/",
+      "summary": "Looking for oregano, garam masala, paprika, or cumin in Tokyo? Finding them in a regular supermarket can be surprisingly difficult. When I first moved to Tokyo, the modest spice selection came as a s…",
+      "publishedAt": "2026-12-04T08:14:00.000Z"
     }
   },
   "https://jasonsmovieblog.com/": {
@@ -4439,8 +4439,8 @@
     "lastPublished": "2026-12-04",
     "feedUrl": "https://jemaker.wordpress.com/feed/",
     "latestArticle": {
-      "title": "THE BLOOD ORANGE OF CATANIA",
-      "url": "https://jemaker.wordpress.com/2026/12/04/the-blood-orange-of-catania/",
+      "title": "THE ORANGE OF CATANIA",
+      "url": "https://jemaker.wordpress.com/2026/12/04/the-orange-of-catania/",
       "summary": "When the Greeks founded colonies in Sicily in the 8th Century, they were outraged. Of the indigenous islanders, who lived at the crossroads of the Mediterranean, they said “These people don’t want to…",
       "publishedAt": "2026-12-04T07:35:58.000Z"
     }
@@ -4711,24 +4711,24 @@
   },
   "https://justrojie.com/": {
     "status": "success",
-    "lastPublished": "2026-12-03",
+    "lastPublished": "2026-12-04",
     "feedUrl": "https://justrojie.com/feed/",
     "latestArticle": {
-      "title": "proof of life",
-      "url": "https://justrojie.com/proof-of-life/",
-      "summary": "LINK: proof of life Lately in my SD card, dump a couple of your latest pics. No cheating! Prompt created by yours truly. Feel free to use any prompts for December that I post and/or tag me.I’d love t…",
-      "publishedAt": "2026-12-03T08:07:00.000Z"
+      "title": "sole mate",
+      "url": "https://justrojie.com/sole-mate/",
+      "summary": "LINK: sole mate Currently listening to: Anti-Romantic – TXT Sorry, I’m an anti-romantic달아나고 싶어 저 멀리(I want to run away, far away)이미 널 쫓는 내 마음이(My heart is already chasing you)작은 불씨로 타올라(Burning with …",
+      "publishedAt": "2026-12-04T08:07:00.000Z"
     }
   },
   "https://kaggsysbookishramblings.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-03",
+    "lastPublished": "2026-12-04",
     "feedUrl": "https://kaggsysbookishramblings.wordpress.com/feed/",
     "latestArticle": {
-      "title": "“Odd-job men don’t usually wear black velvet smoking-jackets…” #cliffordwitting #galileopublishers",
-      "url": "https://kaggsysbookishramblings.wordpress.com/2026/12/03/odd-job-men-dont-usually-wear-black-velvet-smoking-jackets-cliffordwitting-galileopublishers/",
-      "summary": "My second GA crime book this week is a reissue from Galileo Publishers, who’ve featured a good number of times on the Ramblings. They’ve brought some fascinating authors back into print, including Cl…",
-      "publishedAt": "2026-12-03T08:00:04.000Z"
+      "title": "Is this indeed the perfect crime???  #christopherbush #DSPDec26",
+      "url": "https://kaggsysbookishramblings.wordpress.com/2026/12/04/is-this-indeed-the-perfect-crime-christopherbush-dspdec26/",
+      "summary": "My final GA crime classic post this week is on a book which I read as part of Liz‘s Dean Street December. For last year’s event, I discovered the first novel by the writer Christopher Bush, when I re…",
+      "publishedAt": "2026-12-04T08:00:48.000Z"
     }
   },
   "https://kaigulliksen.com/": {
@@ -5276,13 +5276,13 @@
   },
   "https://listenlinda.co.uk/": {
     "status": "success",
-    "lastPublished": "2026-11-27",
+    "lastPublished": "2026-12-04",
     "feedUrl": "https://listenlinda.co.uk/feed/",
     "latestArticle": {
-      "title": "Living With a Human Gout Trigger",
-      "url": "https://listenlinda.co.uk/2026/11/27/living-with-a-human-gout-trigger/",
-      "summary": "You have heard me talk a lot about food throughout my blogs. What I don’t think I’ve talked about much is the downside of loving food, cooking food, thinking about food, planning food, and generally …",
-      "publishedAt": "2026-11-27T08:00:00.000Z"
+      "title": "Advent Calendar Catastrophe!",
+      "url": "https://listenlinda.co.uk/2026/12/04/advent-calendar-catastrophe/",
+      "summary": "I am writing this on 2nd December, and the disappointment is still huge. You’re never too old for an advent calendar. Just don’t tell my grown-up children that. I absolutely love Highland cows, so wh…",
+      "publishedAt": "2026-12-04T08:00:00.000Z"
     }
   },
   "https://literarybritain.co.uk/blog/": {
@@ -5609,10 +5609,10 @@
     "lastPublished": "2026-12-04",
     "feedUrl": "https://marginalrevolution.com/feed",
     "latestArticle": {
-      "title": "Giorcelligate and reinstatement",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/giorcelligate-and-reinstatement.html?utm_source=rss&utm_medium=rss&utm_campaign=giorcelligate-and-reinstatement",
-      "summary": "My colleague Vincent Geloso raised the question of, under what conditions, and after how much time, we might reinstate fraud-committing scholars to the regular research community. I do not recall any…",
-      "publishedAt": "2026-12-04T05:31:18.000Z"
+      "title": "What if the past internet became decryptable?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-if-the-past-internet-became-decryptable.html?utm_source=rss&utm_medium=rss&utm_campaign=what-if-the-past-internet-became-decryptable",
+      "summary": "I understand this and the NSA announcement to mean “migrate off of P256/RSA-2048 ASAP” But even if we do so perfectly and immediately, essentially everything transmitted over the internet over the la…",
+      "publishedAt": "2026-12-04T08:14:26.000Z"
     }
   },
   "https://marichulambino.com/": {
@@ -6101,13 +6101,13 @@
     }
   },
   "https://moviesoftheeighties.substack.com/": {
-    "status": "unavailable",
-    "lastPublished": "2026-12-02",
+    "status": "success",
+    "lastPublished": "2026-12-03",
     "feedUrl": "https://moviesoftheeighties.substack.com/feed",
     "latestArticle": {
-      "url": "https://moviesoftheeighties.substack.com/p/the-legend-of-alfred-packer-the-forgotten",
-      "summary": "Revisiting The Legend of Alfred Packer (1980), the forgotten low-budget Western about Colorado’s infamous cannibal, and its connections to Cannibal! The Musical and Ravenous.",
-      "publishedAt": "2026-12-02T12:10:16.000Z"
+      "url": "https://moviesoftheeighties.substack.com/p/the-judge-who-stopped-great-white",
+      "summary": "In 1982, Columbia Pictures sued to stop Phoebe Cates’ Paradise, claiming it copied The Blue Lagoon. The unusual copyright case involved the same judge who had recently stopped Great White.",
+      "publishedAt": "2026-12-03T14:41:32.000Z"
     }
   },
   "https://moxiemoshpit.com/blog/": {
@@ -6257,13 +6257,13 @@
   },
   "https://mycruisestories.com/": {
     "status": "success",
-    "lastPublished": "2026-12-01",
+    "lastPublished": "2026-12-04",
     "feedUrl": "https://mycruisestories.com/feed/",
     "latestArticle": {
-      "title": "Balcony Cabin on Carnival Miracle",
-      "url": "https://mycruisestories.com/2026/12/01/balcony-cabin-on-carnival-miracle/",
-      "summary": "Balcony Cabin 7132 Standard balcony cabins on Carnival Miracle are 185 square feet with a 40 square foot balcony. This is big enough to have a full-size couch as well as the standard cruise ship bed …",
-      "publishedAt": "2026-12-01T08:00:09.000Z"
+      "title": "Art Classes on Holland America Nieuw Amsterdam",
+      "url": "https://mycruisestories.com/2026/12/04/art-classes-on-holland-america-nieuw-amsterdam/",
+      "summary": "Holland America ships offer art classes during the cruise, something I completely ignored until my cruise on the Nieuw Amsterdam with my sister. She’s into doing art projects and has her own watercol…",
+      "publishedAt": "2026-12-04T08:04:28.000Z"
     }
   },
   "https://myhomefarm.co.uk/": {
@@ -6279,13 +6279,13 @@
   },
   "https://mymindmappings.com/": {
     "status": "success",
-    "lastPublished": "2026-12-03",
+    "lastPublished": "2026-12-04",
     "feedUrl": "https://mymindmappings.com/feed/",
     "latestArticle": {
-      "title": "Can You Tell a Story in 60 Words?",
-      "url": "https://mymindmappings.com/2026/12/03/can-you-tell-a-story-in-60-words-4/",
-      "summary": "For her “Can You Tell a Story In…” prompt today, Esther Chilton has challenged us to tell a 60-word story incorporating the words doll, piano, monopoly, blackmail, flu, and trolley. Arthur sat at the…",
-      "publishedAt": "2026-12-03T22:14:09.000Z"
+      "title": "FOWC With Fandango — Lump",
+      "url": "https://mymindmappings.com/2026/12/04/fowc-with-fandango-lump/",
+      "summary": "Welcome to Fandango’s One-Word Challenge (aka, FOWC). I will be posting each day’s word just after midnight Pacific Time (U.S.). Today’s word is “lump.” Write a post using that word. It can be prose,…",
+      "publishedAt": "2026-12-04T08:01:00.000Z"
     }
   },
   "https://mysidewaysview.com/": {
@@ -6428,10 +6428,10 @@
     "lastPublished": "2026-12-04",
     "feedUrl": "https://netzhi.com/feed/",
     "latestArticle": {
-      "title": "AI 写的 Python 校验失效？先查 assert 和 -O",
-      "url": "https://netzhi.com/ai-python-assert-optimization-input-validation/",
-      "summary": "AI 写的 Python 用 assert 拦错误数据，普通运行能报错，不代表换启动方式后还会检查。-O 会移除断言，连其中的函数调用也跳过。先查优化标志，再用显式判断与异常保留必需条件，并以错误样本确认后续动作未执行。",
-      "publishedAt": "2026-12-04T04:02:00.000Z"
+      "title": "Windows curl 只返回 301、302，怎样继续下载？",
+      "url": "https://netzhi.com/windows-curl-follow-download-redirects/",
+      "summary": "Windows curl 下载只拿到 301、302，先检查 Location 和实际下一跳，再决定是否跟随。用 -L、跳转次数和 HTTPS 限制保存新文件，核对最后状态、URL 与内容；新域名不明、跳转循环或退回 HTTP 时先停止。",
+      "publishedAt": "2026-12-04T08:42:00.000Z"
     }
   },
   "https://neuraljazz.blog/": {
@@ -6909,7 +6909,7 @@
     }
   },
   "https://paul.totterman.name/": {
-    "status": "success",
+    "status": "unknown",
     "lastPublished": "2026-10-12",
     "feedUrl": "https://paul.totterman.name/index.xml",
     "latestArticle": {
@@ -6936,12 +6936,12 @@
   },
   "https://paxton-road.blogspot.com/": {
     "status": "success",
-    "lastPublished": "2026-12-03",
+    "lastPublished": "2026-12-04",
     "feedUrl": "https://paxton-road.blogspot.com/rss.xml",
     "latestArticle": {
-      "title": "I don’t need this GP60…",
-      "summary": "“these may well be the sweetest running diesels I’ve ever had the pleasure of operating…” ( Spookshow .net ) was temptation enough, but two other things aligned for this tiny armour yellow model to a…",
-      "publishedAt": "2026-12-03T09:36:36.000Z"
+      "title": "Friday Update: Four Twelve Twenty-six…",
+      "summary": "You can’t have missed it, it is Friday once more and time here, for a weekly review of happenings on the workbench on commission and personal project alike. Make yourself comfortable, I’ll take us on…",
+      "publishedAt": "2026-12-04T07:58:37.000Z"
     }
   },
   "https://pdlyons.wordpress.com/": {
@@ -7290,7 +7290,7 @@
     }
   },
   "https://pr3p.co.uk/pr3p-blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://pr3p.co.uk/index.xml"
   },
   "https://preppersonly.co.uk/survival-blog": {
@@ -7634,13 +7634,13 @@
   },
   "https://renellsrealtalk.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-03",
+    "lastPublished": "2026-12-04",
     "feedUrl": "https://renellsrealtalk.wordpress.com/feed/",
     "latestArticle": {
-      "title": "SWITCHING CAREER PATH",
-      "url": "https://renellsrealtalk.wordpress.com/2026/12/03/switching-career-path/",
-      "summary": "If you could switch to any career path right now, what would it be and why? To switch to a new career path, it would be retirement that is a career path to retire and get paid for not working after p…",
-      "publishedAt": "2026-12-03T10:54:10.000Z"
+      "title": "I’m proud of",
+      "url": "https://renellsrealtalk.wordpress.com/2026/12/04/im-proud-of/",
+      "summary": "What’s something you’re proud of that doesn’t come with any trophy or recognition? What I am proud of the most is being a person with integrity and a person who believes in just being honest, not a p…",
+      "publishedAt": "2026-12-04T08:18:06.000Z"
     }
   },
   "https://renjianjiegou.com/": {
@@ -8461,13 +8461,13 @@
   },
   "https://shotinthehead.business.blog/": {
     "status": "success",
-    "lastPublished": "2026-12-03",
+    "lastPublished": "2026-12-04",
     "feedUrl": "https://shotinthehead.business.blog/feed/",
     "latestArticle": {
-      "title": "This profession",
-      "url": "https://shotinthehead.business.blog/2026/12/03/this-profession/",
-      "summary": "If you could switch to any career path right now, what would it be and why?",
-      "publishedAt": "2026-12-03T09:39:24.000Z"
+      "title": "Very proud and humble",
+      "url": "https://shotinthehead.business.blog/2026/12/04/very-proud-and-humble/",
+      "summary": "What’s something you’re proud of that doesn’t come with any trophy or recognition?",
+      "publishedAt": "2026-12-04T08:34:14.000Z"
     }
   },
   "https://shoutmypost.com/": {
@@ -8614,7 +8614,7 @@
     }
   },
   "https://smallmariofindings.tumblr.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-04",
     "feedUrl": "https://smallmariofindings.tumblr.com/rss",
     "latestArticle": {
@@ -9908,7 +9908,7 @@
     "status": "unavailable"
   },
   "https://thisisnthappiness.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-03",
     "feedUrl": "https://thisisnthappiness.com/rss",
     "latestArticle": {
@@ -11425,14 +11425,14 @@
     }
   },
   "https://www.ispreview.co.uk/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-04",
     "feedUrl": "https://www.ispreview.co.uk/index.php/feed",
     "latestArticle": {
-      "title": "Rural UK ISP Gigaclear retains free broadband speed boosts for Christmas",
-      "url": "https://www.ispreview.co.uk/index.php/2026/12/rural-uk-isp-gigaclear-retains-free-broadband-speed-boosts-for-christmas.html",
-      "summary": "Last month saw the Abingdon-based broadband provider Gigaclear, which has built their rural-focused full fibre ( FTTP ) network across various parts of England, temporarily boost the internet speeds …",
-      "publishedAt": "2026-12-04T00:01:05.000Z"
+      "title": "Eutelsat set to launch first batch of 32 next gen OneWeb broadband satellites",
+      "url": "https://www.ispreview.co.uk/index.php/2026/12/eutelsat-set-to-launch-first-batch-of-32-next-gen-oneweb-broadband-satellites.html",
+      "summary": "European satellite operator Eutelsat has confirmed that the first batch of 32 second generation ultrafast broadband satellites for OneWeb’s constellation in Low Earth Orbit (LEO) are due to be launch…",
+      "publishedAt": "2026-12-04T08:37:10.000Z"
     }
   },
   "https://www.itsdougholland.com/": {
@@ -11659,7 +11659,7 @@
   "https://www.neatorama.com/": {
     "status": "unknown",
     "lastPublished": "2026-10-25",
-    "feedUrl": "https://www.neatorama.com/feed/",
+    "feedUrl": "https://www.neatorama.com/feed.xml",
     "latestArticle": {
       "title": "The Other Pictures of Dorothea Lange's Migrant Mother",
       "url": "https://www.neatorama.com/2026/10/25/The-Other-Pictures-of-Dorothea-Langes-Migrant-Mother/",
@@ -12361,13 +12361,13 @@
   },
   "https://www.thisishorror.co.uk/": {
     "status": "success",
-    "lastPublished": "2026-12-03",
+    "lastPublished": "2026-12-04",
     "feedUrl": "https://www.thisishorror.co.uk/feed/",
     "latestArticle": {
-      "title": "Look Out For … Vampire Menstrual Syndrome by S.C. Hunter",
-      "url": "https://www.thisishorror.co.uk/look-out-for-vampire-menstrual-syndrome-by-s-c-hunter/",
-      "summary": "“With this hilarious and bloody debut, Hunter sends off 2026 with a vampire comedy chiller, fangs and all.” It’s the first day of her period and the last thing Vanessa Selvig wants to do is work a su…",
-      "publishedAt": "2026-12-03T10:00:20.000Z"
+      "title": "News Round-up Week Ending 4 December 2026",
+      "url": "https://www.thisishorror.co.uk/news-round-up-week-ending-4-december-2026/",
+      "summary": "Here’s a small selection of the horror and genre news that caught our eye during the last week … Out now in paperback from author Nathan Wardinski and Lexington Books, Dissecting Cannibal Holocaust S…",
+      "publishedAt": "2026-12-04T07:55:38.000Z"
     }
   },
   "https://www.timboucher.ca/": {
@@ -12416,13 +12416,13 @@
   },
   "https://www.turkeysforlife.com/": {
     "status": "success",
-    "lastPublished": "2026-11-29",
+    "lastPublished": "2026-12-04",
     "feedUrl": "https://www.turkeysforlife.com/feed",
     "latestArticle": {
-      "title": "Exploring The Ancient City of Teos, Seferihisar",
-      "url": "https://www.turkeysforlife.com/2026/11/teos-ancient-city-seferihisar.html",
-      "summary": "We'd never even heard of the ancient city of Teos until we stumbled across the site whilst on a driving break en route to Çeşme back in 2023. We took a quick look then but soon realised the Teos arch…",
-      "publishedAt": "2026-11-29T15:56:45.000Z"
+      "title": "November News From Fethiye",
+      "url": "https://www.turkeysforlife.com/2026/12/fethiye-news-november-5.html",
+      "summary": "That's it! The penultimate month of the year is done and dusted. So now we charge headlong into December and the build up to Christmas and the New Year! But hold it right there! Not before we've had …",
+      "publishedAt": "2026-12-04T07:59:46.000Z"
     }
   },
   "https://www.twowanderingsoles.com/": {

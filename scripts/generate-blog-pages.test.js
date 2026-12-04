@@ -40,8 +40,7 @@ test('submission page updates preserve unrelated generated entries', () => {
     category: 'personal-writing',
     subcategory: 'Personal Blogs & Everyday Life',
     country: 'CA',
-    addedDate: '2026-10-31',
-    webringId: 'br-0123456789abcdef0123456789abcdef'
+    addedDate: '2026-10-31'
   }
   const updated = insertBlogEntryIntoPage(
     existing,
@@ -89,8 +88,7 @@ test('submission country updates only add the new entry and increment its count'
     category: 'personal-writing',
     subcategory: 'Personal Blogs & Everyday Life',
     country: 'CA',
-    addedDate: '2026-10-31',
-    webringId: 'br-0123456789abcdef0123456789abcdef'
+    addedDate: '2026-10-31'
   }
   const updated = addBlogToCountryPage(
     existing,
@@ -104,26 +102,10 @@ test('submission country updates only add the new entry and increment its count'
   assert.match(updated, /\* Existing entry/)
 })
 
-test('omits Webring controls from listing metadata', () => {
-  const entry = {
-    name: 'Example',
-    url: 'https://example.com/',
-    webringId: 'br-0123456789abcdef0123456789abcdef',
-    addedDate: null
-  }
-  assert.doesNotMatch(renderBlogDetails(entry), /data-webring|blog-webring/)
-  assert.doesNotMatch(
-    renderBlogDetails({ ...entry, community: true }),
-    /data-webring|blog-webring/
-  )
-  assert.doesNotMatch(renderWebsiteDetails(entry), /data-webring|blog-webring/)
-})
-
-test('preserves unrelated listing metadata without Webring controls', () => {
+test('preserves unrelated listing metadata', () => {
   const entry = {
     name: 'Metadata Example',
     url: 'https://example.com/',
-    webringId: 'br-0123456789abcdef0123456789abcdef',
     favourite: true,
     country: 'US',
     addedDate: '2026-10-21'
@@ -136,7 +118,6 @@ test('preserves unrelated listing metadata without Webring controls', () => {
   assert.match(rendered, /blog-country/)
   assert.match(rendered, /data-blog-update-slot/)
   assert.match(rendered, /blog-added-date/)
-  assert.doesNotMatch(rendered, /data-webring|blog-webring/)
   assert.ok(
     rendered.indexOf('data-blog-feed-slot') <
       rendered.indexOf('blog-health-dot')

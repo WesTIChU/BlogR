@@ -1,5 +1,5 @@
 import { execFile } from 'node:child_process'
-import { createHash, randomBytes } from 'node:crypto'
+import { createHash } from 'node:crypto'
 import { readFile, writeFile } from 'node:fs/promises'
 import { resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -14,8 +14,6 @@ import {
   normalizeBlogSubmissionUrl
 } from '../shared/new-blog-entries.js'
 import { getLondonDateKey } from '../shared/recently-added.js'
-import { createD1RegistryClient } from '../shared/webring-registry.js'
-import { canonicalWebringUrl } from '../shared/webring.js'
 import {
   validateBlogs,
   validateCommunities,
@@ -38,20 +36,6 @@ const OTHER_COUNTRY_OPTION = 'Other / Not listed'
 const OTHER_CATEGORY_OPTION = 'Other / Suggest a new category'
 const OTHER_SUBCATEGORY_OPTION = 'Other / Suggest a new subcategory'
 const REQUIRED_FORM_HEADINGS = ['### Blog name', '### Blog URL']
-
-const newWebringId = () => `br-${randomBytes(16).toString('hex')}`
-
-const assignWebringId = (entry, catalogues, registered = []) => {
-  const canonical = canonicalWebringUrl(entry.url)
-  const existing = catalogues
-    .flat()
-    .find((candidate) => canonicalWebringUrl(candidate.url) === canonical)
-  const historical = registered.find((row) => row.canonical_url === canonical)
-  return {
-    ...entry,
-    webringId: existing?.webringId ?? historical?.webring_id ?? newWebringId()
-  }
-}
 
 const hasBlogCategoryHeading = (body) =>
   body.includes('### Category / Subcategory') ||
@@ -1265,19 +1249,7 @@ async function run() {
       : type === 'community'
         ? buildCommunityEntry(submission, addedDate, addedAt)
         : buildIndependentWebsiteEntry(submission, addedDate, addedAt)
-  const registry = createD1RegistryClient({
-    accountId: process.env.CLOUDFLARE_ACCOUNT_ID,
-    databaseId: process.env.CLOUDFLARE_D1_DATABASE_ID,
-    apiToken: process.env.CLOUDFLARE_API_TOKEN
-  })
-  const registered = await registry.query(
-    'SELECT webring_id, canonical_url FROM webring_id_registry'
-  )
-  const entry = assignWebringId(
-    unassignedEntry,
-    [blogs, websites, communities],
-    registered
-  )
+  const entry = unassignedEntry
   await exec('git', ['checkout', '-b', branch])
   const generated =
     type === 'blog'

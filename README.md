@@ -19,7 +19,7 @@ Before submitting, search the directory to check whether the site is already lis
 - Use the [GitHub Issue Form](https://github.com/WesTIChU/BlogR/issues/new?template=submit-blog.yml).
 - Email [add@blogr.directory](mailto:add@blogr.directory) with the blog name, URL, and a short description.
 
-The direct form requires Cloudflare Pages secrets and a Turnstile configuration before it is enabled. See [`SUBMISSION_SETUP.md`](SUBMISSION_SETUP.md).
+The direct form requires Cloudflare Pages secrets and a Turnstile configuration before it is enabled.
 
 AI-built websites are welcome, but the blog content must be written by humans. BlogR is not focused on large commercial publishers, paywalled blogs, sales-focused websites, promotional sites with little original content, or content farms and AI-generated articles. Submissions are reviewed manually and inclusion is not guaranteed.
 
@@ -34,7 +34,6 @@ GitHub submissions begin as issues. After review, an approved issue is processed
 - [GitHub Actions](https://github.com/WesTIChU/BlogR/actions) runs submission processing, blog update scans, and scheduled health audits.
 - The production site is hosted through Cloudflare Pages. The VitePress configuration supports its `CF_PAGES` build environment.
 - Set the Cloudflare Pages build variable `VITE_SHOW_CLICK_COUNTS` to exactly `true` to display synced outbound click counts; it defaults to hidden when unset or any other value.
-- The Webring is disabled by default. Enable `VITE_WEBRING_PUBLIC_ENABLED=true` for the listing/page UI, `WEBRING_PUBLIC_ENABLED=true` for public Pages Functions, and `WEBRING_VERIFY_ENABLED=true` for background verification only after applying migrations `0002_webring.sql` through `0005_webring_recheck_request.sql`, configuring the D1 binding, and reviewing the registry synchronisation workflow. Background verification uses a five-minute schedule, an eight-member batch with six concurrent checks, atomic verification leases, exponential retries starting at 15 minutes, a 48-hour grace period for verified members with outages, and a 24-hour target for regular checks on Workers Free. The public widget can request a bounded queued recheck; it does not trigger an external fetch. Catalogue IDs are append-only in D1; removed memberships are retired and never reused.
 - [pnpm](https://pnpm.io/) manages the project dependencies.
 
 ## Local development

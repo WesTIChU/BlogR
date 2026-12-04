@@ -1148,14 +1148,6 @@ test('new independent web categories include their generated page in the PR', ()
   )
 })
 
-test('approval workflow explicitly preserves Webring output during generation', async () => {
-  const workflow = await readFile(
-    '.github/workflows/process-approved-blog-submission.yml',
-    'utf8'
-  )
-  assert.match(workflow, /VITE_WEBRING_PUBLIC_ENABLED:\s*['"]true['"]?/)
-})
-
 test('approval workflow recognizes all public submission form formats', async () => {
   const workflow = await readFile(
     '.github/workflows/process-approved-blog-submission.yml',

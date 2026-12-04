@@ -29,6 +29,7 @@ docs/.vitepress/.temp
 **/*.timestamp-*.mjs
 result
 reports/
+submission-review-*.md
 docs/recently-removed.md
 docs/public/single-page.md
 package-lock.json

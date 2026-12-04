@@ -204,14 +204,6 @@ test('recently added sections expose stable direct-navigation anchors', async ()
   assert.equal(new Set(sectionIds).size, sectionIds.length)
 })
 
-test('recently added listings omit Webring controls', async () => {
-  const html = await readFile(
-    new URL('./dist/recently-added.html', import.meta.url),
-    'utf8'
-  )
-  assert.equal((html.match(/blog-webring-trigger/g) ?? []).length, 0)
-})
-
 test('metadata and RSS output remain generated', async () => {
   const homepage = await readFile(
     new URL('./dist/index.html', import.meta.url),

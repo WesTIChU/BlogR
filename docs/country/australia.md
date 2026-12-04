@@ -1,13 +1,13 @@
 ---
 title: Australia Blogs
-description: 28 blogs listed in Australia.
+description: 29 blogs listed in Australia.
 ---
 
 <script setup>
 import CountryDirectoryHeader from '../.vitepress/components/CountryDirectoryHeader.vue'
 </script>
 
-<CountryDirectoryHeader flag="🇦🇺" name="Australia" :count="28" />
+<CountryDirectoryHeader flag="🇦🇺" name="Australia" :count="29" />
 
 ## Arts & Entertainment
 
@@ -49,6 +49,10 @@ import CountryDirectoryHeader from '../.vitepress/components/CountryDirectoryHea
 ### Beauty & Skincare
 
 * <span class="blog-entry"><BlogHealthLink name="Inner Energy Harmony" url="https://www.innerenergyharmony.com.au/" /> - An Australian blog sharing spiritual-living reflections, meditation writing, self-care ideas and personal perspectives on healing and wellbeing.</span><span class="blog-last-updated" data-blog-details data-blog-url="https://www.innerenergyharmony.com.au/" data-blog-name="Inner Energy Harmony"><span class="blog-metadata-icon-group"><span data-blog-feed-slot></span><span class="blog-metadata-icon blog-health-dot-container"><span class="blog-health-dot" style="background-color:#94A3B8;" title="Health status: Unknown or stale. Last checked: not available." aria-label="Health status: Unknown or stale. Last checked: not available." role="img"></span></span></span><span class="blog-metadata-separator" aria-hidden="true">·</span><a class="blog-country" href="/country/australia" aria-label="Based in Australia"><span class="blog-country-flag" aria-hidden="true">🇦🇺</span> Australia</a><span class="blog-metadata-separator" data-blog-update-separator aria-hidden="true" hidden>·</span><span data-blog-update-slot></span><span class="blog-metadata-separator" data-blog-added-separator aria-hidden="true" hidden>·</span><span class="blog-added-date">Added&nbsp;22 November 2026</span><span class="blog-health-sr-only">Unknown or stale</span></span>
+
+### Grief & Bereavement
+
+* <span class="blog-entry"><BlogHealthLink name="I Swear You Will Be Fine" url="https://iswearyouwillbefine.com/" /> - Joshua’s Australian grief journal, sharing daily letters, poems and reflections on loss, borderline personality disorder, coping and remembrance.</span><span class="blog-last-updated" data-blog-details data-blog-url="https://iswearyouwillbefine.com/" data-blog-name="I Swear You Will Be Fine"><span class="blog-metadata-icon-group"><span data-blog-feed-slot></span><span class="blog-metadata-icon blog-health-dot-container"><span class="blog-health-dot" style="background-color:#94A3B8;" title="Health status: Unknown or stale. Last checked: not available." aria-label="Health status: Unknown or stale. Last checked: not available." role="img"></span></span></span><span class="blog-metadata-separator" aria-hidden="true">·</span><a class="blog-country" href="/country/australia" aria-label="Based in Australia"><span class="blog-country-flag" aria-hidden="true">🇦🇺</span> Australia</a><span class="blog-metadata-separator" data-blog-update-separator aria-hidden="true" hidden>·</span><span data-blog-update-slot></span><span class="blog-metadata-separator" data-blog-added-separator aria-hidden="true" hidden>·</span><span class="blog-added-date">Added&nbsp;4 December 2026</span><span class="blog-health-sr-only">Unknown or stale</span></span>
 
 ## Lifestyle & Hobbies
 

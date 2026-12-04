@@ -23,9 +23,12 @@ test('renders stable RSS metadata slots in generated HTML', async () => {
 })
 
 test('keeps the runtime RSS slot empty for blogs without metadata', async () => {
-  const html = await readFile(join(DIST, 'personal-writing.html'), 'utf8')
-  const nameIndex = html.indexOf('BlogSharer')
-  const metadataIndex = html.indexOf('data-blog-url="https://blogsharer.com/"')
+  const html = await readFile(
+    join(DIST, 'collections/internet-and-society.html'),
+    'utf8'
+  )
+  const nameIndex = html.indexOf('Centre for Nigeria Progress')
+  const metadataIndex = html.indexOf('data-blog-url="https://lawakhigbe.com/"')
   const blog = html.slice(
     metadataIndex,
     html.indexOf('</li>', nameIndex) + '</li>'.length
@@ -34,5 +37,5 @@ test('keeps the runtime RSS slot empty for blogs without metadata', async () => 
   assert.notEqual(nameIndex, -1)
   assert.notEqual(metadataIndex, -1)
   assert.match(blog, /data-blog-feed-slot/)
-  assert.equal(blog.includes('href="https://blogsharer.com/'), false)
+  assert.equal(blog.includes('href="https://lawakhigbe.com/'), false)
 })

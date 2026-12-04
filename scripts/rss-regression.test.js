@@ -27,8 +27,10 @@ test('keeps the runtime RSS slot empty for blogs without metadata', async () => 
     join(DIST, 'collections/internet-and-society.html'),
     'utf8'
   )
-  const nameIndex = html.indexOf('Centre for Nigeria Progress')
-  const metadataIndex = html.indexOf('data-blog-url="https://lawakhigbe.com/"')
+  const nameIndex = html.indexOf('ADONAMEEN Worldwide')
+  const metadataIndex = html.indexOf(
+    'data-blog-url="https://www.adonameen.com/"'
+  )
   const blog = html.slice(
     metadataIndex,
     html.indexOf('</li>', nameIndex) + '</li>'.length
@@ -37,5 +39,5 @@ test('keeps the runtime RSS slot empty for blogs without metadata', async () => 
   assert.notEqual(nameIndex, -1)
   assert.notEqual(metadataIndex, -1)
   assert.match(blog, /data-blog-feed-slot/)
-  assert.equal(blog.includes('href="https://lawakhigbe.com/'), false)
+  assert.equal(blog.includes('href="https://www.adonameen.com/'), false)
 })

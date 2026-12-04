@@ -153,7 +153,11 @@ export const renderBlogDetails = (entry) => {
 }
 
 const renderBlogLink = (blog) => {
-  return `<BlogHealthLink name="${attribute(blog.name)}" url="${attribute(blog.url)}" />`
+  const clicks =
+    Number.isSafeInteger(blog.reliableClicks) && blog.reliableClicks >= 0
+      ? ` reliable-clicks="${blog.reliableClicks}"`
+      : ''
+  return `<BlogHealthLink name="${attribute(blog.name)}" url="${attribute(blog.url)}"${clicks} />`
 }
 
 const line = (blog) =>
@@ -267,7 +271,7 @@ export function addBlogToCountryPage(
 }
 
 const communityLine = (community) =>
-  `* <span class="blog-entry"><BlogHealthLink name="${attribute(community.name)}" url="${attribute(community.url)}" /> - ${attribute(community.description)}</span>${renderBlogDetails({ ...community, community: true })}`
+  `* <span class="blog-entry">${renderBlogLink(community)} - ${attribute(community.description)}</span>${renderBlogDetails({ ...community, community: true })}`
 
 const renderSections = (sections) =>
   sections
@@ -508,7 +512,7 @@ const renderWebsiteEntries = (entries) =>
   entries
     .map(
       (entry) =>
-        `* <span class="blog-entry"><BlogHealthLink name="${attribute(entry.name)}" url="${attribute(entry.url)}" /> - ${attribute(entry.description)}</span>${renderWebsiteDetails(entry)}`
+        `* <span class="blog-entry">${renderBlogLink(entry)} - ${attribute(entry.description)}</span>${renderWebsiteDetails(entry)}`
     )
     .join('\n')
 

@@ -29,26 +29,6 @@ const communityTaxonomy = JSON.parse(
 const taxonomy = JSON.parse(
   await readFile(resolve('data/blog-taxonomy.json'), 'utf8')
 )
-const loadViteFlag = async (name) => {
-  const mode = process.env.NODE_ENV || 'development'
-  const files = ['.env', '.env.local', `.env.${mode}`, `.env.${mode}.local`]
-  let value
-  for (const file of files) {
-    try {
-      const source = await readFile(resolve(file), 'utf8')
-      for (const line of source.split(/\r?\n/)) {
-        const match = line.match(new RegExp(`^${name}\\s*=\\s*(.*)$`))
-        if (match) value = match[1].trim().replace(/^['"]|['"]$/g, '')
-      }
-    } catch {
-      // Optional dotenv files are normal in CI and production builds.
-    }
-  }
-  return value
-}
-const viteEnvWebringEnabled = await loadViteFlag('VITE_WEBRING_PUBLIC_ENABLED')
-const showWebringAtBuild =
-  (process.env.VITE_WEBRING_PUBLIC_ENABLED ?? viteEnvWebringEnabled) === 'true'
 const categories = taxonomy.categories
 const recentlyAddedDescription =
   'Fresh faces, new stories and plenty worth reading. Explore the latest independent blogs and personal websites to join the BlogR directory.'
@@ -109,7 +89,7 @@ export const compareWebsites = (a, b) =>
 export const compareCommunityCategories = (a, b) =>
   a.title.localeCompare(b.title, undefined, { sensitivity: 'base' })
 
-export const renderBlogDetails = (entry, showWebring = showWebringAtBuild) => {
+export const renderBlogDetails = (entry) => {
   const community = Boolean(entry.community)
   const country = community ? null : getCountryInfo(entry.country)
   const countryUrl = country ? countryPath(country) : null
@@ -168,8 +148,6 @@ export const renderBlogDetails = (entry, showWebring = showWebringAtBuild) => {
 
   details.push('<span class="blog-health-sr-only">Unknown or stale</span>')
 
-  if (showWebring && entry.webringId) details.push(renderWebringTrigger(entry))
-
   const communityAttribute = community ? ' data-blog-community="true"' : ''
   return `<span class="blog-last-updated" data-blog-details data-blog-url="${attribute(entry.url)}" data-blog-name="${attribute(entry.name)}"${communityAttribute}>${details.join('')}</span>`
 }
@@ -177,9 +155,6 @@ export const renderBlogDetails = (entry, showWebring = showWebringAtBuild) => {
 const renderBlogLink = (blog) => {
   return `<BlogHealthLink name="${attribute(blog.name)}" url="${attribute(blog.url)}" />`
 }
-
-export const renderWebringTrigger = (entry) =>
-  `<span class="blog-webring"><button class="blog-metadata-icon-button blog-webring-trigger" type="button" data-webring-trigger data-webring-id="${attribute(entry.webringId)}" data-webring-url="${attribute(entry.url)}" data-webring-name="${attribute(entry.name)}" aria-label="Copy BlogR Webring widget code" title="Copy BlogR Webring widget code"><svg class="blog-metadata-visual blog-webring-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M19 5 11 13"></path><path d="M19 14v4a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h4"></path></svg></button></span>`
 
 const line = (blog) =>
   `* <span class="blog-entry">${renderBlogLink(blog)} - ${blog.description}</span>${renderBlogDetails(blog)}`
@@ -524,14 +499,9 @@ export function validateWebsites(entries, taxonomy = independentWebTaxonomy) {
   }
 }
 
-export const renderWebsiteDetails = (
-  entry,
-  showWebring = showWebringAtBuild
-) => {
+export const renderWebsiteDetails = (entry) => {
   const added = formatAddedDate(entry.addedDate)
-  const webring =
-    showWebring && entry.webringId ? renderWebringTrigger(entry) : ''
-  return `<span class="blog-last-updated" data-blog-details data-blog-website="true" data-blog-url="${attribute(entry.url)}" data-blog-name="${attribute(entry.name)}"><span class="blog-metadata-icon blog-health-dot-container"><span class="blog-health-dot" style="background-color:#94A3B8;" title="Health status: Unknown or stale. Last checked: not available." aria-label="Health status: Unknown or stale. Last checked: not available." role="img"></span></span>${added ? `<span class="blog-metadata-separator" aria-hidden="true">·</span><span class="blog-added-date">Added&nbsp;${attribute(added)}</span>` : ''}<span class="blog-health-sr-only">Unknown or stale</span>${webring}</span>`
+  return `<span class="blog-last-updated" data-blog-details data-blog-website="true" data-blog-url="${attribute(entry.url)}" data-blog-name="${attribute(entry.name)}"><span class="blog-metadata-icon blog-health-dot-container"><span class="blog-health-dot" style="background-color:#94A3B8;" title="Health status: Unknown or stale. Last checked: not available." aria-label="Health status: Unknown or stale. Last checked: not available." role="img"></span></span>${added ? `<span class="blog-metadata-separator" aria-hidden="true">·</span><span class="blog-added-date">Added&nbsp;${attribute(added)}</span>` : ''}<span class="blog-health-sr-only">Unknown or stale</span></span>`
 }
 
 const renderWebsiteEntries = (entries) =>

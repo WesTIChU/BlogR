@@ -104,33 +104,22 @@ test('submission country updates only add the new entry and increment its count'
   assert.match(updated, /\* Existing entry/)
 })
 
-test('adds a lazy Webring trigger to eligible listing metadata', () => {
+test('omits Webring controls from listing metadata', () => {
   const entry = {
     name: 'Example',
     url: 'https://example.com/',
     webringId: 'br-0123456789abcdef0123456789abcdef',
     addedDate: null
   }
-  assert.match(
-    renderBlogDetails(entry, true),
-    /data-webring-trigger data-webring-id="br-.*data-webring-url="https:\/\/example\.com\/" data-webring-name="Example"/
-  )
-  assert.match(
-    renderBlogDetails({ ...entry, community: true }, true),
-    /data-webring-trigger/
-  )
-  assert.match(
-    renderWebsiteDetails(entry, true),
-    /data-webring-trigger data-webring-id="br-.*data-webring-url="https:\/\/example\.com\/" data-webring-name="Example"/
-  )
-  assert.doesNotMatch(renderBlogDetails(entry, false), /data-webring-trigger/)
+  assert.doesNotMatch(renderBlogDetails(entry), /data-webring|blog-webring/)
   assert.doesNotMatch(
-    renderWebsiteDetails(entry, false),
-    /data-webring-trigger/
+    renderBlogDetails({ ...entry, community: true }),
+    /data-webring|blog-webring/
   )
+  assert.doesNotMatch(renderWebsiteDetails(entry), /data-webring|blog-webring/)
 })
 
-test('preserves listing metadata around the Webring component', () => {
+test('preserves unrelated listing metadata without Webring controls', () => {
   const entry = {
     name: 'Metadata Example',
     url: 'https://example.com/',
@@ -147,7 +136,7 @@ test('preserves listing metadata around the Webring component', () => {
   assert.match(rendered, /blog-country/)
   assert.match(rendered, /data-blog-update-slot/)
   assert.match(rendered, /blog-added-date/)
-  assert.match(rendered, /data-webring-trigger data-webring-id="br-/)
+  assert.doesNotMatch(rendered, /data-webring|blog-webring/)
   assert.ok(
     rendered.indexOf('data-blog-feed-slot') <
       rendered.indexOf('blog-health-dot')
@@ -162,10 +151,6 @@ test('preserves listing metadata around the Webring component', () => {
     rendered.indexOf('data-blog-update-slot') <
       rendered.indexOf('blog-added-date')
   )
-  assert.ok(
-    rendered.indexOf('blog-added-date') <
-      rendered.indexOf('data-webring-trigger')
-  )
 
   const community = renderBlogDetails(
     { ...entry, community: true, country: null },
@@ -177,7 +162,7 @@ test('preserves listing metadata around the Webring component', () => {
   )
   assert.match(
     community,
-    /blog-health-dot|data-health-relative|blog-added-date|data-webring-trigger/
+    /blog-health-dot|data-health-relative|blog-added-date/
   )
 })
 
@@ -943,7 +928,7 @@ test('renders nested category headings and preserves blog metadata', () => {
 
 test('keeps the separate community catalogue complete and unique', () => {
   validateCommunities(communities)
-  assert.equal(communities.length, 50)
+  assert.equal(communities.length, 52)
   assert.deepEqual(
     [...new Set(communities.map((community) => community.section))],
     ['forums', 'independent-communities']
@@ -1069,7 +1054,7 @@ test('sorts community categories alphabetically by display title', () => {
 test('renders every community exactly once under its subject category', () => {
   const markdown = communityPage(communities)
   for (const community of communities) {
-    assert.equal(markdown.split(community.url).length - 1, 3)
+    assert.equal(markdown.split(community.url).length - 1, 2)
   }
   for (const { title } of communityTaxonomy) {
     assert.match(markdown, new RegExp(`## ${title}`))

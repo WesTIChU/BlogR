@@ -237,10 +237,10 @@
     "lastPublished": "2026-12-05",
     "feedUrl": "https://9to5linux.com/feed",
     "latestArticle": {
-      "title": "PeaZip 11.5 Open-Source Archive Manager Adds Customizable Navigation Sidebar",
-      "url": "https://9to5linux.com/peazip-11-5-open-source-archive-manager-adds-customizable-navigation-sidebar",
-      "summary": "PeaZip 11.5 open-source archive manager is now available for download with a customizable navigation sidebar, improved handling of passwords, and more. The post PeaZip 11.5 Open-Source Archive Manage…",
-      "publishedAt": "2026-12-05T10:02:46.000Z"
+      "title": "Ultramarine 45 Is Out Based on Fedora Linux 45, Linux 7.3, and KDE Plasma 6.8",
+      "url": "https://9to5linux.com/ultramarine-45-is-out-based-on-fedora-linux-45-linux-7-3-and-kde-plasma-6-8",
+      "summary": "Ultramarine 45 Linux distribution is now available for download based on Fedora Linux 45 and Linux kernel 7.3, and featuring the latest KDE Plasma 6.8 desktop environment. The post Ultramarine 45 Is …",
+      "publishedAt": "2026-12-05T10:35:41.000Z"
     }
   },
   "https://aa258777108.wordpress.com/": {
@@ -508,7 +508,7 @@
     }
   },
   "https://alishawhittam.com/blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://alishawhittam.com/index.xml"
   },
   "https://alisonwilder.com/blog/": {
@@ -1513,7 +1513,7 @@
     }
   },
   "https://blogs.ucl.ac.uk/constitution-unit/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2019-02-19",
     "feedUrl": "https://blogs.ucl.ac.uk/feed/",
     "latestArticle": {
@@ -3326,7 +3326,7 @@
     "status": "unavailable"
   },
   "https://ejesim.com/blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://ejesim.com/index.xml"
   },
   "https://eklausmeier.goip.de/": {
@@ -4243,12 +4243,12 @@
   },
   "https://hackernoon.com/": {
     "status": "success",
-    "lastPublished": "2026-12-04",
+    "lastPublished": "2026-12-05",
     "feedUrl": "https://hackernoon.com/feed",
     "latestArticle": {
-      "url": "https://hackernoon.com/stop-sending-advisory-alerts-to-servicenow-architecting-smarter-azure-monitor-action-groups?source=rss",
-      "summary": "Stop Sending Advisory Alerts to ServiceNow: Architecting Smarter Azure Monitor Action Groups",
-      "publishedAt": "2026-12-04T22:18:31.000Z"
+      "url": "https://hackernoon.com/building-an-idempotent-async-task-scheduler-with-minimax-code-mcode-full-implementation-and-review?source=rss",
+      "summary": "Build taskpulse, an idempotent async job scheduler with MiniMax Code (mcode): full SQLite WAL atomic claiming, worker loop, concurrency tests, and CI/CD.",
+      "publishedAt": "2026-12-05T10:00:02.000Z"
     }
   },
   "https://hajarstext.wordpress.com/": {
@@ -4869,12 +4869,12 @@
   },
   "https://itstartswithabirthstone.blogspot.com/": {
     "status": "success",
-    "lastPublished": "2026-12-04",
+    "lastPublished": "2026-12-05",
     "feedUrl": "https://itstartswithabirthstone.blogspot.com/rss.xml",
     "latestArticle": {
-      "title": "The 50 Coolest Albums of all Time Ranked !- Shortlist .com #  23 Public Enemy - It Takes a Nation of Millions",
-      "summary": "A record that used rage, righteousness, comedy and consciousness to bring some proper noise. A revolution which would not be televised. Working out towards the world from the cell. This was fairly fe…",
-      "publishedAt": "2026-12-04T23:54:34.000Z"
+      "title": "Song(s) of the Day # 4,588 The BVs",
+      "summary": "Augsburg's finest Indie dreamers The BVs have a new album out. Periphery . Like so much in life it seems to be in between. Between states and emotions. Locations. Songs called Melancholy and Floating…",
+      "publishedAt": "2026-12-05T11:05:31.000Z"
     }
   },
   "https://ivorplumberpoet.press/": {
@@ -5272,10 +5272,10 @@
     "lastPublished": "2026-12-05",
     "feedUrl": "https://justabitfurther.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Sharing Blog Posts",
-      "url": "https://justabitfurther.wordpress.com/2026/12/05/sharing-blog-posts/",
-      "summary": "I simply share them on WordPress. There was a time I used to share links to posts on Instagram and Facebook, but I haven’t done that for a long while now. My blog has evolved and changed over time, a…",
-      "publishedAt": "2026-12-05T10:30:00.000Z"
+      "title": "My Kingdom for Christmas Lights – Or Something Like That.",
+      "url": "https://justabitfurther.wordpress.com/2026/12/05/my-kingdom-for-christmas-lights-or-something-like-that/",
+      "summary": "Somewhere out there, hidden in the farthest corners of our little blue planet, there are likely one or two folks who aren’t on the Christmas/holiday light display bandwagon. That’s too bad, and it is…",
+      "publishedAt": "2026-12-05T11:00:00.000Z"
     }
   },
   "https://justalittlefurther.com/": {
@@ -5518,13 +5518,13 @@
   },
   "https://knifesteelnerds.com/": {
     "status": "success",
-    "lastPublished": "2026-11-25",
+    "lastPublished": "2026-12-05",
     "feedUrl": "https://knifesteelnerds.com/comments/feed/",
     "latestArticle": {
-      "title": "Comment on Carpenter A-421 Knife Steel by Tando",
-      "url": "https://knifesteelnerds.com/2026/11/04/carpenter-a-421-knife-steel/#comment-214462",
-      "summary": "The patent line about through-carburized blades being proven at about 0.09 to 0.1 in thick, and maybe extendable to 0.125 in, is a bigger limit than it sounds. That is roughly 2.3 to 2.5 mm, with 3.2…",
-      "publishedAt": "2026-11-25T17:00:52.000Z"
+      "title": "Comment on Super Hard (70 Rc) High Speed Steels – Maxamet, Rex 121, and More Explained by Larrin",
+      "url": "https://knifesteelnerds.com/2019/12/02/super-hard-70-rc-high-speed-steels-maxamet-rex-121-and-more-explained/#comment-214667",
+      "summary": "In reply to Andrew . Yes",
+      "publishedAt": "2026-12-05T00:18:30.000Z"
     }
   },
   "https://knightarmordefense.com/": {
@@ -5993,10 +5993,10 @@
     "lastPublished": "2026-12-05",
     "feedUrl": "https://loia.blog/feed/",
     "latestArticle": {
-      "title": "The Squirmin’ German 🇩🇪",
-      "url": "https://loia.blog/2026/12/04/the-squirmin-german-%f0%9f%87%a9%f0%9f%87%aa/",
-      "summary": "Guessipe of the Day from Chef Loia 👨‍🍳 Sometimes… you just got to wing it. I made this for dinner tonight. I just threw it together. I’ve never made it before. My sister had a plate, and after just a…",
-      "publishedAt": "2026-12-05T03:23:37.000Z"
+      "title": "🎙Songs From the Bathroom #44",
+      "url": "https://loia.blog/2026/12/05/%f0%9f%8e%99songs-from-the-bathroom-44/",
+      "summary": "🎧 David Lee Murphy • Mark Chesnutt • Covers Back in the mid-90s… I was sitting on the curb outside a popular all-night bar in Atlanta, waiting for my friend to come and scoop me up. There were three …",
+      "publishedAt": "2026-12-05T11:00:19.000Z"
     }
   },
   "https://londonist.com/": {
@@ -6066,13 +6066,13 @@
   },
   "https://loureviews.blog/": {
     "status": "success",
-    "lastPublished": "2026-12-04",
+    "lastPublished": "2026-12-05",
     "feedUrl": "https://loureviews.blog/feed/",
     "latestArticle": {
-      "title": "London Box Office – Gift cards and new features now available",
-      "url": "https://loureviews.blog/2026/12/04/london-box-office-gift-cards-and-new-features-now-available/",
-      "summary": "London Box Office has introduced festive features to simplify theatre gifting and last-minute planning. Customers can buy flexible £100–£700 gift cards, redeemable across multiple bookings within 12 …",
-      "publishedAt": "2026-12-04T17:15:02.000Z"
+      "title": "Panto review: Dick Whittington at Questors Playhouse",
+      "url": "https://loureviews.blog/2026/12/05/panto-review-dick-whittington-at-questors-playhouse/",
+      "summary": "Julian Smith’s lively Questors pantomime reimagines Dick Whittington with talking cat Tommy, catchy songs, pun-filled comedy, and a female-focused finale. Scarlett Denye leads an enthusiastic cast ba…",
+      "publishedAt": "2026-12-05T10:35:07.000Z"
     }
   },
   "https://love.you/": {
@@ -7035,10 +7035,10 @@
     "lastPublished": "2026-12-05",
     "feedUrl": "https://mymindmappings.com/feed/",
     "latestArticle": {
-      "title": "FOWC With Fandango — Chimney",
-      "url": "https://mymindmappings.com/2026/12/05/fowc-with-fandango-chimney/",
-      "summary": "Welcome to Fandango’s One-Word Challenge (aka, FOWC). I will be posting each day’s word just after midnight Pacific Time (U.S.). Today’s word is “chimney.” Write a post using that word. It can be pro…",
-      "publishedAt": "2026-12-05T08:01:00.000Z"
+      "title": "One-To-Three Photo Processing Challenge — December 2026",
+      "url": "https://mymindmappings.com/2026/12/05/one-to-three-photo-processing-challenge-december-2026/",
+      "summary": "For this monthly prompt from Kate at XingfuMama, the idea is to pick a photo we want to play with and process it using three different methods. Just FYI, all processed photos in this post were made u…",
+      "publishedAt": "2026-12-05T11:00:00.000Z"
     }
   },
   "https://myphotocraft.net/": {
@@ -7432,10 +7432,10 @@
     "lastPublished": "2026-12-05",
     "feedUrl": "https://novoplyn.com.ua/feed/",
     "latestArticle": {
-      "title": "Мінфін пропонує ПДВ для ФОП з оборотом понад 85 тис. євро з 2028 року",
-      "url": "https://novoplyn.com.ua/novyny/minfin-proponuie-pdv-dlia-fop-z-oborotom-ponad-85-tys-yevro-z-2028-roku/",
-      "summary": "Мінфін пропонує поріг реєстрації платником ПДВ для ФОП 85 тис. євро, перехідний період і зниження ставок єдиного податку з 2028 року.",
-      "publishedAt": "2026-12-05T10:03:36.000Z"
+      "title": "Акциз на електроенергію пропонують встановити на рівні 2,8 євро за МВт*год",
+      "url": "https://novoplyn.com.ua/novyny/aktsyz-na-elektroenerhiiu-proponuiut-vstanovyty-na-rivni-2-8-yevro-za-mvthod/",
+      "summary": "Комітет рекомендував ухвалити в першому читанні законопроєкт №16174 про акциз на електроенергію 2,8 євро за МВт*год та ПДВ для дилерів.",
+      "publishedAt": "2026-12-05T11:00:14.000Z"
     }
   },
   "https://nstperfume.com/": {
@@ -7771,7 +7771,7 @@
     "latestArticle": {
       "title": "Fianarantsoa",
       "url": "https://parisexpat2012.wordpress.com/2026/12/02/fianarantsoa/",
-      "summary": "Fianarantsoa est une ville d’importance située à environ 400 kilomètres au sud de la capitale, dans les hautes terres de Madagascar. Elle fut fondée en 1831 par la reine Ranavolana Ière pour en faire…",
+      "summary": "Fianarantsoa est une ville d’importance située à environ 400 kilomètres au sud de la capitale, dans les hautes terres de … Continue reading →",
       "publishedAt": "2026-12-02T11:44:52.000Z"
     }
   },
@@ -8238,7 +8238,7 @@
     }
   },
   "https://pr3p.co.uk/pr3p-blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://pr3p.co.uk/index.xml"
   },
   "https://prashantlal19619.wordpress.com/": {
@@ -8534,10 +8534,10 @@
     "lastPublished": "2026-12-05",
     "feedUrl": "https://readceltic.com/feed/",
     "latestArticle": {
-      "title": "Celtic’s boardroom hypocrisy is finally making mainstream headlines",
-      "url": "https://readceltic.com/2026/12/05/celtic-boardroom-hypocrisy-mainstream-media-brian-wilson/",
-      "summary": "When even the mainstream media starts questioning the patronising attitude of the Celtic board towards its own supporters, The post Celtic’s boardroom hypocrisy is finally making mainstream headlines…",
-      "publishedAt": "2026-12-05T05:52:02.000Z"
+      "title": "Celtic’s Osmand nightmare exposes a dangerous January gamble",
+      "url": "https://readceltic.com/2026/12/05/celtic-osmand-injury-january-transfer-board-gamble/",
+      "summary": "Callum Osmand’s latest injury setback should remove any uncertainty surrounding Celtic’s need to invest in the January transfer The post Celtic’s Osmand nightmare exposes a dangerous January gamble a…",
+      "publishedAt": "2026-12-05T11:07:33.000Z"
     }
   },
   "https://realfishworld.com/": {
@@ -8759,7 +8759,7 @@
     }
   },
   "https://retrogametalk.com/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://retrogametalk.com/data/assets/logo/RGT_Icon_Black.svg"
   },
   "https://revenuecycleuncovered.blogspot.com/": {
@@ -9975,7 +9975,7 @@
     }
   },
   "https://startprepping.co.uk/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://startprepping.co.uk/index.xml"
   },
   "https://steffordiii.wordpress.com/": {
@@ -10577,13 +10577,13 @@
   },
   "https://thecelticstar.com/": {
     "status": "success",
-    "lastPublished": "2026-12-03",
+    "lastPublished": "2026-12-05",
     "feedUrl": "https://thecelticstar.com/feed/",
     "latestArticle": {
-      "title": "Celtic tie Dane Murray to deal until 2031 after two cruciate injuries",
-      "url": "https://thecelticstar.com/celtic-tie-dane-murray-to-deal-until-2031-after-two-cruciate-injuries/",
-      "summary": "Celtic have extended homegrown centre-back Dane Murray's contract until the summer of 2031, replacing a deal that ran to June 2028. The 23-year-old's reward comes after two cruciate ligament injuries…",
-      "publishedAt": "2026-12-03T08:38:35.000Z"
+      "title": "O’Neill rules out January sale of 18-goal Durán despite reported Leeds interest",
+      "url": "https://thecelticstar.com/oneill-rules-out-january-sale-of-18-goal-duran-despite-reported-leeds-interest/",
+      "summary": "Martin O'Neill expects Camilo Durán to still be a Celtic player when the January window opens, despite reported interest from Leeds United. With Callum Osmand facing surgery and Kasper Høgh sidelined…",
+      "publishedAt": "2026-12-05T07:18:30.000Z"
     }
   },
   "https://thechels.uk/": {
@@ -11268,7 +11268,7 @@
     }
   },
   "https://thoughts.uncountable.uk/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://thoughts.uncountable.uk/index.xml"
   },
   "https://threwmikeseyez.com/": {
@@ -11724,13 +11724,13 @@
   },
   "https://viewfromtheback.com/": {
     "status": "success",
-    "lastPublished": "2026-12-04",
+    "lastPublished": "2026-12-05",
     "feedUrl": "https://viewfromtheback.com/feed/",
     "latestArticle": {
-      "title": "Friday’s Tall Tales #175",
-      "url": "https://viewfromtheback.com/2026/12/04/fridays-tall-tales-175/",
-      "summary": "Whenever I photograph a door or gate I wonder about its provenance, who and what has happened across said door or gate, and what lies beyond. I thought I might pick one from my sextet of Thursday’s D…",
-      "publishedAt": "2026-12-04T16:09:00.000Z"
+      "title": "Sheree’s Shout-Outs: Bill & Bob",
+      "url": "https://viewfromtheback.com/2026/12/05/sherees-shout-outs-3/",
+      "summary": "I cannot take credit for these posts as the idea was firmly planted by Richard Bist but, once planted, it took root, and flourished. Consequently, once a month I’m throwing a light on one of my regul…",
+      "publishedAt": "2026-12-05T10:47:00.000Z"
     }
   },
   "https://viewonce.link/": {
@@ -12257,7 +12257,7 @@
     }
   },
   "https://www.architectural-review.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-04",
     "feedUrl": "https://www.architectural-review.com/feed",
     "latestArticle": {
@@ -12980,7 +12980,7 @@
     }
   },
   "https://www.librarian.net/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-10-22",
     "feedUrl": "https://www.librarian.net/feed/",
     "latestArticle": {
@@ -13859,10 +13859,10 @@
     "lastPublished": "2026-12-05",
     "feedUrl": "https://www.timeextension.com/feeds/latest",
     "latestArticle": {
-      "title": "Data East's Ballistic NES Blaster Heavy Barrel Wages War on the Console Archives",
-      "url": "https://www.timeextension.com/#article-209910",
-      "summary": "What is it good for? Drop your socks and grab your Crocs, Private, this week's Console Archives release will see you venture into far-off, interesting lands, meet far-off, interesting people, and sho…",
-      "publishedAt": "2026-12-05T10:00:00.000Z"
+      "title": "Commodore Launches Its Own Mobile Network To Support The Upcoming Callback 8020",
+      "url": "https://www.timeextension.com/#article-210100",
+      "summary": "Available in the US and UK now. Commodore's Callback 8020 mobile phone is close to release, and the company has just announced it will launch its own mobile network to support the device. Commodore M…",
+      "publishedAt": "2026-12-05T11:00:00.000Z"
     }
   },
   "https://www.tootlepedal.com/": {
@@ -14088,13 +14088,13 @@
   },
   "https://xteri.me/": {
     "status": "success",
-    "lastPublished": "2026-12-04",
+    "lastPublished": "2026-12-05",
     "feedUrl": "https://xteri.me/feed/",
     "latestArticle": {
-      "title": "Mr. Crow",
-      "url": "https://xteri.me/2026/12/04/mr-crow/",
-      "summary": "On a whim, I only went about 8 eight feet into the tree. I would have liked to go higher but I lost my nerve on the wet limbs. The trees on that side of the trail are pruned to prevent bonking. That’…",
-      "publishedAt": "2026-12-04T16:59:06.000Z"
+      "title": "Morrow",
+      "url": "https://xteri.me/2026/12/05/morrow/",
+      "summary": "We now know that one reason time seems to fly is that we are creating fewer memories. Even simple changes such as taking a different route to work can have significant impact over time if you find a …",
+      "publishedAt": "2026-12-05T11:06:11.000Z"
     }
   },
   "https://yallcomesitaspell.com/": {

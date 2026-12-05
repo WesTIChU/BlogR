@@ -497,7 +497,7 @@
     }
   },
   "https://alishawhittam.com/blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://alishawhittam.com/index.xml"
   },
   "https://alisonwilder.com/blog/": {
@@ -2096,9 +2096,9 @@
     }
   },
   "https://chrislt.nz/": {
-    "status": "unknown",
+    "status": "success",
     "lastPublished": "2026-12-01",
-    "feedUrl": "https://chrislt.nz/myhost-verify?r=%2findex%2exml%3f",
+    "feedUrl": "https://chrislt.nz/feed/",
     "latestArticle": {
       "title": "I’m going back to a private newsletter",
       "url": "https://chrislt.nz/back-to-a-private-newsletter/",
@@ -2361,24 +2361,24 @@
   },
   "https://computerhistory.org/": {
     "status": "success",
-    "lastPublished": "2026-10-10",
+    "lastPublished": "2026-12-04",
     "feedUrl": "https://computerhistory.org/feed/",
     "latestArticle": {
-      "title": "Sphere: A Pioneering Early Microcomputer, Rediscovered",
-      "url": "https://computerhistory.org/blog/sphere-microcomputer-rediscovered/",
-      "summary": "A new book made possible by CHM research reveals the untold story of Utah’s Sphere Corporation, makers of one of the original desktop all-in-one PCs. IT WAS DECEMBER 1975, and the future was being ma…",
-      "publishedAt": "2026-10-10T21:49:00.000Z"
+      "title": "From the first clamshell laptop to a file format that changed everything: Adobe veteran Bob Wulff looks back on a historic career",
+      "url": "https://computerhistory.org/blog/bob-wulff-acrobat-pdf-oral-history/",
+      "summary": "Early in his career at Adobe, Bob Wulff found himself deeply involved in a scrappy skunkworks project cooking up what would eventually become Adobe Acrobat and one of the most widely used file format…",
+      "publishedAt": "2026-12-04T20:36:20.000Z"
     }
   },
   "https://computerhistory.org/blogs/": {
     "status": "success",
-    "lastPublished": "2026-10-10",
+    "lastPublished": "2026-12-04",
     "feedUrl": "https://computerhistory.org/feed/",
     "latestArticle": {
-      "title": "Sphere: A Pioneering Early Microcomputer, Rediscovered",
-      "url": "https://computerhistory.org/blog/sphere-microcomputer-rediscovered/",
-      "summary": "A new book made possible by CHM research reveals the untold story of Utah’s Sphere Corporation, makers of one of the original desktop all-in-one PCs. IT WAS DECEMBER 1975, and the future was being ma…",
-      "publishedAt": "2026-10-10T21:49:00.000Z"
+      "title": "From the first clamshell laptop to a file format that changed everything: Adobe veteran Bob Wulff looks back on a historic career",
+      "url": "https://computerhistory.org/blog/bob-wulff-acrobat-pdf-oral-history/",
+      "summary": "Early in his career at Adobe, Bob Wulff found himself deeply involved in a scrappy skunkworks project cooking up what would eventually become Adobe Acrobat and one of the most widely used file format…",
+      "publishedAt": "2026-12-04T20:36:20.000Z"
     }
   },
   "https://conservativehome.com/": {
@@ -2485,10 +2485,10 @@
     "lastPublished": "2026-12-05",
     "feedUrl": "https://creepycatalog.com/feed/",
     "latestArticle": {
-      "title": "David Harbour’s Santa Must Find His Christmas Spirit in ‘Violent Night 2’",
-      "url": "https://creepycatalog.com/david-harbours-santa-must-find-his-christmas-spirit-in-violent-night-2/",
-      "summary": "David Harbour is back as Santa Claus in Violent Night 2. After saving Christmas by offing a bunch of bad guys, Santa is informed that he has been put on the naughty list which saps him of his magical…",
-      "publishedAt": "2026-12-05T00:45:51.000Z"
+      "title": "A Woman in Search of Identity Loses Herself to Delusion in ‘The Designer,’ Now on VOD",
+      "url": "https://creepycatalog.com/a-woman-in-search-of-identity-loses-herself-to-delusion-in-the-designer-now-on-vod/",
+      "summary": "Gerry Quinn is searching for something, and she thinks she’s found it in the multi-level marketing company of Kismetta. As Gerry devotes her entire life and personality to rising through the ranks of…",
+      "publishedAt": "2026-12-05T01:31:43.000Z"
     }
   },
   "https://cri.cl/": {
@@ -2606,10 +2606,10 @@
     "lastPublished": "2026-12-05",
     "feedUrl": "https://cryptonews.mobile/feed.xml",
     "latestArticle": {
-      "title": "Monero (XMR) Falls 23% as Market Sell-Off Meets KuCoin Delisting Fallout",
-      "url": "https://cryptonews.mobile/news/monero-xmr-falls-23-percent-market-sell-off-kucoin-delisting",
-      "summary": "Monero fell 23.2% in 24 hours to about $277 as a market-wide sell-off swept crypto. Thin trading after KuCoin ended XMR trading on November 30 made the drop sharper, and no new flaw in Monero itself …",
-      "publishedAt": "2026-12-05T00:44:03.000Z"
+      "title": "Bitway (BTW) Rises 26% as Bithumb Rally Defies Market Sell-Off",
+      "url": "https://cryptonews.mobile/news/bitway-btw-bithumb-listing-rally-market-sell-off",
+      "summary": "Bitway rose 26% in a day to $2.91, defying a broad market sell-off that pushed bitcoin down 14%. The gain extends the rally that began with Bithumb's November 27 Korean won listing, with short liquid…",
+      "publishedAt": "2026-12-05T01:25:03.000Z"
     }
   },
   "https://css-tricks.com/": {
@@ -3246,7 +3246,7 @@
     "status": "unavailable"
   },
   "https://ejesim.com/blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://ejesim.com/index.xml"
   },
   "https://eklausmeier.goip.de/": {
@@ -3597,12 +3597,12 @@
   "https://folsommillstudio.com/": {
     "status": "success",
     "lastPublished": "2026-12-04",
-    "feedUrl": "https://folsommillstudio.com/feed/",
+    "feedUrl": "https://folsommillstudio.com/comments/feed/",
     "latestArticle": {
-      "title": "Day 4 Week of Flowers",
-      "url": "https://folsommillstudio.com/2026/12/04/day-4-week-of-flowers/",
-      "summary": "Have a great day! Eunice",
-      "publishedAt": "2026-12-04T12:25:35.000Z"
+      "title": "Comment on Week of Flowers Day 3 by Eunice Miller",
+      "url": "https://folsommillstudio.com/2026/12/03/week-of-flowers-day-3/#comment-21573",
+      "summary": "In reply to Cathy . Thank you I thought header looked awful :) but I get so many here so I know I am on the right path :) This week coming a couple of days of rain and 50's and 40's daytime 20'sf at …",
+      "publishedAt": "2026-12-04T23:43:43.000Z"
     }
   },
   "https://fortnitechesttracker.org/": {
@@ -3981,13 +3981,13 @@
   },
   "https://graemesandford.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-04",
+    "lastPublished": "2026-12-05",
     "feedUrl": "https://graemesandford.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Nietsche’s Vacuum",
-      "url": "https://graemesandford.wordpress.com/2026/12/04/nietsches-vacuum/",
-      "summary": "It has often been said that Nietsche abhorred his vacuum cleaner.",
-      "publishedAt": "2026-12-04T12:14:52.000Z"
+      "title": "Where do I share my blog posts?",
+      "url": "https://graemesandford.wordpress.com/2026/12/05/where-do-i-share-my-blog-posts/",
+      "summary": "Where do you share your blog posts? Well, nowhere really. They are here, and here are they. WordPress is where they are, and where they stay. I think that to inflict them elsewhere, would be to show …",
+      "publishedAt": "2026-12-05T01:00:27.000Z"
     }
   },
   "https://grant-dai.com/": {
@@ -5060,7 +5060,7 @@
     "feedUrl": "https://www.jonaharagon.com/rss/",
     "latestArticle": {
       "url": "https://www.jonaharagon.com/posts/encryption-mayhem-and-256-bit-ecc/",
-      "summary": "You don't need to panic, but you need to pay attention. The safety of our current and future encryption algorithms has been called into question this week, stemming from two main stories: Anthropic r…",
+      "summary": "The safety of our current and future encryption algorithms has been called into question this week, stemming from two main stories: Anthropic released a big nothingburger of a research paper, showing…",
       "publishedAt": "2026-12-05T00:44:24.000Z"
     }
   },
@@ -6782,13 +6782,13 @@
   },
   "https://mtlcityweblog.com/": {
     "status": "success",
-    "lastPublished": "2026-12-04",
+    "lastPublished": "2026-12-05",
     "feedUrl": "https://mtlcityweblog.com/feed/",
     "latestArticle": {
-      "title": "SPVM can’t stick to a budget",
-      "url": "https://mtlcityweblog.com/2026/12/04/spvm-cant-stick-to-a-budget/",
-      "summary": "Pivot points out that the SPVM has exceeded its budget for fifteen years in a row.",
-      "publishedAt": "2026-12-04T18:20:43.000Z"
+      "title": "Snow removal machines seen in operation",
+      "url": "https://mtlcityweblog.com/2026/12/04/snow-removal-machines-seen-in-operation/",
+      "summary": "Snow removal machinery was spotted in action in the Plateau this week. Borough spokesperson says it was being used to move fallen leaves.",
+      "publishedAt": "2026-12-05T01:06:33.000Z"
     }
   },
   "https://mumofboysadventures.wordpress.com/": {
@@ -6821,13 +6821,13 @@
   },
   "https://musingsbydoddzilla.org/": {
     "status": "success",
-    "lastPublished": "2026-12-04",
+    "lastPublished": "2026-12-05",
     "feedUrl": "https://musingsbydoddzilla.org/feed/",
     "latestArticle": {
-      "title": "Sowing Seeds",
-      "url": "https://musingsbydoddzilla.org/2026/12/04/21661/",
-      "summary": "What’s something you’re proud of that doesn’t come with any trophy or recognition? I feel as if my life has been a succession of planting seeds and hoping that one day they’ll yield a harvest. Raisin…",
-      "publishedAt": "2026-12-04T22:53:04.000Z"
+      "title": "Respite and Nepenthe-flashback Friday",
+      "url": "https://musingsbydoddzilla.org/2026/12/04/respite-and-nepenthe-flashback-friday/",
+      "summary": "Drifting off to sleep I find The memories still linger Struggling, striving to unwind Yet these daily struggles hinder The peace of mind I so desperately need Serenity sought within dreams Unrelentin…",
+      "publishedAt": "2026-12-05T01:30:55.000Z"
     }
   },
   "https://mybpool.wordpress.com/": {
@@ -6945,13 +6945,13 @@
   },
   "https://mysteryfile.com/blog/": {
     "status": "success",
-    "lastPublished": "2026-12-03",
+    "lastPublished": "2026-12-05",
     "feedUrl": "https://mysteryfile.com/blog/?feed=rss2",
     "latestArticle": {
-      "title": "RIP Bill Pronzini (1943-2026).",
-      "url": "https://mysteryfile.com/blog/?p=93125",
-      "summary": "I had some bad news news yesterday, news that I decided it was too early to pass along, since the news of Bill’s passing wasn’t as solid as it might have been. But it’s true. It’s official. So it it …",
-      "publishedAt": "2026-12-03T18:29:28.000Z"
+      "title": "Reviewed by Mike Tooney: OLD-TIME DETECTION, Autumn 2026.",
+      "url": "https://mysteryfile.com/blog/?p=93128",
+      "summary": "REVIEWED BY MIKE TOONEY: (Give Me That) OLD-TIME DETECTION (OTD). Autumn 2026. Issue #73. Editor: Arthur Vidro. Old-Time Detection Special Interest Group of American Mensa, Ltd. 34 pages (including c…",
+      "publishedAt": "2026-12-05T01:14:45.000Z"
     }
   },
   "https://mytordstifeswords.wordpress.com/": {
@@ -7604,7 +7604,7 @@
     "latestArticle": {
       "title": "Fianarantsoa",
       "url": "https://parisexpat2012.wordpress.com/2026/12/02/fianarantsoa/",
-      "summary": "Fianarantsoa est une ville d’importance située à environ 400 kilomètres au sud de la capitale, dans les hautes terres de … Continue reading →",
+      "summary": "Fianarantsoa est une ville d’importance située à environ 400 kilomètres au sud de la capitale, dans les hautes terres de Madagascar. Elle fut fondée en 1831 par la reine Ranavolana Ière pour en faire…",
       "publishedAt": "2026-12-02T11:44:52.000Z"
     }
   },
@@ -7760,13 +7760,13 @@
   },
   "https://petersnextchapter.blog/": {
     "status": "success",
-    "lastPublished": "2026-12-03",
+    "lastPublished": "2026-12-05",
     "feedUrl": "https://petersnextchapter.blog/feed/",
     "latestArticle": {
-      "title": "Trip Back to Alexandria",
-      "url": "https://petersnextchapter.blog/2026/12/03/trip-back-to-alexandria/",
-      "summary": "Today was the day I left Toulouse to return to Alexandria. Most of the day went well but the end has not been great. I got ready this morning. I did the final cleaning/straightening of the Airbnb. I,…",
-      "publishedAt": "2026-12-03T05:28:43.000Z"
+      "title": "Readjusting to being in Alexandria",
+      "url": "https://petersnextchapter.blog/2026/12/04/readjusting-to-being-in-alexandria/",
+      "summary": "After my long day of travel and longer night waiting for my suitcase to be delivered – it was delivered at 2:30 am. By that time, I was wired so unpacked and then went to bed. I got up later than I h…",
+      "publishedAt": "2026-12-05T01:32:46.000Z"
     }
   },
   "https://petesblog.uk/": {
@@ -8071,7 +8071,7 @@
     }
   },
   "https://pr3p.co.uk/pr3p-blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://pr3p.co.uk/index.xml"
   },
   "https://prashantlal19619.wordpress.com/": {
@@ -8218,13 +8218,13 @@
   },
   "https://quotewriter.art.blog/": {
     "status": "success",
-    "lastPublished": "2026-12-04",
+    "lastPublished": "2026-12-05",
     "feedUrl": "https://quotewriter.art.blog/feed/",
     "latestArticle": {
-      "title": "Trophy or recognition",
-      "url": "https://quotewriter.art.blog/2026/12/04/trophy-or-recognition/",
-      "summary": "What’s something you’re proud of that doesn’t come with any trophy or recognition? We always proud our child activities because which is always full cuteness and innocent. That creates very beautiful…",
-      "publishedAt": "2026-12-04T04:02:28.000Z"
+      "title": "Posts",
+      "url": "https://quotewriter.art.blog/2026/12/05/posts/",
+      "summary": "Where do you share your blog posts? Some peoples just want to share their thoughts, however they never want to share thoughts in different platforms. Because they want to hide their identity and feel…",
+      "publishedAt": "2026-12-05T01:35:53.000Z"
     }
   },
   "https://r41n834u.com/blog/bloglanding": {
@@ -8538,13 +8538,13 @@
   },
   "https://retiredkalam.com/": {
     "status": "success",
-    "lastPublished": "2026-12-04",
+    "lastPublished": "2026-12-05",
     "feedUrl": "https://retiredkalam.com/feed/",
     "latestArticle": {
-      "title": "# I Rise Again with Hope …",
-      "url": "https://retiredkalam.com/2026/12/04/i-rise-again-with-hope/",
-      "summary": "Every morning, I choose to rise with renewed hope, courage and gratitude. Through this poem, I express my belief in myself, my faith in the Almighty and my desire to embrace life with a positive hear…",
-      "publishedAt": "2026-12-04T11:40:03.000Z"
+      "title": "# A Stranger Who Became My Saviour..",
+      "url": "https://retiredkalam.com/2026/12/05/a-stranger-who-became-my-saviour/",
+      "summary": "What’s the most wholesome thing a stranger has ever done for you? View all responses Hello, dear friends, I hope this Blog finds you in a cheerful mood. Today’s writing prompt asks a beautiful questi…",
+      "publishedAt": "2026-12-05T01:37:08.000Z"
     }
   },
   "https://retiredmartin.com/": {
@@ -9753,7 +9753,7 @@
     }
   },
   "https://startprepping.co.uk/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://startprepping.co.uk/index.xml"
   },
   "https://steffordiii.wordpress.com/": {
@@ -11006,10 +11006,10 @@
     "lastPublished": "2026-12-04",
     "feedUrl": "https://thisisnthappiness.com/rss",
     "latestArticle": {
-      "title": "The waiting is the hardest part, Richard Cartwright",
-      "url": "https://thisisnthappiness.com/post/835104592520986624",
-      "summary": "The waiting is the hardest part, Richard Cartwright",
-      "publishedAt": "2026-12-04T20:56:41.000Z"
+      "title": "This must be the place, Keita Morimoto",
+      "url": "https://thisisnthappiness.com/post/835105117778968576",
+      "summary": "This must be the place, Keita Morimoto",
+      "publishedAt": "2026-12-04T21:05:02.000Z"
     }
   },
   "https://thoughtfullycatholic.wordpress.com/": {
@@ -11024,7 +11024,7 @@
     }
   },
   "https://thoughts.uncountable.uk/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://thoughts.uncountable.uk/index.xml"
   },
   "https://threwmikeseyez.com/": {
@@ -11517,13 +11517,13 @@
   },
   "https://vinodanandparikh.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-04",
+    "lastPublished": "2026-12-05",
     "feedUrl": "https://vinodanandparikh.wordpress.com/feed/",
     "latestArticle": {
-      "title": "SBGita video A-5",
-      "url": "https://vinodanandparikh.wordpress.com/2026/12/04/sbgita-a-5/",
-      "summary": "SBGita A-5 Part-1, (Live) Vinod Anand, Friend,Philosopher,Guide.Motivation Speaker, writer. Click to see latest video https://www.youtube.com/@VinodParikh-b4g",
-      "publishedAt": "2026-12-04T15:19:35.000Z"
+      "title": "Sharing blog post",
+      "url": "https://vinodanandparikh.wordpress.com/2026/12/05/sharing-blog-post/",
+      "summary": "Where do you share your blog posts? I share my blog post by giving list of recent five posts with blog address to see on Face Book, whatsapp group & status personally advertise & 8inspire to read my …",
+      "publishedAt": "2026-12-05T01:21:26.000Z"
     }
   },
   "https://vintagebuses.org/": {
@@ -11621,12 +11621,12 @@
   },
   "https://weaintgotnohistory.sbnation.com/": {
     "status": "success",
-    "lastPublished": "2026-12-04",
+    "lastPublished": "2026-12-05",
     "feedUrl": "https://weaintgotnohistory.sbnation.com/rss/index.xml",
     "latestArticle": {
-      "url": "https://weaintgotnohistory.sbnation.com/bobby-ramblings/174557/the-daily-hilario-december-4th",
-      "summary": "Oof Well Hopefully it’s good",
-      "publishedAt": "2026-12-04T08:51:56.000Z"
+      "url": "https://weaintgotnohistory.sbnation.com/premier-league/174587/chelsea-vs-liverpool-premier-league-preview-team-news-how-to-watch",
+      "summary": "Just a few minutes from time on Wednesday night, the vibes were as low as they have ever been during Xabi Alonso’s tenure, and perhaps even as low as they ever were before at any time during the Blue…",
+      "publishedAt": "2026-12-05T01:05:37.000Z"
     }
   },
   "https://weareglobaltravellers.com/blog/": {
@@ -12721,14 +12721,14 @@
     }
   },
   "https://www.librarian.net/": {
-    "status": "unavailable",
-    "lastPublished": "2026-10-22",
-    "feedUrl": "https://www.librarian.net/feed/",
+    "status": "success",
+    "lastPublished": "2026-11-23",
+    "feedUrl": "https://www.librarian.net/comments/feed/",
     "latestArticle": {
-      "title": "Why half the internet was broken yesterday, the two issues",
-      "url": "https://www.librarian.net/stax/6002/why-half-the-internet-was-broken-yesterday-the-two-issues/",
-      "summary": "Unsolicited tech advice about the two issues (PHP, compromised certificates) that, separately, each pose some security risks and are worth attending to.",
-      "publishedAt": "2026-10-22T17:21:45.000Z"
+      "title": "Comment on Why half the internet was broken yesterday, the two issues by Emily",
+      "url": "https://www.librarian.net/stax/6002/why-half-the-internet-was-broken-yesterday-the-two-issues/comment-page-1/#comment-217860",
+      "summary": "Okay this was such a clear explainer, thank youu! The number four thing really stuck with me, imagine a password that lets you impersonate any website on the internet and the password is literally th…",
+      "publishedAt": "2026-11-23T16:32:29.000Z"
     }
   },
   "https://www.lilyslab.xyz/": {
@@ -12964,13 +12964,13 @@
   },
   "https://www.oneletterwords.com/weblog/": {
     "status": "success",
-    "lastPublished": "2026-12-04",
+    "lastPublished": "2026-12-05",
     "feedUrl": "https://feeds.feedburner.com/oneletterwords/abecedarian",
     "latestArticle": {
       "title": "Restoring the Lost Sense",
-      "url": "https://www.oneletterwords.com/weblog/?id=118250",
-      "summary": "From Woodland Tales by Ernest Thompson Seton, 1928.",
-      "publishedAt": "2026-12-04T00:00:00.000Z"
+      "url": "https://www.oneletterwords.com/weblog/?id=118329",
+      "summary": "From Daddy's Bedtime Outdoor Stories by Mary Graham Bonner, 1917.",
+      "publishedAt": "2026-12-05T00:00:00.000Z"
     }
   },
   "https://www.onstageblog.com/onscreenblog": {
@@ -13310,13 +13310,13 @@
   },
   "https://www.suppermariobroth.com/": {
     "status": "success",
-    "lastPublished": "2026-12-04",
+    "lastPublished": "2026-12-05",
     "feedUrl": "https://www.suppermariobroth.com/rss",
     "latestArticle": {
-      "title": "The &ldquo;You need to scan more cards to play&rdquo; theme from the Game Boy Advance e-Reader menu is actually&hellip;",
-      "url": "https://www.suppermariobroth.com/post/835097414049366016",
-      "summary": "The “You need to scan more cards to play” theme from the Game Boy Advance e-Reader menu is actually a remix of the Mini-Game Shop theme from Wario Land 4 (which was released 3 months prior). Curiousl…",
-      "publishedAt": "2026-12-04T19:02:35.000Z"
+      "title": "Cover of a Thai VHS release of the Adventures of Super Mario Bros. 3 cartoon series, featuring a&hellip;",
+      "url": "https://www.suppermariobroth.com/post/835120039439056896",
+      "summary": "Cover of a Thai VHS release of the Adventures of Super Mario Bros. 3 cartoon series, featuring a unique illustration. Source: Maw-Ray Master Main Blog | Patreon | Twitter | Bluesky | Small Findings",
+      "publishedAt": "2026-12-05T01:02:12.000Z"
     }
   },
   "https://www.swiftjectivec.com/": {
@@ -13829,13 +13829,13 @@
   },
   "https://yallcomesitaspell.com/": {
     "status": "success",
-    "lastPublished": "2026-12-04",
+    "lastPublished": "2026-12-05",
     "feedUrl": "https://yallcomesitaspell.com/feed/",
     "latestArticle": {
-      "title": "Christmas Movies That Aren’t Christmas Movies — The Bonus Round",
-      "url": "https://yallcomesitaspell.com/2026/12/04/christmas-movies-that-arent-christmas-movies-the-bonus-round/",
-      "summary": "Hey, y’all. Come sit a spell. Last night, with the fireplace going and the Christmas lights glowing, I settled in to watch one of my favorite Christmas movies. Die Hard. Hans fell. Christmas season o…",
-      "publishedAt": "2026-12-04T22:30:00.000Z"
+      "title": "Christmas Is the Saddest Time: Unpacking Happy Holidays",
+      "url": "https://yallcomesitaspell.com/2026/12/04/christmas-is-the-saddest-time-unpacking-happy-holidays/",
+      "summary": "Hey, y’all. Come on up, grab something to sip on, and come sit a spell. Today, I want us to have a conversation that may be a little uncomfortable, but I think it’s an important one. We spend an extr…",
+      "publishedAt": "2026-12-05T01:30:11.000Z"
     }
   },
   "https://yordi.me/": {

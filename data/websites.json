@@ -1112,7 +1112,7 @@
     "addedDate": "2026-10-31",
     "addedAt": "2026-10-31T00:00:00.000Z",
     "clicks": 27,
-    "reliableClicks": 0
+    "reliableClicks": 1
   },
   {
     "id": "alex-zee-comedy",
@@ -3011,7 +3011,8 @@
     "subcategory": "Experimental Projects",
     "addedDate": "2026-12-05",
     "clicks": 0,
-    "addedAt": "2026-12-05T08:06:41.409Z"
+    "addedAt": "2026-12-05T08:06:41.409Z",
+    "reliableClicks": 0
   },
   {
     "id": "vs-reforged",
@@ -3023,6 +3024,7 @@
     "country": "US",
     "addedDate": "2026-12-05",
     "clicks": 0,
-    "addedAt": "2026-12-05T08:06:41.409Z"
+    "addedAt": "2026-12-05T08:06:41.409Z",
+    "reliableClicks": 0
   }
 ]

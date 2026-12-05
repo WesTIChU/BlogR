@@ -2922,7 +2922,7 @@
     "id": "vgift",
     "name": "VGift",
     "url": "https://vgift.us/",
-    "description": "A free browser tool for making personal greetings with messages, photos, video and gift-card details, then sharing a one-time published link.",
+    "description": "A free browser tool for making personal greetings with messages, photos, video and gift-card details, then sharing a link to an animated envelope.",
     "category": "Independent Tools",
     "subcategory": "Creative Tools",
     "addedDate": "2026-12-04",
@@ -3001,5 +3001,28 @@
     "addedAt": "2026-12-04T14:19:35.017Z",
     "clicks": 0,
     "reliableClicks": 1
+  },
+  {
+    "id": "diary-of-an-antihero",
+    "name": "Diary of an Antihero",
+    "url": "https://diary-of-an-antihero.netlify.app/",
+    "description": "An original 18+ webcomic by Ash Nevill, adapted from the creator’s own book and illustrated with AI-assisted artwork; chapter one offers 34 free pages to read without registration.",
+    "category": "Creative Projects",
+    "subcategory": "Experimental Projects",
+    "addedDate": "2026-12-05",
+    "clicks": 0,
+    "addedAt": "2026-12-05T08:06:41.409Z"
+  },
+  {
+    "id": "vs-reforged",
+    "name": "VS Reforged",
+    "url": "https://vsreforged.pages.dev/",
+    "description": "An independent industrial and alternative metal project by Montana songwriter V. Seth Breding, combining original lyrics, fictional worlds, artwork, music, free listening, and reflections on faith, technology and redemption.",
+    "category": "Creative Projects",
+    "subcategory": "Experimental Projects",
+    "country": "US",
+    "addedDate": "2026-12-05",
+    "clicks": 0,
+    "addedAt": "2026-12-05T08:06:41.409Z"
   }
 ]

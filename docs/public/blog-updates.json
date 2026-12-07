@@ -132,7 +132,7 @@
     }
   },
   "https://1morefilmblog.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-02",
     "feedUrl": "https://1morefilmblog.com/feed/",
     "latestArticle": {
@@ -519,7 +519,7 @@
     }
   },
   "https://alishawhittam.com/blog/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://alishawhittam.com/index.xml"
   },
   "https://alisonwilder.com/blog/": {
@@ -1138,10 +1138,10 @@
     "lastPublished": "2026-12-07",
     "feedUrl": "https://beingkevin.com/feed/",
     "latestArticle": {
-      "title": "Tell Us About a Book You Love That Almost No One Knows About",
-      "url": "https://beingkevin.com/2026/12/07/underrated-historical-fiction-book-series-poldark/",
-      "summary": "Reading Time: < 1 minute Looking for an underrated historical fiction book series? Here is why Winston Graham's 12 Poldark novels went far deeper than the BBC TV show.",
-      "publishedAt": "2026-12-07T05:00:00.000Z"
+      "title": "Things I Notice in Brazil",
+      "url": "https://beingkevin.com/2026/12/07/eating-inside-a-grocery-store-brazil/",
+      "summary": "Reading Time: 2 minutes Eating inside a grocery store in Brazil: how sit-down spots like Pão de Açúcar turn a shopping trip into a meal and keep impulse buys in check.",
+      "publishedAt": "2026-12-07T08:00:00.000Z"
     }
   },
   "https://beingmesober.com/": {
@@ -1901,12 +1901,12 @@
   },
   "https://calamitymn.blogspot.com/": {
     "status": "success",
-    "lastPublished": "2026-12-05",
+    "lastPublished": "2026-12-07",
     "feedUrl": "https://calamitymn.blogspot.com/rss.xml",
     "latestArticle": {
-      "title": "The Untrodden Pt.57 - Mastications & Misadventures",
-      "summary": "Now there are windows of opportunity in life that you simply have to grab with both hands, and then there are those that require a little more logistical planning, a dentist's appointment and a degre…",
-      "publishedAt": "2026-12-05T12:54:58.000Z"
+      "title": "Warwickshire Avon - Perambulation and Predation",
+      "summary": "Well, Christmas is less than three weeks away, and as sure as eggs is eggs, the angling population appears to have undergone some sort of mass migration. One minute the riverbanks are full of the usu…",
+      "publishedAt": "2026-12-07T08:03:55.000Z"
     }
   },
   "https://callmemanatee.neocities.org/": {
@@ -2182,9 +2182,9 @@
     }
   },
   "https://chrislt.nz/": {
-    "status": "unknown",
+    "status": "success",
     "lastPublished": "2026-12-01",
-    "feedUrl": "https://chrislt.nz/myhost-verify?r=%2findex%2exml%3f",
+    "feedUrl": "https://chrislt.nz/feed/",
     "latestArticle": {
       "title": "I’m going back to a private newsletter",
       "url": "https://chrislt.nz/back-to-a-private-newsletter/",
@@ -2301,13 +2301,13 @@
   },
   "https://clothesinbooks.blogspot.com/": {
     "status": "success",
-    "lastPublished": "2026-12-05",
+    "lastPublished": "2026-12-07",
     "feedUrl": "https://clothesinbooks.blogspot.com/feeds/posts/default",
     "latestArticle": {
-      "title": "Xmas Murder, with Mince Pies and Carols",
-      "url": "https://clothesinbooks.blogspot.com/2026/12/xmas-murder-with-mince-pies-and-carols.html",
-      "summary": "Every year, Clothes in Books turns into Christmas in Books for the month of December, and I feature a festive parcel’s worth of seasonal scenes. I love setting up these entries, and hope you enjoy th…",
-      "publishedAt": "2026-12-05T08:30:00.000Z"
+      "title": "A Prairie Christmas: Santa just makes it",
+      "url": "https://clothesinbooks.blogspot.com/2026/12/a-prairie-christmas-santa-just-makes-it.html",
+      "summary": "Every year, Clothes in Books turns into Christmas in Books for the month of December, and I feature a festive parcel’s worth of seasonal scenes. You may notice that many of them are from books or the…",
+      "publishedAt": "2026-12-07T08:30:00.000Z"
     }
   },
   "https://cmingalls.blog/": {
@@ -2472,10 +2472,10 @@
     "lastPublished": "2026-12-07",
     "feedUrl": "https://conservativehome.com/feed/",
     "latestArticle": {
-      "title": "David Gauke: Like an unwelcome guest at a CCHQ Christmas party ‘Europe’ is still causing the Tories problems",
-      "url": "https://conservativehome.com/2026/12/07/david-gauke-like-an-unwelcome-guest-at-a-cchq-christmas-party-europe-is-still-causing-the-tories-problems/",
-      "summary": "It's hard to see how the process to rejoin could be completed before 2033/34, by which time we will have had two General Elections. The stark reality is that the Conservatives are in a very difficult…",
-      "publishedAt": "2026-12-07T06:30:37.000Z"
+      "title": "Robert Buckland: “Delay to SEND provision is being baked in as deliberate policy”",
+      "url": "https://conservativehome.com/2026/12/07/robert-buckland-delay-to-send-provision-is-being-baked-in-as-deliberate-policy/",
+      "summary": "Former Cabinet Minister Robert Buckland talks to Ed, Lord Vaizey on Times Radio about his ConservativeHome article on SEND The post Robert Buckland: “Delay to SEND provision is being baked in as deli…",
+      "publishedAt": "2026-12-07T08:34:25.000Z"
     }
   },
   "https://convertheictojpg.org/": {
@@ -2571,10 +2571,10 @@
     "lastPublished": "2026-12-07",
     "feedUrl": "https://creepycatalog.com/feed/",
     "latestArticle": {
-      "title": "In Black Christmas, Mrs. Mac Hid Liquor in a Book and a Toilet Tank While Margot Kidder’s Barb Drank in the Open",
-      "url": "https://creepycatalog.com/in-black-christmas-mrs-mac-hid-liquor-in-a-book-and-a-toilet-tank-while-margot-kidders-barb-drank-in-the-open/",
-      "summary": "In the 1974 horror film Black Christmas, sorority housemother Mrs. Mac (Marian Waldman) keeps liquor stashed around the house, hiding her drinking, while Barb (Margot Kidder), one of the sorority sis…",
-      "publishedAt": "2026-12-07T06:52:32.000Z"
+      "title": "Rebecca Ferguson Makes Doctor Sleep’s Rose the Hat Warm Enough to Trust, and That Makes Her Hunt Scarier",
+      "url": "https://creepycatalog.com/rebecca-ferguson-makes-doctor-sleeps-rose-the-hat-warm-enough-to-trust-and-that-makes-her-hunt-scarier/",
+      "summary": "Rebecca Ferguson gives Rose the Hat an easy warmth in Mike Flanagan’s 2019 horror film Doctor Sleep. You can see why the members of the True Knot would trust her to look after them. Keeping them aliv…",
+      "publishedAt": "2026-12-07T08:22:32.000Z"
     }
   },
   "https://cri.cl/": {
@@ -2692,10 +2692,10 @@
     "lastPublished": "2026-12-07",
     "feedUrl": "https://cryptonews.mobile/feed.xml",
     "latestArticle": {
-      "title": "Standard Chartered halves its 2027 Bitcoin forecast to $100,000",
-      "url": "https://cryptonews.mobile/news/standard-chartered-halves-bitcoin-forecast-100000",
-      "summary": "Standard Chartered halved its end-2027 Bitcoin target to $100,000, warning old wallets face AI and quantum risks while the blockchain itself stays safe.",
-      "publishedAt": "2026-12-07T07:06:03.000Z"
+      "title": "Ethereum ETFs log a record 10th straight week of outflows as $3.4 billion leaves",
+      "url": "https://cryptonews.mobile/news/ethereum-etfs-record-10th-week-outflows",
+      "summary": "Ethereum funds have lost money every week since late September, the longest outflow run on record. Last week took $365 million, and total assets fell to their lowest since May 2025.",
+      "publishedAt": "2026-12-07T08:35:03.000Z"
     }
   },
   "https://css-tricks.com/": {
@@ -2820,7 +2820,7 @@
     }
   },
   "https://davidgerard.co.uk/blockchain/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-11-10",
     "feedUrl": "https://davidgerard.co.uk/blockchain/feed/",
     "latestArticle": {
@@ -3357,7 +3357,7 @@
     "status": "unavailable"
   },
   "https://ejesim.com/blog/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://ejesim.com/index.xml"
   },
   "https://eklausmeier.goip.de/": {
@@ -3767,13 +3767,13 @@
   },
   "https://foxreviewsrock.com/": {
     "status": "success",
-    "lastPublished": "2026-12-06",
+    "lastPublished": "2026-12-07",
     "feedUrl": "https://foxreviewsrock.com/feed/",
     "latestArticle": {
-      "title": "The Weekly Dingir Zu Relic : New Dawn Fades – Electric Midnight",
-      "url": "https://foxreviewsrock.com/2026/12/06/the-weekly-dingir-zu-relic-new-dawn-fades-electric-midnight/",
-      "summary": "Dingir Zu is a playful rock community and weekly radio show celebrating great music. This episode features “Electric Midnight” by New Dawn Fades, praised for its raw charm, fuzz-heavy guitar, powerfu…",
-      "publishedAt": "2026-12-06T17:00:00.000Z"
+      "title": "If Your Life Had A Narrator, Who Would You Want It To Be?",
+      "url": "https://foxreviewsrock.com/2026/12/07/if-your-life-had-a-narrator-who-would-you-want-it-to-be/",
+      "summary": "The speaker chooses Jake Gyllenhaal as the celebrity they would most like to spend a day with, mainly because their friends find the pair physically similar and would find the choice amusing. They th…",
+      "publishedAt": "2026-12-07T08:10:52.000Z"
     }
   },
   "https://francescrossley.com/posts/": {
@@ -3953,13 +3953,13 @@
   },
   "https://germaninteractive.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-03",
+    "lastPublished": "2026-12-07",
     "feedUrl": "https://germaninteractive.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Schools around the World",
-      "url": "https://germaninteractive.wordpress.com/2026/12/03/schools-around-the-world/",
-      "summary": "If you could switch to any career path right now, what would it be and why? Education, education, education This post looks back on a staff development day we ran as a talk show, part of the school d…",
-      "publishedAt": "2026-12-03T05:32:51.000Z"
+      "title": "Stil und Stilmittel",
+      "url": "https://germaninteractive.wordpress.com/2026/12/07/stil-und-stilmittel/",
+      "summary": "Was ist ein Leben ohne Stil? Schiller: Wallenstein – Transkription (O. Weise), Teubner Berlin und Leipzig 1912. 7 Dec 2026 · Peter H Bloecker, StD im Ruhestand seit 2015.Hinweis zur TranskriptionTran…",
+      "publishedAt": "2026-12-07T08:28:31.000Z"
     }
   },
   "https://gifcities.org/": {
@@ -4012,13 +4012,13 @@
   },
   "https://glitternight.com/": {
     "status": "success",
-    "lastPublished": "2026-12-06",
+    "lastPublished": "2026-12-07",
     "feedUrl": "https://glitternight.com/feed/",
     "latestArticle": {
-      "title": "SANTA CLAUS (1925) A SILENT FILM SHORT IDEAL FOR CHILDREN",
-      "url": "https://glitternight.com/2026/12/06/santa-claus-1925-a-silent-film-short-ideal-for-children/",
-      "summary": "SANTA CLAUS (1925) – This 28 minute and 44 second movie was directed by Frank Kleinschmidt, the famous explorer and documentary filmmaker. Santa Claus has an irresistible charm and with its short run…",
-      "publishedAt": "2026-12-06T16:20:44.000Z"
+      "title": "DECEMBER SEVENTH NEWS ROUNDUP",
+      "url": "https://glitternight.com/2026/12/07/december-seventh-news-roundup/",
+      "summary": "It’s a Monday current events roundup from Independent Voter Site Balladeer’s Blog. MUST-READ: SWEENY BLASTS DEMOCRAT MEDIA OUTLETS OVER THEIR BIASED COVERAGE OF THE JACKY LIANG SLAYING. And watch the…",
+      "publishedAt": "2026-12-07T08:42:09.000Z"
     }
   },
   "https://glophilspeaks.wordpress.com/": {
@@ -4071,13 +4071,13 @@
   },
   "https://gorillasdontblog.blogspot.com/": {
     "status": "success",
-    "lastPublished": "2026-12-06",
+    "lastPublished": "2026-12-07",
     "feedUrl": "https://gorillasdontblog.blogspot.com/feeds/posts/default",
     "latestArticle": {
-      "title": "OK-zles - August 1962",
-      "url": "https://gorillasdontblog.blogspot.com/2026/12/ok-zles-august-1962.html",
-      "summary": "Today's Snoozles™ have been bumped up to OK-zles by the IOC. Which is a corrupt organization, and that's why I love it. Our photographer has taken the time to stop and appreciate some of Disneyland's…",
-      "publishedAt": "2026-12-06T08:01:00.000Z"
+      "title": "Christmas in Disneyland, December 1964",
+      "url": "https://gorillasdontblog.blogspot.com/2026/12/christmas-in-disneyland-december-1964.html",
+      "summary": "It's time for more Christmasy Disneyland pix! This time it's December, 1964, and we're looking North on Main Street. How do I know it's Christmas time? Call it a hunch. As you can see, the sun is on …",
+      "publishedAt": "2026-12-07T08:01:00.000Z"
     }
   },
   "https://gourabtravel.wordpress.com/": {
@@ -4491,13 +4491,13 @@
   },
   "https://historyofconsettsteelworks.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-06",
+    "lastPublished": "2026-12-07",
     "feedUrl": "https://historyofconsettsteelworks.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Advent 2026 – Day 6 Christmas in Consett Town Centre Through the Years",
-      "url": "https://historyofconsettsteelworks.wordpress.com/2026/12/06/advent-2026-day-6-christmas-in-consett-town-centre-through-the-years/",
-      "summary": "Image colourise and added to by AI Advent 2026 – Day 6 Christmas in Consett Town Centre Through the Years For generations of Consett families, Christmas in the town centre has been about far more tha…",
-      "publishedAt": "2026-12-06T11:49:28.000Z"
+      "title": "Advent Calendar 2026 Day 7 – Consett in the Winter including snow",
+      "url": "https://historyofconsettsteelworks.wordpress.com/2026/12/07/advent-calendar-2026-day-7-consett-in-the-winter-including-snow/",
+      "summary": "Picture colourised and added to by AI The iconic traffic light junction on Medomsley Road, Sherburn Terrace and Front Street Consett Advent Calendar 2026 Day 7 – Consett in the Winter including snow …",
+      "publishedAt": "2026-12-07T08:35:01.000Z"
     }
   },
   "https://historyofparliament.com/": {
@@ -4709,13 +4709,13 @@
   },
   "https://impossiblesongs.blogspot.com/": {
     "status": "success",
-    "lastPublished": "2026-12-05",
+    "lastPublished": "2026-12-07",
     "feedUrl": "https://impossiblesongs.blogspot.com/feeds/posts/default",
     "latestArticle": {
-      "title": "Sharpie Boomers",
-      "url": "https://impossiblesongs.blogspot.com/2026/12/sharpie-boomers.html",
-      "summary": "I guess my age group have embraced the common or garden Sharpie perhaps more than younger folks. I've no evidence for this, it just seems likely. It's become my number one tool. More useful than a cr…",
-      "publishedAt": "2026-12-05T09:48:49.627Z"
+      "title": "South Queensferry Daily Photo",
+      "url": "https://impossiblesongs.blogspot.com/2026/12/south-queensferry-daily-photo.html",
+      "summary": "Take care out there. File under \"old man shouts at overflowing wheelie bins\".",
+      "publishedAt": "2026-12-07T08:09:58.844Z"
     }
   },
   "https://incommonlight.com/": {
@@ -5134,13 +5134,13 @@
   },
   "https://johnclare.blogspot.com/": {
     "status": "success",
-    "lastPublished": "2026-12-06",
+    "lastPublished": "2026-12-07",
     "feedUrl": "https://johnclare.blogspot.com/feeds/posts/default",
     "latestArticle": {
-      "title": "Old Dobbin",
-      "url": "https://johnclare.blogspot.com/2026/12/blog-post_06.html",
-      "summary": "At rough or smooth old Dobbin was the horse To take it gently or to use his force When elted deep in mirey lanes & roads No whips was needed to remove the loads Not they indeed good words & gentle wa…",
-      "publishedAt": "2026-12-06T07:45:04.657Z"
+      "title": "A rainbow",
+      "url": "https://johnclare.blogspot.com/2026/12/blog-post_07.html",
+      "summary": "A rainbow paints yon deep blue cloud Arching its colors newly proud In glossy hues of watery green & red & orange hues between While oer it in a faded hue Its fainting shadow dims the blue That in a …",
+      "publishedAt": "2026-12-07T08:09:43.806Z"
     }
   },
   "https://johnogba.wordpress.com/": {
@@ -5328,24 +5328,24 @@
   },
   "https://justrojie.com/": {
     "status": "success",
-    "lastPublished": "2026-12-06",
+    "lastPublished": "2026-12-07",
     "feedUrl": "https://justrojie.com/feed/",
     "latestArticle": {
-      "title": "this tracks",
-      "url": "https://justrojie.com/this-tracks/",
-      "summary": "LINK: this tracks Sister – SNL I feel like for the most part, this is accurate. But if there are only sons involved, it seems like elder care falls on either the eldest or youngest son. This skit is …",
-      "publishedAt": "2026-12-06T09:50:00.000Z"
+      "title": "me and my side quests",
+      "url": "https://justrojie.com/me-and-my-side-quests/",
+      "summary": "LINK: me and my side quests Currently watching: Top 5 Most-Watched Live Sketches – SNL What’s the oddest job you ever took to earn a buck? Prompt created by yours truly. Feel free to use any prompts …",
+      "publishedAt": "2026-12-07T08:06:00.000Z"
     }
   },
   "https://kaggsysbookishramblings.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-04",
+    "lastPublished": "2026-12-07",
     "feedUrl": "https://kaggsysbookishramblings.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Is this indeed the perfect crime???  #christopherbush #DSPDec26",
-      "url": "https://kaggsysbookishramblings.wordpress.com/2026/12/04/is-this-indeed-the-perfect-crime-christopherbush-dspdec26/",
-      "summary": "My final GA crime classic post this week is on a book which I read as part of Liz‘s Dean Street December. For last year’s event, I discovered the first novel by the writer Christopher Bush, when I re…",
-      "publishedAt": "2026-12-04T08:00:48.000Z"
+      "title": "“People only believe in unhappiness.” #theforgotten #glagoslav",
+      "url": "https://kaggsysbookishramblings.wordpress.com/2026/12/07/people-only-believe-in-unhappiness-theforgotten-glagoslav/",
+      "summary": "Back in 2020 I read a fascinating and atmospheric book, released by Glagoslav Press; a European indie publisher with a focus on Eastern European translated literature, I’ve covered a number of their …",
+      "publishedAt": "2026-12-07T08:00:25.000Z"
     }
   },
   "https://kaigulliksen.com/": {
@@ -6308,7 +6308,7 @@
     "feedUrl": "https://marichulambino.com/feed/",
     "latestArticle": {
       "title": "On TikTok, IG, YT: Journalists like Maria Ressa as witnesses at the ICC present evidence on the means of, and the motive behind, the crimes perpetrated : Here, Biglaan Podcast (Sudden Podcast) , University of the Philippines Diliman UPCMC College of Media and Comm Class on Media Ethics and Legal Standards M230 (Resibo ng Klase :D)",
-      "url": "http://marichulambino.com/2026/12/05/on-tiktok-ig-yt-journalists-like-maria-ressa-as-witnesses-at-the-icc-present-evidence-on-the-means-of-and-the-motive-behind-the-crimes-perpetrated-the-biglaan-podcast-the-sudden-podcast-uni/",
+      "url": "https://marichulambino.com/2026/12/05/on-tiktok-ig-yt-journalists-like-maria-ressa-as-witnesses-at-the-icc-present-evidence-on-the-means-of-and-the-motive-behind-the-crimes-perpetrated-the-biglaan-podcast-the-sudden-podcast-uni/",
       "summary": "WordPress Prompt: Where do you share your blog posts? Answer On TikTok, IG, YT (see reels below) : Journalists like Maria Ressa as witnesses at the ICC present evidence on the means of, and the motiv…",
       "publishedAt": "2026-12-05T12:15:53.000Z"
     }
@@ -7063,13 +7063,13 @@
   },
   "https://mymindmappings.com/": {
     "status": "success",
-    "lastPublished": "2026-12-06",
+    "lastPublished": "2026-12-07",
     "feedUrl": "https://mymindmappings.com/feed/",
     "latestArticle": {
-      "title": "Sunday Senryu — Back Rub",
-      "url": "https://mymindmappings.com/2026/12/06/sunday-senryu-back-rub/",
-      "summary": "Rall, who blogs at Rallentanda on Blogger, has this thing she calls “Sunday Senryu.” Rall provides us with a series of images and invites us to write a senryu (or senryus) on one (or more) of the ima…",
-      "publishedAt": "2026-12-06T21:33:00.000Z"
+      "title": "FOWC With Fandango — Memories",
+      "url": "https://mymindmappings.com/2026/12/07/fowc-with-fandango-memories/",
+      "summary": "Welcome to Fandango’s One-Word Challenge (aka, FOWC). I will be posting each day’s word just after midnight Pacific Time (U.S.). Today’s word is “memories.” Write a post using that word. It can be pr…",
+      "publishedAt": "2026-12-07T08:01:00.000Z"
     }
   },
   "https://myphotocraft.net/": {
@@ -7461,10 +7461,10 @@
     "lastPublished": "2026-12-07",
     "feedUrl": "https://novoplyn.com.ua/feed/",
     "latestArticle": {
-      "title": "Нова монета за 5 гривень з тризубом: НБУ присвятив її 35-річчю Збройних Сил",
-      "url": "https://novoplyn.com.ua/novyny/nova-moneta-za-5-hryven-z-tryzubom-nbu-prysviatyv-yii-35-richchiu-zbroinykh-syl/",
-      "summary": "НБУ ввів в обіг монету номіналом 5 гривень до 35-річчя Збройних Сил України: тираж до 100 000 штук, нейзильбер.",
-      "publishedAt": "2026-12-07T06:05:08.000Z"
+      "title": "Ще 1,6 млрд доларів від МВФ: переговори з фондом завершено на практичному рівні",
+      "url": "https://novoplyn.com.ua/novyny/shche-1-6-mlrd-dolariv-vid-mvf-perehovory-z-fondom-zaversheno-na-ekspertnomu-rivni/",
+      "summary": "Україна та МВФ завершили переговори на експертному рівні: після схвалення Радою директорів країна отримає близько 1,6 млрд доларів.",
+      "publishedAt": "2026-12-07T08:05:17.000Z"
     }
   },
   "https://nstperfume.com/": {
@@ -8267,7 +8267,7 @@
     }
   },
   "https://pr3p.co.uk/pr3p-blog/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://pr3p.co.uk/index.xml"
   },
   "https://prashantlal19619.wordpress.com/": {
@@ -8986,9 +8986,9 @@
     }
   },
   "https://rogerwhiteside.com/": {
-    "status": "success",
+    "status": "unknown",
     "lastPublished": "2026-12-07",
-    "feedUrl": "https://rogerwhiteside.com/feed/",
+    "feedUrl": "https://rogerwhiteside.com/feed/atom/",
     "latestArticle": {
       "title": "The Photograph That Waved Back",
       "url": "https://rogerwhiteside.com/2026/12/07/the-photograph-that-waved-back/",
@@ -9082,13 +9082,13 @@
   },
   "https://roughghosts.com/": {
     "status": "success",
-    "lastPublished": "2026-11-23",
+    "lastPublished": "2026-12-07",
     "feedUrl": "https://roughghosts.com/feed/",
     "latestArticle": {
-      "title": "Yes, yes, life is nothing but an attempt to go back: Tamangur by Leta Semadeni",
-      "url": "https://roughghosts.com/2026/11/23/yes-yes-life-is-nothing-but-an-attempt-to-go-back-tamangur-by-leta-semadeni/",
-      "summary": "Grandmother’s heart is a vast forest with thick underbrush, towering trees and squat ones, along with many shrubs. You can go for a walk in it or go astray.It has clearings, too, that open up like a …",
-      "publishedAt": "2026-11-23T08:55:05.000Z"
+      "title": "Rearrangements and remixes: Inshallah, Madonna, Inshallah by Miljenko Jergović",
+      "url": "https://roughghosts.com/2026/12/07/rearrangements-and-remixes-inshallah-madonna-inshallah-by-miljenko-jergovic/",
+      "summary": "It begins with a song, and then another and another. The ballads and folk tunes that provided a soundtrack for Miljenko Jergović’s childhood and early adulthood in Sarajevo—the tunes spilling out of …",
+      "publishedAt": "2026-12-07T08:33:16.000Z"
     }
   },
   "https://roytang.net/": {
@@ -9650,13 +9650,13 @@
   },
   "https://shotinthehead.business.blog/": {
     "status": "success",
-    "lastPublished": "2026-12-06",
+    "lastPublished": "2026-12-07",
     "feedUrl": "https://shotinthehead.business.blog/feed/",
     "latestArticle": {
-      "title": "This lesson:",
-      "url": "https://shotinthehead.business.blog/2026/12/06/this-lesson/",
-      "summary": "What’s the most important lesson a failure has ever taught you about yourself?",
-      "publishedAt": "2026-12-06T09:04:36.000Z"
+      "title": "This book",
+      "url": "https://shotinthehead.business.blog/2026/12/07/this-book/",
+      "summary": "Tell us about a book you love that almost no one knows abo.",
+      "publishedAt": "2026-12-07T07:54:09.000Z"
     }
   },
   "https://shoutmypost.com/": {
@@ -9819,13 +9819,13 @@
   },
   "https://sluggerotoole.com/": {
     "status": "success",
-    "lastPublished": "2026-12-06",
+    "lastPublished": "2026-12-07",
     "feedUrl": "https://sluggerotoole.com/feed/",
     "latestArticle": {
-      "title": "Open Sunday – discuss what you like…",
-      "url": "https://sluggerotoole.com/2026/12/06/open-sunday-discuss-what-you-like-226/",
-      "summary": "The idea for Open Sunday is to let you discuss what you like. Just two rules. Keep it civil and no man/woman playing. Comments will close at 12 pm on Monday.",
-      "publishedAt": "2026-12-06T07:05:42.000Z"
+      "title": "Follow Scotland and Increase our Rate of Income Tax…",
+      "url": "https://sluggerotoole.com/2026/12/07/follow-scotland-and-increase-our-rate-of-income-tax/",
+      "summary": "An extra £400 million for N. Ireland – relatively pain-free. If you listened to Radio Ulster on Friday morning, you will have heard a long discussion about the Northern Ireland Budget – our well-paid…",
+      "publishedAt": "2026-12-07T07:58:10.000Z"
     }
   },
   "https://smallmariofindings.tumblr.com/": {
@@ -10013,7 +10013,7 @@
     }
   },
   "https://startprepping.co.uk/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://startprepping.co.uk/index.xml"
   },
   "https://steffordiii.wordpress.com/": {
@@ -10029,13 +10029,13 @@
   },
   "https://stephenbodio.com/": {
     "status": "success",
-    "lastPublished": "2026-12-06",
+    "lastPublished": "2026-12-07",
     "feedUrl": "https://stephenbodio.com/feed/",
     "latestArticle": {
-      "title": "The Poet Laureate of Turkey Hunting",
-      "url": "https://stephenbodio.com/2026/12/the-poet-laureate-of-turkey-hunting/?utm_source=rss&utm_medium=rss&utm_campaign=the-poet-laureate-of-turkey-hunting",
-      "summary": "The Poet Laureate of Turkey Hunting How a Navy colonel, his unlikely literary classic, and a devoted community of hunters became part of one of America’s greatest conservation stories. Leslie Eiler T…",
-      "publishedAt": "2026-12-06T07:40:36.000Z"
+      "title": "Hoh",
+      "url": "https://stephenbodio.com/2026/12/hoh/?utm_source=rss&utm_medium=rss&utm_campaign=hoh",
+      "summary": "I have always had a great liking for the Hoh as​ a fabled steelhead river as well as ​having a superlative rain forest valley​, at least​, in the park​. Without the park ​it would just be stumps. It …",
+      "publishedAt": "2026-12-07T07:47:56.000Z"
     }
   },
   "https://steverebus.com/": {
@@ -10051,13 +10051,13 @@
   },
   "https://steviet3.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-06",
+    "lastPublished": "2026-12-07",
     "feedUrl": "https://steviet3.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Don’t Give Up",
-      "url": "https://steviet3.wordpress.com/2026/12/06/dont-give-up-2/",
-      "summary": "What’s the most important lesson a failure has ever taught you about yourself? View all responses It taught me that … Continue reading →",
-      "publishedAt": "2026-12-06T15:04:18.000Z"
+      "title": "Open Book Blog Hop – 7th December",
+      "url": "https://steviet3.wordpress.com/2026/12/07/open-book-blog-hop-7th-december/",
+      "summary": "Welcome to another blog hop. For me I think this will be my last one, as I think I’d like … Continue reading →",
+      "publishedAt": "2026-12-07T08:30:00.000Z"
     }
   },
   "https://stingysailor.com/": {
@@ -10248,13 +10248,13 @@
   },
   "https://swpics.co.uk/": {
     "status": "success",
-    "lastPublished": "2026-12-05",
+    "lastPublished": "2026-12-07",
     "feedUrl": "https://swpics.co.uk/feed/",
     "latestArticle": {
-      "title": "Day 3, Walk 2 – La Tosca to Gallegos – Up and down, same old motion",
-      "url": "https://swpics.co.uk/2026/12/05/day-3-walk-2-la-tosca-to-gallegos-up-and-down-same-old-motion/",
-      "summary": "Saturday 5 December 2026 – In one of my previous lives, when I spent almost all of my non-working but waking hours in the Royal Oak at Langstone, I would occasionally encounter one of the Langstone l…",
-      "publishedAt": "2026-12-05T23:16:08.000Z"
+      "title": "Day 4, Walk 3 – On Top of the World. Well, this bit of it, anyway",
+      "url": "https://swpics.co.uk/2026/12/07/day-4-walk-3-on-top-of-the-world-well-this-bit-of-it-anyway/",
+      "summary": "Sunday 6 December 2026 – Given the stark difference in conditions we found at the highest point of the island between those in February and September 2002 (see my earlier post for details), I was cur…",
+      "publishedAt": "2026-12-07T08:45:18.000Z"
     }
   },
   "https://syl65.wordpress.com/": {
@@ -11361,7 +11361,7 @@
     }
   },
   "https://thoughts.uncountable.uk/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://thoughts.uncountable.uk/index.xml"
   },
   "https://threwmikeseyez.com/": {
@@ -11481,13 +11481,13 @@
   },
   "https://tonysreadinglist.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-03",
+    "lastPublished": "2026-12-07",
     "feedUrl": "https://tonysreadinglist.wordpress.com/feed/",
     "latestArticle": {
-      "title": "November 2026 Wrap-Up – German Literature Month",
-      "url": "https://tonysreadinglist.wordpress.com/2026/12/03/november-2026-wrap-up-german-literature-month/",
-      "summary": "It’s always nice to make time to read in German, and November’s main blogging attraction, German Literature Month, is the prime occasion for me to dust off some books from the shelves and give my cre…",
-      "publishedAt": "2026-12-03T08:00:30.000Z"
+      "title": "‘Llyfr Glas Nebo’ (‘The Blue Book of Nebo’) by Manon Steffan Ros (Review)",
+      "url": "https://tonysreadinglist.wordpress.com/2026/12/07/llyfr-glas-nebo-the-blue-book-of-nebo-by-manon-steffan-ros-review/",
+      "summary": "As you’re no doubt aware, most of my November was spent reading in German, but what you don’t know is that I was also (along the way) doing a bit of reading in another language, one I’m slightly less…",
+      "publishedAt": "2026-12-07T08:00:30.000Z"
     }
   },
   "https://toolpolis.com/": {
@@ -11965,9 +11965,9 @@
     "lastPublished": "2026-12-07",
     "feedUrl": "https://weaintgotnohistory.sbnation.com/rss/index.xml",
     "latestArticle": {
-      "url": "https://weaintgotnohistory.sbnation.com/premier-league/174640/chelsea-3-0-liverpool-player-ratings-seasons-best-collectively-individually",
-      "summary": "1. MOISÉS CAICEDO (9.1) Xabi Alonso called it the best win of the season, and the player ratings agree, scoring this the highest on average so far this season (ahead of both the Everton and Bournemou…",
-      "publishedAt": "2026-12-07T07:08:06.000Z"
+      "url": "https://weaintgotnohistory.sbnation.com/bobby-ramblings/174637/the-daily-hilario-december-7th",
+      "summary": "Artists Hmm Goalless",
+      "publishedAt": "2026-12-07T08:11:25.000Z"
     }
   },
   "https://weareglobaltravellers.com/blog/": {
@@ -12361,14 +12361,14 @@
     }
   },
   "https://www.architectural-review.com/": {
-    "status": "unavailable",
-    "lastPublished": "2026-12-04",
+    "status": "success",
+    "lastPublished": "2026-12-07",
     "feedUrl": "https://www.architectural-review.com/feed",
     "latestArticle": {
-      "title": "Birthday card: Takero Shimazaki",
-      "url": "https://www.architectural-review.com/letters/birthday-card-takero-shimazaki",
-      "summary": "The Architectural Review Birthday card: Takero Shimazaki Card designed by Alex Watson To another 130 years of putting pen to paper! t-sa Takero Shimazaki founded Takero Shimazaki Architects and is a …",
-      "publishedAt": "2026-12-04T09:41:37.000Z"
+      "title": "Social Design Collaborative and urbz on their work with self-built communities",
+      "url": "https://www.architectural-review.com/essays/profiles-and-interviews/social-design-collaborative-and-urbz-on-their-work-with-self-built-communities",
+      "summary": "The Architectural Review Social Design Collaborative and urbz on their work with self-built communities Collaborative design processes must be built on foundations of trust, argue Swati Janu of Socia…",
+      "publishedAt": "2026-12-07T06:29:49.000Z"
     }
   },
   "https://www.askamanager.org/": {
@@ -12495,9 +12495,9 @@
     "lastPublished": "2026-11-19",
     "feedUrl": "https://www.buywithcontext.com/feed/",
     "latestArticle": {
-      "title": "Air Fryer Pros and Cons: Is One Worth It in a Small Apartment?",
+      "title": "Air Fryer Pros and Cons: Worth It in a Small Apartment?",
       "url": "https://www.buywithcontext.com/air-fryer-pros-and-cons-small-apartment/?utm_source=rss&utm_medium=rss&utm_campaign=air-fryer-pros-and-cons-small-apartment",
-      "summary": "An air fryer earns its counter space in a small apartment when you cook for one to three people most nights and firing up a full oven feels like overkill for fries, wings, salmon, or reheated leftove…",
+      "summary": "Counter space is the scarcest thing in a small apartment kitchen, so an air fryer has to justify the footprint it takes and the cupboard it lives in. This page works through that trade for households…",
       "publishedAt": "2026-11-19T08:16:48.000Z"
     }
   },
@@ -12524,7 +12524,7 @@
     }
   },
   "https://www.celticquicknews.co.uk/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-07",
     "feedUrl": "https://www.celticquicknews.co.uk/feed/",
     "latestArticle": {
@@ -13215,7 +13215,7 @@
   "https://www.neatorama.com/": {
     "status": "unknown",
     "lastPublished": "2026-10-25",
-    "feedUrl": "https://www.neatorama.com/feed/",
+    "feedUrl": "https://www.neatorama.com/feed.xml",
     "latestArticle": {
       "title": "The Other Pictures of Dorothea Lange's Migrant Mother",
       "url": "https://www.neatorama.com/2026/10/25/The-Other-Pictures-of-Dorothea-Langes-Migrant-Mother/",
@@ -13661,9 +13661,9 @@
     }
   },
   "https://www.stuckinabook.com/": {
-    "status": "unknown",
+    "status": "success",
     "lastPublished": "2026-12-07",
-    "feedUrl": "https://www.stuckinabook.com/xmlrpc.php?rsd",
+    "feedUrl": "https://www.stuckinabook.com/comments/feed/",
     "latestArticle": {
       "title": "Comment on StuckinaBook’s Weekend Miscellany by Ann",
       "url": "https://www.stuckinabook.com/stuckinabooks-weekend-miscellany-72/#comment-174638",
@@ -13938,13 +13938,13 @@
   },
   "https://www.thisishorror.co.uk/": {
     "status": "success",
-    "lastPublished": "2026-12-04",
+    "lastPublished": "2026-12-07",
     "feedUrl": "https://www.thisishorror.co.uk/feed/",
     "latestArticle": {
-      "title": "News Round-up Week Ending 4 December 2026",
-      "url": "https://www.thisishorror.co.uk/news-round-up-week-ending-4-december-2026/",
-      "summary": "Here’s a small selection of the horror and genre news that caught our eye during the last week … Out now in paperback from author Nathan Wardinski and Lexington Books, Dissecting Cannibal Holocaust S…",
-      "publishedAt": "2026-12-04T07:55:38.000Z"
+      "title": "5 Must Read Horror Articles 7 December 2026",
+      "url": "https://www.thisishorror.co.uk/5-must-read-horror-articles-7-december-2026/",
+      "summary": "Welcome to Must Read Horror, where we search the internet for the best horror articles of the week so you don’t have to. Without further ado: NightTide Magazine look back to 1996′ The Craft and find …",
+      "publishedAt": "2026-12-07T07:55:43.000Z"
     }
   },
   "https://www.timboucher.ca/": {

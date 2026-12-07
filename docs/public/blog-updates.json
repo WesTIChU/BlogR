@@ -2182,9 +2182,9 @@
     }
   },
   "https://chrislt.nz/": {
-    "status": "success",
+    "status": "unknown",
     "lastPublished": "2026-12-01",
-    "feedUrl": "https://chrislt.nz/feed/",
+    "feedUrl": "https://chrislt.nz/myhost-verify?r=%2findex%2exml%3f",
     "latestArticle": {
       "title": "I’m going back to a private newsletter",
       "url": "https://chrislt.nz/back-to-a-private-newsletter/",
@@ -2249,12 +2249,12 @@
   },
   "https://cityxtra.co.uk/": {
     "status": "success",
-    "lastPublished": "2026-12-06",
+    "lastPublished": "2026-12-07",
     "feedUrl": "https://cityxtra.co.uk/rss/CITYXTRA/full",
     "latestArticle": {
-      "url": "https://cityxtra.co.uk/CITYXTRA/news/we-are-a-team-in-transition-admits-antoine-semenyo-after-latest-premier-league-setback-against-brentford",
-      "summary": "Manchester City forward Antoine Semenyo has expressed his frustration after a late Brentford leveller denied his side victory in Saturday evening's 1-1 draw.",
-      "publishedAt": "2026-12-06T20:00:53.000Z"
+      "url": "https://cityxtra.co.uk/CITYXTRA/news/explained-what-the-independent-commissions-958-page-verdict-on-manchester-citys-115-charges-found",
+      "summary": "The Premier League has published the independent commission's full 958-page decision on Manchester City's financial rule breaches, detailing the key findings behind the guilty verdict.",
+      "publishedAt": "2026-12-07T08:25:21.000Z"
     }
   },
   "https://clancatlab.com/": {
@@ -4148,12 +4148,12 @@
   },
   "https://greek-metal-area.blogspot.com/": {
     "status": "success",
-    "lastPublished": "2026-12-06",
+    "lastPublished": "2026-12-07",
     "feedUrl": "https://greek-metal-area.blogspot.com/rss.xml",
     "latestArticle": {
-      "title": "Lucifer's Child - The Illuminant",
-      "summary": "Genre : Black Metal Year : 2025 1. Antichrist 04:24 2. As Bestas 05:11 3. The Serpent and the Rod 03:35 4. Ichor 06:57 5. Righteous Flama 04:16 6. Curse 05:04 7. The Heavens Die 04:58 8. And All Is P…",
-      "publishedAt": "2026-12-06T08:48:00.000Z"
+      "title": "Serpent's Order - Entangled In Warped Torrents",
+      "summary": "Genre : Black Metal Year : 2025 01.In Absentia Lucis 07:56 02.A Reject's Lament 06:42 03.Partibus Infidelium 03:23 04.The Order Of The Ancient Serpent 05:47 05.Under The Scepter's Sight 07:31 -DOWNLO…",
+      "publishedAt": "2026-12-07T08:52:00.000Z"
     }
   },
   "https://greenshadediary.blogspot.com/": {
@@ -10349,7 +10349,7 @@
   },
   "https://taoofmac.com/": {
     "status": "success",
-    "lastPublished": "2026-12-06",
+    "lastPublished": "2026-12-07",
     "feedUrl": "https://taoofmac.com/atom.xml",
     "latestArticle": {
       "title": "Lights, Camera, MCP",
@@ -12361,7 +12361,7 @@
     }
   },
   "https://www.architectural-review.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-07",
     "feedUrl": "https://www.architectural-review.com/feed",
     "latestArticle": {
@@ -13215,7 +13215,7 @@
   "https://www.neatorama.com/": {
     "status": "unknown",
     "lastPublished": "2026-10-25",
-    "feedUrl": "https://www.neatorama.com/feed.xml",
+    "feedUrl": "https://www.neatorama.com/index.xml",
     "latestArticle": {
       "title": "The Other Pictures of Dorothea Lange's Migrant Mother",
       "url": "https://www.neatorama.com/2026/10/25/The-Other-Pictures-of-Dorothea-Langes-Migrant-Mother/",

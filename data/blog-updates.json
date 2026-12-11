@@ -5641,8 +5641,8 @@
   },
   "https://makeupandbeautyblog.com/": {
     "lastPublished": "2026-01-19",
-    "lastChecked": "2026-12-09T08:44:26.143Z",
-    "status": "success",
+    "lastChecked": "2026-12-11T03:49:03.444Z",
+    "status": "unavailable",
     "feedUrl": "https://makeupandbeautyblog.com/feed/",
     "latestArticle": {
       "title": "Sundays With Tabs the Cat, Makeup and Beauty Blog Mascot, Vol. 878",
@@ -7691,8 +7691,8 @@
   },
   "https://alishawhittam.com/blog/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-11T01:44:29.251Z",
-    "status": "unknown",
+    "lastChecked": "2026-12-11T03:49:03.444Z",
+    "status": "unavailable",
     "feedUrl": "https://alishawhittam.com/index.xml"
   },
   "https://thesicktimes.org/": {
@@ -7733,9 +7733,9 @@
   },
   "https://www.neatorama.com/": {
     "lastPublished": "2026-10-25",
-    "lastChecked": "2026-12-11T01:44:29.251Z",
+    "lastChecked": "2026-12-11T03:49:03.444Z",
     "status": "unknown",
-    "feedUrl": "https://www.neatorama.com/feed/",
+    "feedUrl": "https://www.neatorama.com/feed.xml",
     "latestArticle": {
       "title": "The Other Pictures of Dorothea Lange's Migrant Mother",
       "url": "https://www.neatorama.com/2026/10/25/The-Other-Pictures-of-Dorothea-Langes-Migrant-Mother/",
@@ -7793,8 +7793,8 @@
   },
   "https://ejesim.com/blog/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-11T01:44:29.251Z",
-    "status": "unknown",
+    "lastChecked": "2026-12-11T03:49:03.444Z",
+    "status": "unavailable",
     "feedUrl": "https://ejesim.com/index.xml"
   },
   "https://meeow.org/": {
@@ -8575,8 +8575,8 @@
   },
   "https://startprepping.co.uk/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-11T01:44:29.251Z",
-    "status": "unknown",
+    "lastChecked": "2026-12-11T03:49:03.444Z",
+    "status": "unavailable",
     "feedUrl": "https://startprepping.co.uk/index.xml"
   },
   "https://www.thebugout.co.uk/blog": {
@@ -8587,8 +8587,8 @@
   },
   "https://pr3p.co.uk/pr3p-blog/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-11T01:44:29.251Z",
-    "status": "unknown",
+    "lastChecked": "2026-12-11T03:49:03.444Z",
+    "status": "unavailable",
     "feedUrl": "https://pr3p.co.uk/index.xml"
   },
   "https://preppersonly.co.uk/survival-blog": {
@@ -8691,14 +8691,13 @@
     }
   },
   "https://comicsdc.blogspot.com/": {
-    "lastPublished": "2026-12-10",
-    "lastChecked": "2026-12-10T13:44:32.610Z",
+    "lastPublished": "2026-12-11",
+    "lastChecked": "2026-12-11T03:49:03.444Z",
     "status": "success",
     "feedUrl": "https://comicsdc.blogspot.com/rss.xml",
     "latestArticle": {
-      "title": "Comics Research Bibliography citations update, 12/9/2026",
-      "summary": "North, Michael. 2026. Fredric Wertham’s Colorful Library. Library of Congress Bibliomania Blog (December 9): https://blogs.loc.gov/bibliomania/2026/12/09/fredric-werthams-colorful-library/ Johnston, …",
-      "publishedAt": "2026-12-10T13:00:53.000Z"
+      "title": "Rots from the Head Down by Daniel Boris",
+      "publishedAt": "2026-12-11T03:49:04.000Z"
     }
   },
   "https://www.nationalelfservice.net/": {
@@ -12522,8 +12521,8 @@
   },
   "https://netzhi.com/": {
     "lastPublished": "2026-12-04",
-    "lastChecked": "2026-12-11T03:44:29.460Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-11T03:49:03.444Z",
+    "status": "success",
     "feedUrl": "https://netzhi.com/feed/",
     "latestArticle": {
       "title": "AI 写的 Python 导出 CSV 多空行，先查 newline",
@@ -12837,12 +12836,12 @@
   },
   "https://marichulambino.com/": {
     "lastPublished": "2026-12-10",
-    "lastChecked": "2026-12-11T02:44:32.050Z",
+    "lastChecked": "2026-12-11T03:49:03.444Z",
     "status": "success",
     "feedUrl": "https://marichulambino.com/feed/",
     "latestArticle": {
       "title": "Film and Design. Production Designer Lester Lambino at work (all photos from the Tristan Ortega production team)",
-      "url": "http://marichulambino.com/2026/12/10/film-and-design-production-designer-lester-lambino-at-work-all-photos-from-the-tristan-ortega-production-team/",
+      "url": "https://marichulambino.com/2026/12/10/film-and-design-production-designer-lester-lambino-at-work-all-photos-from-the-tristan-ortega-production-team/",
       "summary": "Answer to WordPress Prompt: Film and Design. Production Designer Lester Lambino at work (all photos from the Tristan Ortega production team)",
       "publishedAt": "2026-12-10T00:42:59.000Z"
     }
@@ -13104,15 +13103,15 @@
     }
   },
   "https://www.6wire.ca/": {
-    "lastPublished": "2026-12-10",
-    "lastChecked": "2026-12-10T21:44:29.820Z",
+    "lastPublished": "2026-12-11",
+    "lastChecked": "2026-12-11T03:49:03.444Z",
     "status": "success",
     "feedUrl": "https://www.6wire.ca/feeds/posts/default",
     "latestArticle": {
-      "title": "Toronto weekend guide for Dec. 11 to 13: events, TTC and GO Transit changes",
-      "url": "https://www.6wire.ca/2026/12/weekend-closures-dec-11-13.html",
-      "summary": "Photo: Canmenwalker / Wikimedia Commons ( CC BY 4.0 ). File photo of the ice skating trail at The Bentway. Toronto is heading into another warmer-than-usual weekend, but the skating trails, holiday f…",
-      "publishedAt": "2026-12-10T21:46:18.889Z"
+      "title": "Girl, 16, charged with second-degree murder in fatal home invasion that killed musician Michael Eckert, police say",
+      "url": "https://www.6wire.ca/2026/12/eckert-murder-charge.html",
+      "summary": "Photo: Canmenwalker / Wikimedia Commons ( CC BY 4.0 ). File photo of St. Clair Avenue West in Wychwood. A 16-year-old Mississauga girl is facing a second-degree murder charge in connection with the k…",
+      "publishedAt": "2026-12-11T03:46:56.884Z"
     }
   },
   "https://novoplyn.com.ua/": {
@@ -16703,9 +16702,9 @@
   },
   "https://pcportdb.com/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-11T01:44:29.251Z",
+    "lastChecked": "2026-12-11T03:49:03.444Z",
     "status": "unknown",
-    "feedUrl": "https://pcportdb.com/z5xa/icon.0d75afc12d.svg"
+    "feedUrl": "https://pcportdb.com/_a/icon.0d75afc12d.svg"
   },
   "https://www.ephemeridedujour.com/convertisseur-calendrier-gregorien-%E2%86%94-julien/": {
     "lastPublished": "2026-12-04",

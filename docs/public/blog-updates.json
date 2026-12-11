@@ -524,7 +524,7 @@
     }
   },
   "https://alishawhittam.com/blog/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://alishawhittam.com/index.xml"
   },
   "https://alisonwilder.com/blog/": {
@@ -2458,12 +2458,11 @@
   },
   "https://comicsdc.blogspot.com/": {
     "status": "success",
-    "lastPublished": "2026-12-10",
+    "lastPublished": "2026-12-11",
     "feedUrl": "https://comicsdc.blogspot.com/rss.xml",
     "latestArticle": {
-      "title": "Comics Research Bibliography citations update, 12/9/2026",
-      "summary": "North, Michael. 2026. Fredric Wertham’s Colorful Library. Library of Congress Bibliomania Blog (December 9): https://blogs.loc.gov/bibliomania/2026/12/09/fredric-werthams-colorful-library/ Johnston, …",
-      "publishedAt": "2026-12-10T13:00:53.000Z"
+      "title": "Rots from the Head Down by Daniel Boris",
+      "publishedAt": "2026-12-11T03:49:04.000Z"
     }
   },
   "https://comicss.art/": {
@@ -3462,7 +3461,7 @@
     "status": "unavailable"
   },
   "https://ejesim.com/blog/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://ejesim.com/index.xml"
   },
   "https://eklausmeier.goip.de/": {
@@ -6385,7 +6384,7 @@
     "feedUrl": "https://maisonkojira.com/"
   },
   "https://makeupandbeautyblog.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-01-19",
     "feedUrl": "https://makeupandbeautyblog.com/feed/",
     "latestArticle": {
@@ -6489,7 +6488,7 @@
     "feedUrl": "https://marichulambino.com/feed/",
     "latestArticle": {
       "title": "Film and Design. Production Designer Lester Lambino at work (all photos from the Tristan Ortega production team)",
-      "url": "http://marichulambino.com/2026/12/10/film-and-design-production-designer-lester-lambino-at-work-all-photos-from-the-tristan-ortega-production-team/",
+      "url": "https://marichulambino.com/2026/12/10/film-and-design-production-designer-lester-lambino-at-work-all-photos-from-the-tristan-ortega-production-team/",
       "summary": "Answer to WordPress Prompt: Film and Design. Production Designer Lester Lambino at work (all photos from the Tristan Ortega production team)",
       "publishedAt": "2026-12-10T00:42:59.000Z"
     }
@@ -7499,7 +7498,7 @@
     }
   },
   "https://netzhi.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-04",
     "feedUrl": "https://netzhi.com/feed/",
     "latestArticle": {
@@ -8136,7 +8135,7 @@
   },
   "https://pcportdb.com/": {
     "status": "unknown",
-    "feedUrl": "https://pcportdb.com/z5xa/icon.0d75afc12d.svg"
+    "feedUrl": "https://pcportdb.com/_a/icon.0d75afc12d.svg"
   },
   "https://pdlyons.wordpress.com/": {
     "status": "success",
@@ -8569,7 +8568,7 @@
     }
   },
   "https://pr3p.co.uk/pr3p-blog/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://pr3p.co.uk/index.xml"
   },
   "https://prashantlal19619.wordpress.com/": {
@@ -10352,7 +10351,7 @@
     }
   },
   "https://startprepping.co.uk/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://startprepping.co.uk/index.xml"
   },
   "https://steffordiii.wordpress.com/": {
@@ -12624,13 +12623,13 @@
   },
   "https://www.6wire.ca/": {
     "status": "success",
-    "lastPublished": "2026-12-10",
+    "lastPublished": "2026-12-11",
     "feedUrl": "https://www.6wire.ca/feeds/posts/default",
     "latestArticle": {
-      "title": "Toronto weekend guide for Dec. 11 to 13: events, TTC and GO Transit changes",
-      "url": "https://www.6wire.ca/2026/12/weekend-closures-dec-11-13.html",
-      "summary": "Photo: Canmenwalker / Wikimedia Commons ( CC BY 4.0 ). File photo of the ice skating trail at The Bentway. Toronto is heading into another warmer-than-usual weekend, but the skating trails, holiday f…",
-      "publishedAt": "2026-12-10T21:46:18.889Z"
+      "title": "Girl, 16, charged with second-degree murder in fatal home invasion that killed musician Michael Eckert, police say",
+      "url": "https://www.6wire.ca/2026/12/eckert-murder-charge.html",
+      "summary": "Photo: Canmenwalker / Wikimedia Commons ( CC BY 4.0 ). File photo of St. Clair Avenue West in Wychwood. A 16-year-old Mississauga girl is facing a second-degree murder charge in connection with the k…",
+      "publishedAt": "2026-12-11T03:46:56.884Z"
     }
   },
   "https://www.actionfigurebarbecue.com/": {
@@ -13653,7 +13652,7 @@
   "https://www.neatorama.com/": {
     "status": "unknown",
     "lastPublished": "2026-10-25",
-    "feedUrl": "https://www.neatorama.com/feed/",
+    "feedUrl": "https://www.neatorama.com/feed.xml",
     "latestArticle": {
       "title": "The Other Pictures of Dorothea Lange's Migrant Mother",
       "url": "https://www.neatorama.com/2026/10/25/The-Other-Pictures-of-Dorothea-Langes-Migrant-Mother/",

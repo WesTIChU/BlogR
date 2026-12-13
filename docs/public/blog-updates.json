@@ -525,7 +525,7 @@
     }
   },
   "https://alishawhittam.com/blog/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://alishawhittam.com/index.xml"
   },
   "https://alisonwilder.com/blog/": {
@@ -1715,7 +1715,7 @@
     }
   },
   "https://brendandawes.com/blog": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-06",
     "feedUrl": "http://brendandawes.com/blog/feed",
     "latestArticle": {
@@ -2122,13 +2122,13 @@
   },
   "https://ceritauntukesok.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-12",
+    "lastPublished": "2026-12-13",
     "feedUrl": "https://ceritauntukesok.wordpress.com/feed/",
     "latestArticle": {
-      "title": "MENGUNGKAP KECERDASAN DI BALIK SARANG BURUNG PENENUN",
-      "url": "https://ceritauntukesok.wordpress.com/2026/12/12/mengungkap-kecerdasan-di-balik-sarang-burung-penenun/",
-      "summary": "Di antara burung-burung yang hidup di lahan basah Asia, Streaked Weaver (Ploceus manyar) memiliki keterampilan yang mudah membuat orang berhenti mengamati: burung kecil ini membangun sarang dengan ca…",
-      "publishedAt": "2026-12-12T09:20:07.000Z"
+      "title": "A RULER, A RASTER, AND A HARD LESSON",
+      "url": "https://ceritauntukesok.wordpress.com/2026/12/13/a-ruler-a-raster-and-a-hard-lesson/",
+      "summary": "What’s a lesson you learned the hard way? You know what’s painful? Having to learn something the hard way, especially when you know damn well you could have avoided all that trouble if you had just b…",
+      "publishedAt": "2026-12-13T03:21:11.000Z"
     }
   },
   "https://channel87uhf.com/": {
@@ -2233,9 +2233,9 @@
     }
   },
   "https://chrislt.nz/": {
-    "status": "success",
+    "status": "unknown",
     "lastPublished": "2026-12-01",
-    "feedUrl": "https://chrislt.nz/feed/",
+    "feedUrl": "https://chrislt.nz/myhost-verify?r=%2findex%2exml%3f",
     "latestArticle": {
       "title": "I’m going back to a private newsletter",
       "url": "https://chrislt.nz/back-to-a-private-newsletter/",
@@ -2550,10 +2550,10 @@
     "lastPublished": "2026-12-13",
     "feedUrl": "https://cookwithkathy.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Garam Masala Drumsticks with Aloo Gobi",
-      "url": "https://cookwithkathy.wordpress.com/2026/12/12/c5420/",
-      "summary": "Ingredients 1/2 cup dried bread crumbs 4 tsp garam masala 1/4 tsp each ground coriander, garlic powder and onion powder pinch cayenne pepper pinch salt 4 bone-in skin-on chicken drumsticks (about 450…",
-      "publishedAt": "2026-12-13T01:09:03.000Z"
+      "title": "Osteoporotic Fractures",
+      "url": "https://cookwithkathy.wordpress.com/2026/12/12/osteoporotic-fractures/",
+      "summary": "What Is an Osteoporotic Fracture? Osteoporotic fractures are a result of osteoporosis, a condition in which the bones become more fragile due to bone deterioration or low bone mass. Bones that are we…",
+      "publishedAt": "2026-12-13T03:34:23.000Z"
     }
   },
   "https://corningnyhistory.com/": {
@@ -2641,10 +2641,10 @@
     "lastPublished": "2026-12-13",
     "feedUrl": "https://creepycatalog.com/feed/",
     "latestArticle": {
-      "title": "Would ‘Die Hard’ Still Work If It Took Place in July?",
-      "url": "https://creepycatalog.com/would-die-hard-still-work-if-it-took-place-in-july/",
-      "summary": "Would Die Hard still work if it took place in July? The film opened in July 1988 as an action thriller, even though it has since become a Christmas viewing tradition for some people. Christmas Eve gi…",
-      "publishedAt": "2026-12-13T03:18:20.000Z"
+      "title": "How Tom Cruise Filmed His New York Walk in ‘Eyes Wide Shut’",
+      "url": "https://creepycatalog.com/how-tom-cruise-filmed-his-new-york-walk-in-eyes-wide-shut/",
+      "summary": "Tom Cruise never set foot in New York for his walk in “Eyes Wide Shut.” For the shots of Cruise walking toward the camera, the city behind him is real New York footage projected onto a screen. Cruise…",
+      "publishedAt": "2026-12-13T03:30:42.000Z"
     }
   },
   "https://cri.cl/": {
@@ -2762,10 +2762,10 @@
     "lastPublished": "2026-12-13",
     "feedUrl": "https://cryptonews.mobile/feed.xml",
     "latestArticle": {
-      "title": "Bitcoin Holders Moved $30 Billion Out of Quantum-Vulnerable Addresses in a Week",
-      "url": "https://cryptonews.mobile/news/bitcoin-30-billion-quantum-vulnerable-addresses-week",
-      "summary": "Chainalysis reports more than $30 billion in bitcoin left quantum-vulnerable addresses in about a week after the NSA's December 2 warning, cutting the vulnerable share from 35.9% to 33%. Self-custody…",
-      "publishedAt": "2026-12-13T02:08:02.000Z"
+      "title": "Ethereum PQ-Orbit Plan Trades Validator Votes for Quantum Speed",
+      "url": "https://cryptonews.mobile/news/ethereum-pq-orbit-validator-votes-quantum-speed",
+      "summary": "PQ-Orbit would let only the biggest Ethereum validators vote every epoch so the network can switch to quantum-resistant signatures by Q1 2027. The cost: less stake behind finality until operators con…",
+      "publishedAt": "2026-12-13T03:32:02.000Z"
     }
   },
   "https://css-tricks.com/": {
@@ -2909,7 +2909,7 @@
     }
   },
   "https://davidgerard.co.uk/blockchain/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-07",
     "feedUrl": "https://davidgerard.co.uk/blockchain/feed/",
     "latestArticle": {
@@ -3468,7 +3468,7 @@
     "status": "unavailable"
   },
   "https://ejesim.com/blog/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://ejesim.com/index.xml"
   },
   "https://eklausmeier.goip.de/": {
@@ -5701,13 +5701,13 @@
   },
   "https://kittandditakeonlife.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-12",
+    "lastPublished": "2026-12-13",
     "feedUrl": "https://kittandditakeonlife.wordpress.com/feed/",
     "latestArticle": {
-      "title": "December 11, 2026 … so many dandelion stems…",
-      "url": "https://kittandditakeonlife.wordpress.com/2026/12/11/december-11-2026-so-many-dandelion-stems/",
-      "summary": "I either painted or completed so many today. I finally stopped gluing to give my sinuses a rest. I still have about 200 more to glue the top onto. But first I still have to cut 5 more tinsel strands.…",
-      "publishedAt": "2026-12-12T03:24:50.000Z"
+      "title": "December 12, 2026… weird day…",
+      "url": "https://kittandditakeonlife.wordpress.com/2026/12/12/december-12-2026-weird-day/",
+      "summary": "Not bad in anyway. Just weird. It started when I woke up. I would have sworn the clock said 7:16am. I got out of bed quick because I had some things to do before my son and husband got up. When I loo…",
+      "publishedAt": "2026-12-13T03:31:47.000Z"
     }
   },
   "https://kmflett.blog/": {
@@ -6392,7 +6392,7 @@
     "feedUrl": "https://maisonkojira.com/"
   },
   "https://makeupandbeautyblog.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-01-19",
     "feedUrl": "https://makeupandbeautyblog.com/feed/",
     "latestArticle": {
@@ -8577,7 +8577,7 @@
     }
   },
   "https://pr3p.co.uk/pr3p-blog/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://pr3p.co.uk/index.xml"
   },
   "https://prashantlal19619.wordpress.com/": {
@@ -9112,7 +9112,7 @@
     }
   },
   "https://retrogametalk.com/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://retrogametalk.com/data/assets/logo/RGT_Icon_Black.svg"
   },
   "https://revenuecycleuncovered.blogspot.com/": {
@@ -9439,13 +9439,13 @@
   },
   "https://rubiescorner.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-12",
+    "lastPublished": "2026-12-13",
     "feedUrl": "https://rubiescorner.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Breakfast",
-      "url": "https://rubiescorner.wordpress.com/2026/12/12/breakfast-48/",
-      "summary": "We haven’t eaten yet, so I will go to the kitchen to get my Green Tea, and then I can read if we aren’t eating yet. I love my two eggs, fried done. They are well done. I cut them into strips, and the…",
-      "publishedAt": "2026-12-12T15:55:56.000Z"
+      "title": "10:13, PM.",
+      "url": "https://rubiescorner.wordpress.com/2026/12/13/1013-p-m/",
+      "summary": "Well, I would be getting in the bed to read for awhile. I do this at times. Ed has to study for tomorrow and he is out of his office right now. I guess he will finish what he has to do for tomorrow. …",
+      "publishedAt": "2026-12-13T03:22:18.000Z"
     }
   },
   "https://rudyaaditya.com/": {
@@ -10174,13 +10174,13 @@
   },
   "https://smallmariofindings.tumblr.com/": {
     "status": "success",
-    "lastPublished": "2026-12-12",
+    "lastPublished": "2026-12-13",
     "feedUrl": "https://smallmariofindings.tumblr.com/rss",
     "latestArticle": {
-      "title": "Collection of animation cels from the production of the &ldquo;Mama Luigi&rdquo; episode of the Super Mario&hellip;",
-      "url": "https://smallmariofindings.tumblr.com/post/835836967798308864",
-      "summary": "Collection of animation cels from the production of the “Mama Luigi” episode of the Super Mario World cartoon series. Note the lack of eyes on Luigi; these were animated on separate cels and are now …",
-      "publishedAt": "2026-12-12T22:57:28.000Z"
+      "title": "Officially licensed Super Mario Bros. 3 deck of cards from Japan. While most Nintendo-themed decks&hellip;",
+      "url": "https://smallmariofindings.tumblr.com/post/835844841017638913",
+      "summary": "Officially licensed Super Mario Bros. 3 deck of cards from Japan. While most Nintendo-themed decks from the 1980s feature only a customized back and/or Joker designs, this one also extends the custom…",
+      "publishedAt": "2026-12-13T01:02:37.000Z"
     }
   },
   "https://smallobservations.net/": {
@@ -10361,7 +10361,7 @@
     }
   },
   "https://startprepping.co.uk/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://startprepping.co.uk/index.xml"
   },
   "https://steffordiii.wordpress.com/": {
@@ -11050,12 +11050,12 @@
   },
   "https://thedeathchamber.blogspot.com/": {
     "status": "success",
-    "lastPublished": "2026-12-12",
+    "lastPublished": "2026-12-13",
     "feedUrl": "https://thedeathchamber.blogspot.com/rss.xml",
     "latestArticle": {
-      "title": "Mouflon - Eros & Thanatos [2026]",
-      "summary": "Artist: Mouflon Album: Eros & Thanatos Year: 2026 Genre: Death Metal Web: https://youtu.be/h9OMAdLlF88 / https://mouflondeathmetal.bandcamp.com Country: Netherlands Quality: 320 Kbps Tracklist: 1. Th…",
-      "publishedAt": "2026-12-12T19:52:06.000Z"
+      "title": "Theotokos - Uncreated Light (EP) [2026]",
+      "summary": "Artist: Theotokos Album: Uncreaded Light Year: 2026 Genre: Death Metal Web: https://youtu.be/P-o5iiygM1Q / https://theotokosdm.bandcamp.com Country: United States Quality: 320 Kbps Tracklist: 1. Uncr…",
+      "publishedAt": "2026-12-13T03:19:57.000Z"
     }
   },
   "https://thediaryofdad.com/": {
@@ -11746,7 +11746,7 @@
     }
   },
   "https://thoughts.uncountable.uk/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://thoughts.uncountable.uk/index.xml"
   },
   "https://threwmikeseyez.com/": {
@@ -12019,7 +12019,7 @@
     }
   },
   "https://trueadventureseeker.com/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://trueadventureseeker.com/index.xml"
   },
   "https://ttdlabyrinth.wordpress.com/": {
@@ -12911,13 +12911,13 @@
   },
   "https://www.buywithcontext.com/": {
     "status": "success",
-    "lastPublished": "2026-12-10",
+    "lastPublished": "2026-12-13",
     "feedUrl": "https://www.buywithcontext.com/feed/",
     "latestArticle": {
-      "title": "Which Heated Layer Do You Want: Pad, Blanket or Wearable Throw?",
-      "url": "https://www.buywithcontext.com/heated-mattress-pad-vs-electric-blanket-cold-bedroom/?utm_source=rss&utm_medium=rss&utm_campaign=heated-mattress-pad-vs-electric-blanket-cold-bedroom",
-      "summary": "Choose between warmth beneath the sheet, a removable top blanket and a throw for a chair. Check fit, controls and the exact Sunbeam Queen recall model. The post Which Heated Layer Do You Want: Pad, B…",
-      "publishedAt": "2026-12-10T00:25:42.000Z"
+      "title": "How to Check TV Lip Sync Across Two WiiM Rooms",
+      "url": "https://www.buywithcontext.com/wiim-tv-lip-sync-two-rooms/?utm_source=rss&utm_medium=rss&utm_campaign=wiim-tv-lip-sync-two-rooms",
+      "summary": "If dialogue falls behind when you add the kitchen to a WiiM group, replay one scene to tell whether the speakers disagree with each other or with the picture. The post How to Check TV Lip Sync Across…",
+      "publishedAt": "2026-12-13T03:23:27.000Z"
     }
   },
   "https://www.cakewrecks.com/": {
@@ -13518,7 +13518,7 @@
     "feedUrl": "https://leosblog.eu/sitemap.xml"
   },
   "https://www.librarian.net/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-10-22",
     "feedUrl": "https://www.librarian.net/feed/",
     "latestArticle": {
@@ -13565,7 +13565,7 @@
     }
   },
   "https://www.madornomad.com/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://www.madornomad.com/index.xml"
   },
   "https://www.manton.org/": {
@@ -13661,7 +13661,7 @@
   "https://www.neatorama.com/": {
     "status": "unknown",
     "lastPublished": "2026-10-25",
-    "feedUrl": "https://www.neatorama.com/feed.xml",
+    "feedUrl": "https://www.neatorama.com/feed/",
     "latestArticle": {
       "title": "The Other Pictures of Dorothea Lange's Migrant Mother",
       "url": "https://www.neatorama.com/2026/10/25/The-Other-Pictures-of-Dorothea-Langes-Migrant-Mother/",

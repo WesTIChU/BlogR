@@ -525,7 +525,7 @@
     }
   },
   "https://alishawhittam.com/blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://alishawhittam.com/index.xml"
   },
   "https://alisonwilder.com/blog/": {
@@ -1030,7 +1030,7 @@
     }
   },
   "https://babakfakhamzadeh.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-06",
     "feedUrl": "https://babakfakhamzadeh.com/feed/",
     "latestArticle": {
@@ -2135,7 +2135,7 @@
     "status": "unavailable"
   },
   "https://chaoslife.findchaos.com/comic": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-10-25",
     "feedUrl": "https://chaoslife.findchaos.com/feed",
     "latestArticle": {
@@ -2233,9 +2233,9 @@
     }
   },
   "https://chrislt.nz/": {
-    "status": "success",
+    "status": "unknown",
     "lastPublished": "2026-12-01",
-    "feedUrl": "https://chrislt.nz/feed/",
+    "feedUrl": "https://chrislt.nz/myhost-verify?r=%2findex%2exml%3f",
     "latestArticle": {
       "title": "I’m going back to a private newsletter",
       "url": "https://chrislt.nz/back-to-a-private-newsletter/",
@@ -2760,10 +2760,10 @@
     "lastPublished": "2026-12-13",
     "feedUrl": "https://cryptonews.mobile/feed.xml",
     "latestArticle": {
-      "title": "Swiss private bank EFG completes first live tokenized trades on Solana",
-      "url": "https://cryptonews.mobile/news/efg-bank-first-live-tokenized-trades-solana",
-      "summary": "EFG Bank, in a group managing CHF 206.1 billion, completed its first live tokenized trades on Solana on December 13, 2026: a structured note and a money market fund minted by SBI Digital Markets and …",
-      "publishedAt": "2026-12-13T18:07:02.000Z"
+      "title": "Vitalik Buterin Says He Is Not Selling ETH Despite AI Risk",
+      "url": "https://cryptonews.mobile/news/vitalik-buterin-not-selling-eth-ai-risk",
+      "summary": "Ethereum co-founder Vitalik Buterin said on Dec. 13 that he is not selling ETH, even though a break of Ethereum under AI-driven attacks could cut his personal net worth by about 90%. The post came fi…",
+      "publishedAt": "2026-12-13T18:39:01.000Z"
     }
   },
   "https://css-tricks.com/": {
@@ -3232,7 +3232,7 @@
     }
   },
   "https://dom.blog/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-11-28",
     "feedUrl": "https://dom.blog/feed/",
     "latestArticle": {
@@ -3420,7 +3420,7 @@
     }
   },
   "https://econbrowser.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-12",
     "feedUrl": "https://econbrowser.com/feed",
     "latestArticle": {
@@ -3467,7 +3467,7 @@
     "status": "unavailable"
   },
   "https://ejesim.com/blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://ejesim.com/index.xml"
   },
   "https://eklausmeier.goip.de/": {
@@ -4001,7 +4001,7 @@
     }
   },
   "https://gardenrant.com/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://gardenrant.com/index.xml"
   },
   "https://gardenstaterockhound.wordpress.com/": {
@@ -4077,7 +4077,7 @@
     }
   },
   "https://gifcities.org/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://gifcities.org/index.xml"
   },
   "https://gigicatchesair.com/": {
@@ -5267,7 +5267,7 @@
     }
   },
   "https://joegardener.com/blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://joegardener.com/index.xml"
   },
   "https://joelchrono.xyz/": {
@@ -6392,13 +6392,13 @@
   },
   "https://makeupandbeautyblog.com/": {
     "status": "success",
-    "lastPublished": "2026-01-19",
+    "lastPublished": "2026-12-13",
     "feedUrl": "https://makeupandbeautyblog.com/feed/",
     "latestArticle": {
       "title": "Sundays With Tabs the Cat, Makeup and Beauty Blog Mascot, Vol. 878",
       "url": "https://makeupandbeautyblog.com/just-for-fun/sundays-with-tabs-the-cat-makeup-and-beauty-blog-mascot-vol-878/",
       "summary": "“Can I get everyone to please turn on your cameras?” Ugh, my least favorite thing to hear when I hop on a Zoom meeting at work lately. So, the results of the Q4 Gallup survey here at Tabs the Cat Ind…",
-      "publishedAt": "2026-01-19T01:11:39.000Z"
+      "publishedAt": "2026-12-13T01:11:39.000Z"
     }
   },
   "https://malcolmoliver.wordpress.com/": {
@@ -6647,12 +6647,12 @@
   },
   "https://mccookerybook.blogspot.com/": {
     "status": "success",
-    "lastPublished": "2026-12-12",
+    "lastPublished": "2026-12-13",
     "feedUrl": "https://mccookerybook.blogspot.com/rss.xml",
     "latestArticle": {
-      "title": "Song-filled Day",
-      "summary": "I've had an unusually uplifting day today, walking through Christmassy London and thoroughly enjoying it all. As soon as I came out of Leicester Square Station, I came upon the Cycling Santas- absolu…",
-      "publishedAt": "2026-12-12T22:46:39.000Z"
+      "title": "The Pantomime Horse Race, Greenwich",
+      "summary": "How lovely to meet up with Shelina today- and at the Pantomime Horse Race in Greenwich, which may sadly be the last one! The 'horses' did a parade to start off with, accompanied by a Dalek. Their hop…",
+      "publishedAt": "2026-12-13T18:35:33.000Z"
     }
   },
   "https://mchakriwrites.blogspot.com/": {
@@ -7056,13 +7056,13 @@
   },
   "https://mossandfog.com/": {
     "status": "success",
-    "lastPublished": "2026-12-12",
+    "lastPublished": "2026-12-13",
     "feedUrl": "https://mossandfog.com/feed/",
     "latestArticle": {
-      "title": "The Curious Floating Stones of Lake Baikal",
-      "url": "https://mossandfog.com/baikal-zen-stones-seemingly-floating-on-ice/",
-      "summary": "On Siberia's frozen Lake Baikal, stones balance on delicate ice pedestals. How they get there is a rather wonderful trick of physics. The post The Curious Floating Stones of Lake Baikal appeared firs…",
-      "publishedAt": "2026-12-12T20:24:00.000Z"
+      "title": "Fog Signals: Our Year in Twelve Stories",
+      "url": "https://mossandfog.com/fog-signals-our-year-in-twelve-stories/",
+      "summary": "Our twelve favorite stories of 2026, a bathhouse that runs from ice to fire, a note from us and five small wonders. The post Fog Signals: Our Year in Twelve Stories appeared first on Moss and Fog .",
+      "publishedAt": "2026-12-13T18:32:02.000Z"
     }
   },
   "https://mottlegame.dev/": {
@@ -7101,13 +7101,13 @@
     }
   },
   "https://moviesoftheeighties.substack.com/": {
-    "status": "unavailable",
-    "lastPublished": "2026-12-12",
+    "status": "success",
+    "lastPublished": "2026-12-13",
     "feedUrl": "https://moviesoftheeighties.substack.com/feed",
     "latestArticle": {
-      "url": "https://moviesoftheeighties.substack.com/p/forgotten-movies-of-the-80s-blood",
-      "summary": "James Earl Jones, José Ferrer, and Lila Kedrova headline Blood Tide, a strange 1982 Greek island horror film about ancient myth, missing women, and a sea monster.This Substack is reader-supported.",
-      "publishedAt": "2026-12-12T12:37:59.000Z"
+      "url": "https://moviesoftheeighties.substack.com/p/the-movies-of-the-80s-moviegoers-151",
+      "summary": "New Moviegoer’s Intelligence Test. Leave your scores in the comments. Be Honest, only you know if you’re telling the truth.",
+      "publishedAt": "2026-12-13T13:58:27.000Z"
     }
   },
   "https://moxiemoshpit.com/blog/": {
@@ -7520,13 +7520,13 @@
   },
   "https://neuraljazz.blog/": {
     "status": "success",
-    "lastPublished": "2026-12-12",
+    "lastPublished": "2026-12-13",
     "feedUrl": "https://neuraljazz.blog/feed/",
     "latestArticle": {
-      "title": "Kindness Takes Courage",
-      "url": "https://neuraljazz.blog/2026/12/12/kindness-takes-courage/",
-      "summary": "I’m not sure whether I’d describe this as wholesome per se, but one particular encounter with a stranger has stayed with me over the years. I’ve always been rather accident-prone. One summer, I manag…",
-      "publishedAt": "2026-12-12T11:32:38.000Z"
+      "title": "Apparently, I’m Biological",
+      "url": "https://neuraljazz.blog/2026/12/13/apparently-im-biological/",
+      "summary": "Well, this one’s easy. The body needs sleep and nutrients. Apparently, enthusiasm, intellectual stimulation, stubbornness and coffee aren’t adequate substitutes. Who would’ve thought?! Knowing someth…",
+      "publishedAt": "2026-12-13T18:37:48.000Z"
     }
   },
   "https://nevardmedia.blogspot.com/": {
@@ -8096,7 +8096,7 @@
     }
   },
   "https://paul.totterman.name/": {
-    "status": "success",
+    "status": "unknown",
     "lastPublished": "2026-10-12",
     "feedUrl": "https://paul.totterman.name/index.xml",
     "latestArticle": {
@@ -8578,7 +8578,7 @@
     }
   },
   "https://pr3p.co.uk/pr3p-blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://pr3p.co.uk/index.xml"
   },
   "https://prashantlal19619.wordpress.com/": {
@@ -10362,7 +10362,7 @@
     }
   },
   "https://startprepping.co.uk/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://startprepping.co.uk/index.xml"
   },
   "https://steffordiii.wordpress.com/": {
@@ -11749,7 +11749,7 @@
     }
   },
   "https://thoughts.uncountable.uk/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://thoughts.uncountable.uk/index.xml"
   },
   "https://threwmikeseyez.com/": {
@@ -12022,7 +12022,7 @@
     }
   },
   "https://trueadventureseeker.com/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://trueadventureseeker.com/index.xml"
   },
   "https://ttdlabyrinth.wordpress.com/": {
@@ -12870,10 +12870,10 @@
     "lastPublished": "2026-12-13",
     "feedUrl": "https://www.brickfanatics.com/feed",
     "latestArticle": {
-      "title": "LEGO exhibition coming to London will showcase never-before-seen items from the archives",
-      "url": "https://www.brickfanatics.com/lego-exhibition-london-2027",
-      "summary": "Some secrets are coming out",
-      "publishedAt": "2026-12-13T17:46:20.000Z"
+      "title": "Ranking every LEGO Doctor Doom minifigure, from the original 2013 version to the latest release",
+      "url": "https://www.brickfanatics.com/ranking-every-lego-doctor-doom-minifigure",
+      "summary": "Not all Dooms are created equal",
+      "publishedAt": "2026-12-13T18:28:52.000Z"
     }
   },
   "https://www.brothers-brick.com/": {
@@ -13088,7 +13088,7 @@
     }
   },
   "https://www.designswarm.com/blog/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-08",
     "feedUrl": "https://www.designswarm.com/blog/feed/",
     "latestArticle": {
@@ -13189,7 +13189,7 @@
     }
   },
   "https://www.fluxblog.org/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-10",
     "feedUrl": "https://www.fluxblog.org/feed/",
     "latestArticle": {
@@ -13263,10 +13263,10 @@
     "lastPublished": "2026-12-13",
     "feedUrl": "https://www.gordonmclean.co.uk/feed/",
     "latestArticle": {
-      "title": "Jolene by Dolly Parton",
-      "url": "https://www.gordonmclean.co.uk/2026/12/13/jolene-by-dolly-parton/",
-      "summary": "Reading time: < 1 min Post one of your favorite country songs. Country is not a genre I know much about and for many years I completely ignored, and treated with a certain amount of disdain. It’s all…",
-      "publishedAt": "2026-12-13T08:36:09.000Z"
+      "title": "Recently Read",
+      "url": "https://www.gordonmclean.co.uk/2026/12/13/recently-read-44/",
+      "summary": "Reading time: 3 mins A weekly recap of the articles and posts I’ve read that I think are worth your time. Why don’t I log my reading? – What the Fran — For a long time I tracked what I read, what I l…",
+      "publishedAt": "2026-12-13T18:30:02.000Z"
     }
   },
   "https://www.guyhadleigh.com/blog/categories": {
@@ -13325,7 +13325,7 @@
     }
   },
   "https://www.horrorsociety.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-11",
     "feedUrl": "https://www.horrorsociety.com/feed/",
     "latestArticle": {
@@ -13373,10 +13373,10 @@
     "lastPublished": "2026-12-13",
     "feedUrl": "https://www.ibroxnoise.co.uk/feed/",
     "latestArticle": {
-      "title": "“Not tactics” – Derek McInnes makes big Rangers admission",
-      "url": "https://www.ibroxnoise.co.uk/2026/12/not-tactics-derek-mcinnes-makes-big-rangers-admission/",
-      "summary": "Derek McInnes has admitted in the build up to Sunday’s League Cup final v Hibernian that tactics will not decide the outcome. Speaking at his pre-final presser, Rangers’ manager offered an insight on…",
-      "publishedAt": "2026-12-13T11:31:16.000Z"
+      "title": "Derek McInnes proves he’s a Rangers winner at the first attempt",
+      "url": "https://www.ibroxnoise.co.uk/2026/12/derek-mcinnes-proves-hes-a-rangers-winner-at-the-first-attempt/",
+      "summary": "Derek McInnes has delivered. Yes, we might have had some misgivings.....",
+      "publishedAt": "2026-12-13T18:26:42.000Z"
     }
   },
   "https://www.ihavedoubt.com/": {
@@ -13521,7 +13521,7 @@
     "feedUrl": "https://leosblog.eu/sitemap.xml"
   },
   "https://www.librarian.net/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-10-22",
     "feedUrl": "https://www.librarian.net/feed/",
     "latestArticle": {
@@ -13568,7 +13568,7 @@
     }
   },
   "https://www.madornomad.com/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://www.madornomad.com/index.xml"
   },
   "https://www.manton.org/": {
@@ -13576,16 +13576,16 @@
     "lastPublished": "2026-12-13",
     "feedUrl": "https://www.manton.org/feed.xml",
     "latestArticle": {
-      "url": "https://www.manton.org/2026/12/13/earlier-this-year-i-blogged.html",
-      "summary": "Earlier this year I blogged to read the code . I still follow that advice. It’s the best way to understand the architecture of your app and guide AI in the right direction. Sometimes I miss things an…",
-      "publishedAt": "2026-12-13T17:59:06.000Z"
+      "url": "https://www.manton.org/2026/12/13/microblog-serves-a-ridiculous-number.html",
+      "summary": "Micro.blog serves a ridiculous number of 404s for old things that have changed, hacking attempts, etc. You wouldn’t think this matters, but it does because we route 404s where we can track and redire…",
+      "publishedAt": "2026-12-13T18:32:14.000Z"
     }
   },
   "https://www.manunitedblogs.com/": {
     "status": "unavailable"
   },
   "https://www.maproomblog.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-10",
     "feedUrl": "https://www.maproomblog.com/feed/",
     "latestArticle": {
@@ -13732,7 +13732,7 @@
     }
   },
   "https://www.notebookstories.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-11-24",
     "feedUrl": "https://www.notebookstories.com/feed/",
     "latestArticle": {
@@ -13909,7 +13909,7 @@
     }
   },
   "https://www.qwantz.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-11",
     "feedUrl": "https://qwantz.com/rssfeed.php",
     "latestArticle": {
@@ -13933,7 +13933,7 @@
     }
   },
   "https://www.retrogarden.co.uk/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://www.retrogarden.co.uk/index.xml"
   },
   "https://www.rhyswynne.co.uk/": {
@@ -14000,10 +14000,10 @@
     "lastPublished": "2026-12-13",
     "feedUrl": "https://www.savingadvice.com/feed/",
     "latestArticle": {
-      "title": "What Happens to the Money You’ve Prepaid for a Funeral If the Funeral Home Goes Out of Business?",
-      "url": "https://www.savingadvice.com/articles/2026/12/13/10775947_what-happens-to-the-money-youve-prepaid-for-a-funeral-if-the-funeral-home-goes-out-of-business.html",
-      "summary": "Quick Read The funeral home can close without taking your prepaid funeral money with it. Trust accounts and insurance policies can protect funds independently, although the rules depend on state law …",
-      "publishedAt": "2026-12-13T14:41:28.000Z"
+      "title": "7 Questions Worth Asking Before You Start Taking a Sleep Aid After 65",
+      "url": "https://www.savingadvice.com/articles/2026/12/13/10775998_questions-before-taking-a-sleep-aid-after-65.html",
+      "summary": "Quick Read Common nonprescription sleep aids containing diphenhydramine or doxylamine can increase confusion, daytime drowsiness, and fall risk in older adults. Persistent sleep difficulties may be r…",
+      "publishedAt": "2026-12-13T18:47:37.000Z"
     }
   },
   "https://www.scottishstoater.com/": {
@@ -14211,7 +14211,7 @@
     "status": "unavailable"
   },
   "https://www.thedarkmagazine.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-01",
     "feedUrl": "https://www.thedarkmagazine.com/feed/",
     "latestArticle": {
@@ -14222,7 +14222,7 @@
     }
   },
   "https://www.thefrugalgamer.net/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-08",
     "feedUrl": "https://www.thefrugalgamer.net/rss.xml",
     "latestArticle": {
@@ -14233,7 +14233,7 @@
     }
   },
   "https://www.thefrugalgamer.net/blog/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-08",
     "feedUrl": "https://www.thefrugalgamer.net/rss.xml",
     "latestArticle": {
@@ -14276,7 +14276,7 @@
     }
   },
   "https://www.theimpulsivebuy.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-11",
     "feedUrl": "https://www.theimpulsivebuy.com/wordpress/feed/",
     "latestArticle": {
@@ -14287,7 +14287,7 @@
     }
   },
   "https://www.theimpulsivebuy.com/wordpress/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-11",
     "feedUrl": "https://www.theimpulsivebuy.com/wordpress/feed/",
     "latestArticle": {
@@ -14324,10 +14324,10 @@
     "lastPublished": "2026-12-13",
     "feedUrl": "https://www.themovieblog.com/feed/",
     "latestArticle": {
-      "title": "Jordan Peele’s Next Universal Film to Shoot in Summer 2027",
-      "url": "https://www.themovieblog.com/2026/12/jordan-peele-next-universal-film-summer-2027/",
-      "summary": "Production on the next feature film from Jordan Peele is expected to begin in summer 2027, with the story focusing on three young women. The post Jordan Peele’s Next Universal Film to Shoot in Summer…",
-      "publishedAt": "2026-12-13T17:48:00.000Z"
+      "title": "MGM+ Horror Series FROM Wraps Production on Fifth and Final Season",
+      "url": "https://www.themovieblog.com/2026/12/mgm-plus-horror-series-from-wraps-production-on-fifth-and-final-season/",
+      "summary": "Production has officially concluded on the fifth and final season of the hit horror series FROM, which is set to return to MGM+ in 2027. The post MGM+ Horror Series FROM Wraps Production on Fifth and…",
+      "publishedAt": "2026-12-13T18:35:43.000Z"
     }
   },
   "https://www.themovieboards.net/": {
@@ -14385,7 +14385,7 @@
     }
   },
   "https://www.thisishorror.co.uk/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-11",
     "feedUrl": "https://www.thisishorror.co.uk/feed/",
     "latestArticle": {

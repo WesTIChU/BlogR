@@ -1,19 +1,25 @@
 ---
 title: Italy Blogs
-description: 3 blogs listed in Italy.
+description: 4 blogs listed in Italy.
 ---
 
 <script setup>
 import CountryDirectoryHeader from '../.vitepress/components/CountryDirectoryHeader.vue'
 </script>
 
-<CountryDirectoryHeader flag="🇮🇹" name="Italy" :count="3" />
+<CountryDirectoryHeader flag="🇮🇹" name="Italy" :count="4" />
 
 ## Arts & Entertainment
 
 ### Photography & Street Art
 
 * <span class="blog-entry"><BlogHealthLink name="My Creativities" url="https://mycreativities.com/" reliable-clicks="0" /> - Angela S.’s multimedia journalism and storytelling site combining original travel writing, photography, cultural reporting, personal essays, documentary projects and creative work.</span><span class="blog-last-updated" data-blog-details data-blog-url="https://mycreativities.com/" data-blog-name="My Creativities"><span class="blog-metadata-icon-group"><span data-blog-feed-slot><a class="blog-feed-link" href="https://mycreativities.com/feed/" target="_blank" rel="noopener noreferrer" title="RSS feed for My Creativities" aria-label="RSS feed for My Creativities"><svg class="blog-metadata-visual blog-feed-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"></path><path d="M4 4a16 16 0 0 1 16 16"></path><path d="M4 10a10 10 0 0 1 10 10"></path></svg></a></span><span class="blog-metadata-icon blog-health-dot-container"><span class="blog-health-dot" style="background-color:#94A3B8;" title="Health status: Unknown or stale. Last checked: not available." aria-label="Health status: Unknown or stale. Last checked: not available." role="img"></span></span></span><span class="blog-metadata-separator" aria-hidden="true">·</span><a class="blog-country" href="/country/italy" aria-label="Based in Italy"><span class="blog-country-flag" aria-hidden="true">🇮🇹</span> Italy</a><span class="blog-metadata-separator" data-blog-update-separator aria-hidden="true" hidden>·</span><span data-blog-update-slot></span><span class="blog-metadata-separator" data-blog-added-separator aria-hidden="true" hidden>·</span><span class="blog-added-date">Added&nbsp;26 November 2026</span><span class="blog-health-sr-only">Unknown or stale</span></span>
+
+## Culture & Places
+
+### Local Culture & Communities
+
+* <span class="blog-entry"><BlogHealthLink name="Appunti di Zelda" url="https://www.appuntidizelda.it/" /> - An Italian publication about places, food, art, people and cultural stories, with a particular focus on Italy.</span><span class="blog-last-updated" data-blog-details data-blog-url="https://www.appuntidizelda.it/" data-blog-name="Appunti di Zelda"><span class="blog-metadata-icon-group"><span data-blog-feed-slot></span><span class="blog-metadata-icon blog-health-dot-container"><span class="blog-health-dot" style="background-color:#94A3B8;" title="Health status: Unknown or stale. Last checked: not available." aria-label="Health status: Unknown or stale. Last checked: not available." role="img"></span></span></span><span class="blog-metadata-separator" aria-hidden="true">·</span><a class="blog-country" href="/country/italy" aria-label="Based in Italy"><span class="blog-country-flag" aria-hidden="true">🇮🇹</span> Italy</a><span class="blog-metadata-separator" data-blog-update-separator aria-hidden="true" hidden>·</span><span data-blog-update-slot></span><span class="blog-metadata-separator" data-blog-added-separator aria-hidden="true" hidden>·</span><span class="blog-added-date">Added&nbsp;14 December 2026</span><span class="blog-health-sr-only">Unknown or stale</span></span>
 
 ## Technology
 

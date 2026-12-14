@@ -84,6 +84,36 @@ test('sorts same-day additions by precise addedAt time and remains deterministic
   assert.deepEqual(second, first)
 })
 
+test('sorts mixed catalogue entries by their full UTC addition timestamp', () => {
+  const entries = [
+    {
+      name: 'Older blog',
+      url: 'https://blog.example/',
+      addedDate: '2026-03-31',
+      addedAt: '2026-03-31T09:00:00.000Z'
+    },
+    {
+      id: 'new-community',
+      name: 'New community',
+      url: 'https://community.example/',
+      addedDate: '2026-03-31',
+      addedAt: '2026-03-31T15:00:00.000Z'
+    },
+    {
+      id: 'new-website',
+      name: 'New website',
+      url: 'https://website.example/',
+      addedDate: '2026-03-31',
+      addedAt: '2026-03-31T18:00:00.000Z'
+    }
+  ]
+
+  assert.deepEqual(
+    getRecentlyAddedGroups(entries, now)[0].blogs.map(({ name }) => name),
+    ['New website', 'New community', 'Older blog']
+  )
+})
+
 test('keeps catalogue order when same-day timestamps are not precise', () => {
   const entries = [
     {

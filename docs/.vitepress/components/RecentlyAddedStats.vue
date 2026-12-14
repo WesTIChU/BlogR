@@ -1,6 +1,7 @@
 <script setup>
 import { onMounted, onUnmounted, ref } from 'vue'
 import blogs from '../../../data/blogs.json'
+import communities from '../../../data/communities.json'
 import websites from '../../../data/websites.json'
 import {
   getAllBlogStats,
@@ -13,28 +14,34 @@ import { RECENTLY_ADDED_STATS_CONFIG } from './recently-added-stats.config.js'
 const props = defineProps({
   config: { type: Object, default: () => RECENTLY_ADDED_STATS_CONFIG },
   mode: { type: String, default: 'recently-added' },
-  entries: { type: Array, default: () => [...blogs, ...websites] }
+  entries: { type: Array, default: null }
 })
+
+const catalogueEntries = () =>
+  props.entries ??
+  (props.mode === 'recently-added'
+    ? [...blogs, ...websites, ...communities]
+    : blogs)
 
 const currentTime = ref(new Date())
 let rolloverTimer
 const statistics = () =>
   props.mode === 'all-blogs'
     ? getAllBlogStats(
-        props.entries,
+        catalogueEntries(),
         blogUpdates.value,
         currentTime.value,
         props.config.statistics
       )
     : props.mode === 'recently-updated'
       ? getAllBlogStats(
-          props.entries,
+          catalogueEntries(),
           blogUpdates.value,
           currentTime.value,
           props.config.statistics
         )
       : getRecentlyAddedStats(
-          props.entries,
+          catalogueEntries(),
           currentTime.value,
           props.config.statistics
         )

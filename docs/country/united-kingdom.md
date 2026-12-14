@@ -1,13 +1,13 @@
 ---
 title: United Kingdom Blogs
-description: 43 blogs listed in United Kingdom.
+description: 45 blogs listed in United Kingdom.
 ---
 
 <script setup>
 import CountryDirectoryHeader from '../.vitepress/components/CountryDirectoryHeader.vue'
 </script>
 
-<CountryDirectoryHeader flag="🇬🇧" name="United Kingdom" :count="43" />
+<CountryDirectoryHeader flag="🇬🇧" name="United Kingdom" :count="45" />
 
 ## Arts & Entertainment
 
@@ -47,6 +47,10 @@ import CountryDirectoryHeader from '../.vitepress/components/CountryDirectoryHea
 
 * <span class="blog-entry"><BlogHealthLink name="The Spider's House - Nina Allan" url="https://www.ninaallan.co.uk/" reliable-clicks="0" /> - Literary blog featuring book reviews, fiction criticism, essays, reading reflections and discussions of contemporary literature.</span><span class="blog-last-updated" data-blog-details data-blog-url="https://www.ninaallan.co.uk/" data-blog-name="The Spider's House - Nina Allan"><span class="blog-metadata-icon-group"><span data-blog-feed-slot><a class="blog-feed-link" href="https://www.ninaallan.co.uk/?feed=rss2" target="_blank" rel="noopener noreferrer" title="RSS feed for The Spider's House - Nina Allan" aria-label="RSS feed for The Spider's House - Nina Allan"><svg class="blog-metadata-visual blog-feed-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"></path><path d="M4 4a16 16 0 0 1 16 16"></path><path d="M4 10a10 10 0 0 1 10 10"></path></svg></a></span><span class="blog-metadata-icon blog-health-dot-container"><span class="blog-health-dot" style="background-color:#94A3B8;" title="Health status: Unknown or stale. Last checked: not available." aria-label="Health status: Unknown or stale. Last checked: not available." role="img"></span></span></span><span class="blog-metadata-separator" aria-hidden="true">·</span><a class="blog-country" href="/country/united-kingdom" aria-label="Based in United Kingdom"><span class="blog-country-flag" aria-hidden="true">🇬🇧</span> United Kingdom</a><span class="blog-metadata-separator" data-blog-update-separator aria-hidden="true" hidden>·</span><span data-blog-update-slot></span><span class="blog-metadata-separator" data-blog-added-separator aria-hidden="true" hidden>·</span><span class="blog-added-date">Added&nbsp;13 October 2026</span><span class="blog-health-sr-only">Unknown or stale</span></span>
 
+### Publishing & Writing Life
+
+* <span class="blog-entry"><BlogHealthLink name="Dayglowman" url="https://www.dayglowman.com/" reliable-clicks="0" /> - Personal stories about growing up in London, working as a dustman, family life and everyday humour.</span><span class="blog-last-updated" data-blog-details data-blog-url="https://www.dayglowman.com/" data-blog-name="Dayglowman"><span class="blog-metadata-icon-group"><span data-blog-feed-slot><a class="blog-feed-link" href="https://www.dayglowman.com/blog-feed.xml" target="_blank" rel="noopener noreferrer" title="RSS feed for Dayglowman" aria-label="RSS feed for Dayglowman"><svg class="blog-metadata-visual blog-feed-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"></path><path d="M4 4a16 16 0 0 1 16 16"></path><path d="M4 10a10 10 0 0 1 10 10"></path></svg></a></span><span class="blog-metadata-icon blog-health-dot-container"><span class="blog-health-dot" style="background-color:#94A3B8;" title="Health status: Unknown or stale. Last checked: not available." aria-label="Health status: Unknown or stale. Last checked: not available." role="img"></span></span></span><span class="blog-metadata-separator" aria-hidden="true">·</span><a class="blog-country" href="/country/united-kingdom" aria-label="Based in United Kingdom"><span class="blog-country-flag" aria-hidden="true">🇬🇧</span> United Kingdom</a><span class="blog-metadata-separator" data-blog-update-separator aria-hidden="true" hidden>·</span><span data-blog-update-slot></span><span class="blog-metadata-separator" data-blog-added-separator aria-hidden="true" hidden>·</span><span class="blog-added-date">Added&nbsp;14 December 2026</span><span class="blog-health-sr-only">Unknown or stale</span></span>
+
 ## Culture & Places
 
 ### Local Culture & Communities
@@ -63,6 +67,12 @@ import CountryDirectoryHeader from '../.vitepress/components/CountryDirectoryHea
 ### Beauty & Skincare
 
 * <span class="blog-entry"><BlogHealthLink name="Alisha Whittam" url="https://alishawhittam.com/blog/" reliable-clicks="0" /> - Alisha Whittam writes independent journalism and personal stories about disability, ME/CFS, chronic illness, accessibility and advocacy.</span><span class="blog-last-updated" data-blog-details data-blog-url="https://alishawhittam.com/blog/" data-blog-name="Alisha Whittam"><span class="blog-metadata-icon-group"><span data-blog-feed-slot></span><span class="blog-metadata-icon blog-health-dot-container"><span class="blog-health-dot" style="background-color:#94A3B8;" title="Health status: Unknown or stale. Last checked: not available." aria-label="Health status: Unknown or stale. Last checked: not available." role="img"></span></span></span><span class="blog-metadata-separator" aria-hidden="true">·</span><a class="blog-country" href="/country/united-kingdom" aria-label="Based in United Kingdom"><span class="blog-country-flag" aria-hidden="true">🇬🇧</span> United Kingdom</a><span class="blog-metadata-separator" data-blog-update-separator aria-hidden="true" hidden>·</span><span data-blog-update-slot></span><span class="blog-metadata-separator" data-blog-added-separator aria-hidden="true" hidden>·</span><span class="blog-added-date">Added&nbsp;24 October 2026</span><span class="blog-health-sr-only">Unknown or stale</span></span>
+
+## Internet & Society
+
+### Society & Commentary
+
+* <span class="blog-entry"><BlogHealthLink name="Clause &amp; Effect" url="https://www.clauseandeffect.uk/" reliable-clicks="0" /> - An independent UK student publication exploring politics, law, justice and behavioural economics through researched essays, commentary and guest perspectives.</span><span class="blog-last-updated" data-blog-details data-blog-url="https://www.clauseandeffect.uk/" data-blog-name="Clause &amp; Effect"><span class="blog-metadata-icon-group"><span data-blog-feed-slot></span><span class="blog-metadata-icon blog-health-dot-container"><span class="blog-health-dot" style="background-color:#94A3B8;" title="Health status: Unknown or stale. Last checked: not available." aria-label="Health status: Unknown or stale. Last checked: not available." role="img"></span></span></span><span class="blog-metadata-separator" aria-hidden="true">·</span><a class="blog-country" href="/country/united-kingdom" aria-label="Based in United Kingdom"><span class="blog-country-flag" aria-hidden="true">🇬🇧</span> United Kingdom</a><span class="blog-metadata-separator" data-blog-update-separator aria-hidden="true" hidden>·</span><span data-blog-update-slot></span><span class="blog-metadata-separator" data-blog-added-separator aria-hidden="true" hidden>·</span><span class="blog-added-date">Added&nbsp;14 December 2026</span><span class="blog-health-sr-only">Unknown or stale</span></span>
 
 ## Lifestyle & Hobbies
 

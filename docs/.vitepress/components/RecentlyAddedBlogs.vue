@@ -2,6 +2,7 @@
 import { contentUpdatedCallbacks } from 'vitepress/dist/client/app/utils'
 import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import blogs from '../../../data/blogs.json'
+import communities from '../../../data/communities.json'
 import websites from '../../../data/websites.json'
 import {
   getLondonDateKey,
@@ -14,7 +15,10 @@ const currentTime = ref(new Date())
 let rolloverTimer
 
 const groups = computed(() =>
-  getRecentlyAddedGroups([...blogs, ...websites], currentTime.value)
+  getRecentlyAddedGroups(
+    [...blogs, ...websites, ...communities],
+    currentTime.value
+  )
 )
 
 // VitePress's native outline scans the page when the Markdown content mounts.
@@ -87,7 +91,7 @@ onUnmounted(() => {
       </ul>
     </section>
   </template>
-  <p v-else>No blogs have been added yet.</p>
+  <p v-else>No entries have been added yet.</p>
 </template>
 
 <style scoped>

@@ -25,6 +25,7 @@ const independentWebTaxonomy = JSON.parse(
 const communityTaxonomy = JSON.parse(
   await readFile(resolve('data/community-taxonomy.json'), 'utf8')
 )
+const fullUtcTimestampPattern = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/
 
 const taxonomy = JSON.parse(
   await readFile(resolve('data/blog-taxonomy.json'), 'utf8')
@@ -321,6 +322,14 @@ export function validateCommunities(entries) {
         `Invalid community section "${entry.section}" for ${entry.name}`
       )
     }
+    if (
+      entry.addedDate &&
+      !fullUtcTimestampPattern.test(String(entry.addedAt ?? ''))
+    ) {
+      throw new Error(
+        `Community ${entry.name} needs a full UTC addedAt timestamp`
+      )
+    }
     seenIds.add(entry.id)
     seenUrls.add(entry.url)
   }
@@ -482,9 +491,12 @@ export function validateWebsites(entries, taxonomy = independentWebTaxonomy) {
       throw new Error(
         `Invalid independent website category "${entry.category}"`
       )
-    if (!entry.description || !entry.addedAt)
+    if (
+      !entry.description ||
+      !fullUtcTimestampPattern.test(String(entry.addedAt ?? ''))
+    )
       throw new Error(
-        `Independent website ${entry.name} needs a description and addedAt date`
+        `Independent website ${entry.name} needs a description and full UTC addedAt timestamp`
       )
     try {
       new URL(entry.url)

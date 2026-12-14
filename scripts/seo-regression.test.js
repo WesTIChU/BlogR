@@ -237,7 +237,7 @@ test('renders the Recently Added page and keeps fixture ordering deterministic',
   )
 })
 
-test('Recently Added includes websites while Recently Updated uses blogs only', async () => {
+test('Recently Added includes websites and communities while Recently Updated uses blogs only', async () => {
   const recentlyAddedComponent = await readFile(
     'docs/.vitepress/components/RecentlyAddedBlogs.vue',
     'utf8'
@@ -254,11 +254,13 @@ test('Recently Added includes websites while Recently Updated uses blogs only', 
   assert.match(recentlyUpdatedComponent, /data\/blogs\.json/)
   assert.match(recentlyAddedStats, /data\/blogs\.json/)
   assert.match(recentlyAddedComponent, /data\/websites\.json/)
+  assert.match(recentlyAddedComponent, /data\/communities\.json/)
   assert.doesNotMatch(
     recentlyUpdatedComponent,
     /data\/websites\.json|data\/communities\.json/
   )
   assert.match(recentlyAddedStats, /data\/websites\.json/)
+  assert.match(recentlyAddedStats, /data\/communities\.json/)
 
   const recentlyAdded = await readFile(
     join(DIST, 'recently-added.html'),

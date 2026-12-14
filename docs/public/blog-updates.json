@@ -414,7 +414,7 @@
     "feedUrl": "https://aisvggifgenerator.com/favicon.svg"
   },
   "https://aitoolspolice.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-12",
     "feedUrl": "https://aitoolspolice.com/feed.xml",
     "latestArticle": {
@@ -518,14 +518,14 @@
     "lastPublished": "2026-12-14",
     "feedUrl": "https://alis.me/feed/",
     "latestArticle": {
-      "title": "Monday @ 5:52 pm",
-      "url": "https://alis.me/x/monday-552-pm/",
-      "summary": "In other news, woke up with a perfect ahoge this morning and it has persisted all day. Which fits.",
-      "publishedAt": "2026-12-14T06:52:15.000Z"
+      "title": "Music Monday",
+      "url": "https://alis.me/x/music-monday-111/",
+      "summary": "🎵 Big Chef, “send_feet_pics.mp3 (feat. Unrecognizable & Deaceased)“",
+      "publishedAt": "2026-12-14T10:36:03.000Z"
     }
   },
   "https://alishawhittam.com/blog/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://alishawhittam.com/index.xml"
   },
   "https://alisonwilder.com/blog/": {
@@ -805,7 +805,7 @@
     }
   },
   "https://arduinoexpert.com/blog/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-07",
     "feedUrl": "https://arduinoexpert.com/feed/",
     "latestArticle": {
@@ -1066,6 +1066,10 @@
       "summary": "One thing I dislike about long-distance car journeys on ordinary roads is the lack of reliable facilities, and by that, I mean toilets are few and far between. Motorway service stations may not be gl…",
       "publishedAt": "2026-12-10T21:56:55.992Z"
     }
+  },
+  "https://bakeprice.top/": {
+    "status": "unknown",
+    "feedUrl": "https://bakeprice.top/icon.svg?icon.1y_6_f5uaf67a.svg"
   },
   "https://balloonstodrones.com/articles/": {
     "status": "success",
@@ -1360,17 +1364,6 @@
       "url": "https://blainerestaurantreport.wordpress.com/2026/12/12/rancho-garcia-new-orleans-la-report-1125/",
       "summary": "This place is located in a hard-to-find area on the Westbank of New Orleans in Algiers. There used to be a restaurant here called Mi Pequeña Honduras Restaurante #2. Click on that if you want a detai…",
       "publishedAt": "2026-12-12T19:39:30.000Z"
-    }
-  },
-  "https://blog.abdullah-g.com/": {
-    "status": "success",
-    "lastPublished": "2026-12-13",
-    "feedUrl": "https://blog.abdullah-g.com/feed/",
-    "latestArticle": {
-      "title": "شرح Preline UI بالعربي مكتبة Tailwind بـ1627 مكوّن",
-      "url": "https://blog.abdullah-g.com/preline-ui-sharh/",
-      "summary": "Preline UI مكتبة Tailwind CSS مفتوحة المصدر فيها 1627 مكوّن وبلوك وبلجنز ونظام فيجما، مع التسطيب والثيمات والترخيص المزدوج. الشرح الكامل بالعربي.",
-      "publishedAt": "2026-12-13T10:15:00.000Z"
     }
   },
   "https://blog.antipole.co.uk/": {
@@ -1687,6 +1680,10 @@
       "publishedAt": "2026-12-13T16:01:12.000Z"
     }
   },
+  "https://boundlessblack2.net/": {
+    "status": "unknown",
+    "feedUrl": "https://boundlessblack2.net/_a/icon.e4c1e5a840.svg"
+  },
   "https://boxofplay.com/": {
     "status": "unavailable"
   },
@@ -1918,10 +1915,10 @@
     "lastPublished": "2026-12-14",
     "feedUrl": "https://bushboy.blog/feed/",
     "latestArticle": {
-      "title": "All packed and ready to go",
-      "url": "https://bushboy.blog/2026/12/14/all-packed-and-ready-to-go/",
-      "summary": "FOWC: Suitcase",
-      "publishedAt": "2026-12-14T09:38:40.000Z"
+      "title": "They just hang down",
+      "url": "https://bushboy.blog/2026/12/14/they-just-hang-down/",
+      "summary": "Ragtag Daily Prompt Monday: Floppy",
+      "publishedAt": "2026-12-14T10:30:00.000Z"
     }
   },
   "https://byjayandsteph.wordpress.com/": {
@@ -2251,8 +2248,15 @@
     "status": "unavailable"
   },
   "https://chinaopc.com/en": {
-    "status": "unknown",
-    "feedUrl": "https://chinaopc.com/assets/v2/chinaopc-logo.svg"
+    "status": "success",
+    "lastPublished": "2026-12-14",
+    "feedUrl": "https://chinaopc.com/en/feed.xml",
+    "latestArticle": {
+      "title": "Lightweight FDE Practice in the Pearl River Delta: Solo On-Site Delivery of Manufacturing QC Agents",
+      "url": "https://chinaopc.com/en/article/fde-prd-manufacturing-qc-agent-solo-delivery-2026-12",
+      "summary": "Operating out of Pearl River Delta OPC hubs like Guangzhou Haizhu's PANDO AI OPC, independent Forward-Deployed Engineers (FDEs) are delivering visual QC and alert agents to mid-sized factories in fiv…",
+      "publishedAt": "2026-12-14T03:37:34.000Z"
+    }
   },
   "https://chriscoyier.net/": {
     "status": "success",
@@ -2266,9 +2270,9 @@
     }
   },
   "https://chrislt.nz/": {
-    "status": "unknown",
+    "status": "success",
     "lastPublished": "2026-12-14",
-    "feedUrl": "https://chrislt.nz/myhost-verify?r=%2findex%2exml%3f",
+    "feedUrl": "https://chrislt.nz/feed/",
     "latestArticle": {
       "title": "Moving to a private newsletter on 1 January",
       "url": "https://chrislt.nz/private-newsletter/",
@@ -2347,9 +2351,9 @@
     "lastPublished": "2026-12-14",
     "feedUrl": "https://cityxtra.co.uk/rss/CITYXTRA/full",
     "latestArticle": {
-      "url": "https://cityxtra.co.uk/CITYXTRA/news/uk-prime-minister-andy-burnham-publishes-details-of-54-events-involving-manchester-city-figures",
-      "summary": "UK Prime Minister Andy Burnham has published details of 54 events and meetings involving Manchester City figures from his time as mayor of Greater Manchester.",
-      "publishedAt": "2026-12-14T08:30:04.000Z"
+      "url": "https://cityxtra.co.uk/CITYXTRA/news/a-waste-of-energy---enzo-maresca-discusses-manchester-city-appeal-hearings-upon-monday-commencement",
+      "summary": "Manchester City manager Enzo Maresca said thinking about the club's appeal hearing is a waste of energy ahead of Tuesday night's meeting with Bradford City.",
+      "publishedAt": "2026-12-14T09:56:42.000Z"
     }
   },
   "https://clancatlab.com/": {
@@ -2942,7 +2946,7 @@
     }
   },
   "https://davidgerard.co.uk/blockchain/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-07",
     "feedUrl": "https://davidgerard.co.uk/blockchain/feed/",
     "latestArticle": {
@@ -3018,7 +3022,7 @@
     }
   },
   "https://debugpoint.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-10-07",
     "feedUrl": "https://www.debugpoint.com/feed/",
     "latestArticle": {
@@ -3059,7 +3063,7 @@
     "status": "unavailable"
   },
   "https://demozoo.org/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-10-03",
     "feedUrl": "https://demozoo.org/news/feed/",
     "latestArticle": {
@@ -3501,7 +3505,7 @@
     "status": "unavailable"
   },
   "https://ejesim.com/blog/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://ejesim.com/index.xml"
   },
   "https://eklausmeier.goip.de/": {
@@ -3544,10 +3548,10 @@
     "lastPublished": "2026-12-14",
     "feedUrl": "https://ephemeralnewyork.wordpress.com/feed/",
     "latestArticle": {
-      "title": "The short life of the “Christmas Society,” a Gilded Age charity for poor children led by a society scion",
-      "url": "https://ephemeralnewyork.wordpress.com/2026/12/14/the-short-life-of-the-christmas-society-a-gilded-age-charity-for-poor-children-led-by-a-society-scion/",
-      "summary": "It officially launched in December 1891 with the best of intentions. “The Christmas Society has been organized for the purpose of providing poor children of New York with presents at Christmas time,”…",
-      "publishedAt": "2026-12-14T05:51:24.000Z"
+      "title": "The richest man of New York’s Gilded Age lived in this decidedly modest brownstone off Fifth Avenue",
+      "url": "https://ephemeralnewyork.wordpress.com/2026/12/14/the-richest-man-of-new-yorks-gilded-age-lived-in-this-decidedly-modest-brownstone-off-fifth-avenue/",
+      "summary": "It’s not as if John D. Rockefeller couldn’t afford to build a French Renaissance chateau or a Gothic granite fortress when he decided to relocate himself and his business from his home city of Clevel…",
+      "publishedAt": "2026-12-14T10:29:57.000Z"
     }
   },
   "https://equinoxio21.wordpress.com/": {
@@ -3584,13 +3588,13 @@
   },
   "https://esotericmeanderingshoutingintothevoid.blog/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://esotericmeanderingshoutingintothevoid.blog/feed/",
     "latestArticle": {
-      "title": "The Pagan Roots of Christmas",
-      "url": "https://esotericmeanderingshoutingintothevoid.blog/2026/12/13/the-pagan-roots-of-christmas/",
-      "summary": "Dwain Northey (Gen X) Well, here we are again, entering that magical time of year when we celebrate the birth of Jesus Christ, decorate evergreen trees, hang wreaths, exchange gifts, light candles, b…",
-      "publishedAt": "2026-12-13T10:01:35.000Z"
+      "title": "Is This as Good as It Gets?",
+      "url": "https://esotericmeanderingshoutingintothevoid.blog/2026/12/14/is-this-as-good-as-it-gets/",
+      "summary": "Dwain Northey (Gen X) Maybe it’s the season. Maybe it’s the time of year. Maybe it’s just one of those stretches when your brain decides to take you places you really didn’t intend to visit. I honest…",
+      "publishedAt": "2026-12-14T10:24:06.000Z"
     }
   },
   "https://everydaycarry.com/": {
@@ -3686,13 +3690,13 @@
   },
   "https://family5power.com/": {
     "status": "success",
-    "lastPublished": "2026-12-07",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://family5power.com/feed/",
     "latestArticle": {
-      "title": "A Texas Walk in December",
-      "url": "https://family5power.com/2026/12/07/a-texas-walk-in-december/",
-      "summary": "A rhyme to accompany the photos...",
-      "publishedAt": "2026-12-07T11:00:00.000Z"
+      "title": "Merry Christmas",
+      "url": "https://family5power.com/2026/12/14/merry-christmas-2/",
+      "summary": "Happy Monday...",
+      "publishedAt": "2026-12-14T10:45:00.000Z"
     }
   },
   "https://fangirlish.com/": {
@@ -3935,6 +3939,14 @@
       "publishedAt": "2026-12-14T09:14:43.000Z"
     }
   },
+  "https://fragbeam.com/medal-clip-downloader": {
+    "status": "unknown",
+    "feedUrl": "https://fragbeam.com/icon.svg?d59948a9286f210c"
+  },
+  "https://framegrab.io/": {
+    "status": "unknown",
+    "feedUrl": "https://framegrab.io/_a/icon.eb0c437f55.svg"
+  },
   "https://francescrossley.com/posts/": {
     "status": "success",
     "lastPublished": "2026-12-13",
@@ -4046,7 +4058,7 @@
     }
   },
   "https://gardenrant.com/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://gardenrant.com/index.xml"
   },
   "https://gardenstaterockhound.wordpress.com/": {
@@ -4133,7 +4145,7 @@
     }
   },
   "https://gifcities.org/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://gifcities.org/index.xml"
   },
   "https://gigicatchesair.com/": {
@@ -4171,13 +4183,13 @@
   },
   "https://glasgowgallivanter.com/": {
     "status": "success",
-    "lastPublished": "2026-12-07",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://glasgowgallivanter.com/feed/",
     "latestArticle": {
-      "title": "Port Sunlight",
-      "url": "https://glasgowgallivanter.com/2026/12/07/port-sunlight/",
-      "summary": "A garden village built for Lever Brothers' factory workers.",
-      "publishedAt": "2026-12-07T10:30:00.000Z"
+      "title": "Birkenhead Priory",
+      "url": "https://glasgowgallivanter.com/2026/12/14/birkenhead-priory/",
+      "summary": "A 12th century abbey, a 19th century square, and some great views across the river.",
+      "publishedAt": "2026-12-14T10:30:00.000Z"
     }
   },
   "https://glitternight.com/": {
@@ -4291,10 +4303,10 @@
     "lastPublished": "2026-12-14",
     "feedUrl": "https://graemesandford.wordpress.com/feed/",
     "latestArticle": {
-      "title": "“¡Viva Garcia!”",
-      "url": "https://graemesandford.wordpress.com/2026/12/14/viva-garcia/",
-      "summary": "Written upon the wall of a Mexican village, “¡Viva Garcia!” gave hope to many. . When used again many years later, in a TV episode, the hope had gone, even if the sentiment had not.",
-      "publishedAt": "2026-12-14T08:41:00.000Z"
+      "title": "The Cactus and the Balloon",
+      "url": "https://graemesandford.wordpress.com/2026/12/14/the-cactus-and-the-balloon/",
+      "summary": "Cactus saw that Balloon was not happy. Balloon was crying. . “Why are you crying, Balloon, my friend?” . “I have lost my string.” sobbed Balloon. . “Oh.” said Cactus, which, in the circumstances, was…",
+      "publishedAt": "2026-12-14T09:54:00.000Z"
     }
   },
   "https://grant-dai.com/": {
@@ -4309,7 +4321,7 @@
     }
   },
   "https://greatawakeningreport.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-07",
     "feedUrl": "https://greatawakeningreport.com/comments/feed/",
     "latestArticle": {
@@ -4332,13 +4344,13 @@
   },
   "https://greek-metal-area.blogspot.com/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://greek-metal-area.blogspot.com/feeds/posts/default",
     "latestArticle": {
-      "title": "Mornvm - Hail The Tyrant",
-      "url": "https://greek-metal-area.blogspot.com/2026/12/mornvm-hail-tyrant.html",
-      "summary": "Genre : Melodic Death/Black/Doom Metal Year : 2025 1. Hail the Tyrant 06:34 -DOWNLOAD-",
-      "publishedAt": "2026-12-13T11:01:00.008Z"
+      "title": "Besgaroth - Illuminative Devotion",
+      "url": "https://greek-metal-area.blogspot.com/2026/12/besgaroth-illuminative-devotion.html",
+      "summary": "Genre : Black Metal Year : 2025 1. Inner Sanctum 05:28 2. Engulfed in Fire 06:34 3. Ode to Upheaval 05:46 4. Open the Path to the Beyond 05:55 5. Ascendance Through Descendance 06:59 6. My Guide Is M…",
+      "publishedAt": "2026-12-14T10:04:00.009Z"
     }
   },
   "https://greenshadediary.blogspot.com/": {
@@ -4768,6 +4780,10 @@
   },
   "https://horseygame.net/": {
     "status": "unavailable"
+  },
+  "https://howlongtime.com/": {
+    "status": "unknown",
+    "feedUrl": "https://howlongtime.com/static/img/logo.svg?v=9e75844e78"
   },
   "https://howtos.video/": {
     "status": "unknown",
@@ -5345,7 +5361,7 @@
     }
   },
   "https://jobinterviewat.com/overtime-calculator/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-12",
     "feedUrl": "https://jobinterviewat.com/feed/",
     "latestArticle": {
@@ -5356,7 +5372,7 @@
     }
   },
   "https://joegardener.com/blog/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://joegardener.com/index.xml"
   },
   "https://joelchrono.xyz/": {
@@ -5416,13 +5432,13 @@
   },
   "https://johnwhowell.com/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://johnwhowell.com/feed/",
     "latestArticle": {
-      "title": "Views of the Neighborhood – Lakeway Lights On – Part I",
-      "url": "https://johnwhowell.com/2026/12/13/views-of-the-neighborhood-lakeway-lights-on-2/",
-      "summary": "It is the time of year to celebrate the holidays with the Lights On event at Lakeway City Hall. Traditionally Santa and Mrs. Claus do the honors of turning on the Lakeway walk of lights. This is part…",
-      "publishedAt": "2026-12-13T10:03:58.000Z"
+      "title": "Top Ten Things Not to Do at the Boston Tea Party in 1773",
+      "url": "https://johnwhowell.com/2026/12/14/top-ten-things-not-to-do-at-the-boston-tea-party-in-1773-2/",
+      "summary": "This post continues the Top Ten Things Not to Do with a historical backdrop. Since December 16, 1773, marks the anniversary of the Boston Tea Party, the Top Ten list will help you avoid trouble if yo…",
+      "publishedAt": "2026-12-14T10:03:08.000Z"
     }
   },
   "https://jonaharagon.com/": {
@@ -5466,17 +5482,6 @@
       "url": "https://joost.blog/share-of-new/",
       "summary": "Of the sites that are new this year, 22% run WordPress. A year ago it was 31%. Total market share hides that, because it mostly counts sites built years ago.",
       "publishedAt": "2026-12-02T00:00:00.000Z"
-    }
-  },
-  "https://jordanbarta.com/": {
-    "status": "success",
-    "lastPublished": "2026-12-13",
-    "feedUrl": "https://jordanbarta.com/feed/",
-    "latestArticle": {
-      "title": "REDTIGER F7NP 4K Dash Cam Review: Is It Worth Buying?",
-      "url": "https://jordanbarta.com/redtiger-f7np-review/",
-      "summary": "REDTIGER F7NP review: verified specs for the 4K front, 1080P rear dash cam, including STARVIS 2 sensor, GPS, Wi-Fi and the hardwire kit parking mode needs. The post REDTIGER F7NP 4K Dash Cam Review: …",
-      "publishedAt": "2026-12-13T17:30:00.000Z"
     }
   },
   "https://jorgesanz.net/": {
@@ -5534,13 +5539,13 @@
   },
   "https://joyfulstephanie.com/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://joyfulstephanie.com/feed/",
     "latestArticle": {
-      "title": "Surrendering To Alcoholism: The Hardest Lesson I Ever Learned",
-      "url": "https://joyfulstephanie.com/2026/12/13/surrendering-to-alcoholism-the-hardest-lesson-i-ever-learned/",
-      "summary": "What’s a lesson you learned the hard way? View all responses A lesson I learned the hard way was the profound, final acceptance and complete surrender to my alcoholism. My story begins in 1997, when …",
-      "publishedAt": "2026-12-13T13:21:23.000Z"
+      "title": "If My Life Had A Narrator, I’d Choose Morgan Freeman",
+      "url": "https://joyfulstephanie.com/2026/12/14/if-my-life-had-a-narrator-id-choose-morgan-freeman/",
+      "summary": "If your life had a narrator, who would you want it to be? View all responses Easy! If my life had a narrator, I would choose Morgan Freeman for his smooth, rich, gentle voice. S, 🌻 The post If My Lif…",
+      "publishedAt": "2026-12-14T10:33:54.000Z"
     }
   },
   "https://joyinordinary.blog/": {
@@ -5582,13 +5587,13 @@
   },
   "https://justabitfurther.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://justabitfurther.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Seasonal Inspiration",
-      "url": "https://justabitfurther.wordpress.com/2026/12/13/seasonal-inspiration-3/",
-      "summary": "I suspect that doing an internet search for “Christmas-related quotes” is, in many respects, a “query” that might leave many slightly panicked once the “Enter” button is pushed. What if the internet …",
-      "publishedAt": "2026-12-13T11:00:00.000Z"
+      "title": "The Narrator",
+      "url": "https://justabitfurther.wordpress.com/2026/12/14/the-narrator/",
+      "summary": "This is too challenging a prompt for an early Monday morning. Nevertheless, I’m not entirely convinced that my life is worthy of narration. Not that my or any life shouldn’t have a narrator of some d…",
+      "publishedAt": "2026-12-14T10:30:00.000Z"
     }
   },
   "https://justalittlefurther.com/": {
@@ -5609,7 +5614,7 @@
     }
   },
   "https://justrojie.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-14",
     "feedUrl": "https://justrojie.com/feed/",
     "latestArticle": {
@@ -5806,7 +5811,7 @@
     }
   },
   "https://kinogrid.com/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://kinogrid.com/assets/img/favicon.svg?v=1795819531"
   },
   "https://kittandditakeonlife.wordpress.com/": {
@@ -5825,9 +5830,9 @@
     "lastPublished": "2026-12-14",
     "feedUrl": "https://kmflett.blog/feed/atom/",
     "latestArticle": {
-      "url": "https://kmflett.blog/2026/12/14/telegraph-columnist-calls-for-a-return-to-homing-pigeons-as-means-of-communication/",
-      "summary": "Homing pigeons and hallway landlines are wholesome methods of communication that might give smartphone-addicted Britain some grit William Sitwell The above appears in the Telegraph (13th December 202…",
-      "publishedAt": "2026-12-14T00:13:05.000Z"
+      "url": "https://kmflett.blog/2026/12/14/british-library-workers-vote-for-industrial-action-over-privatisation-plans/",
+      "summary": "I’ve been a reader at the British Library since 1984 and still use the Euston Rd reading rooms regularly. Plans to privatise some of the reading rooms and outsource security staff to a non-union outf…",
+      "publishedAt": "2026-12-14T10:46:18.000Z"
     }
   },
   "https://knifesteelnerds.com/": {
@@ -5842,7 +5847,7 @@
     }
   },
   "https://knightarmordefense.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-04",
     "feedUrl": "https://knightarmordefense.com/feed/",
     "latestArticle": {
@@ -6032,6 +6037,10 @@
       "publishedAt": "2026-12-12T08:00:00.000Z"
     }
   },
+  "https://leemajorsarchive.com/": {
+    "status": "unknown",
+    "feedUrl": "https://leemajorsarchive.com/mb2b4/icon.19bee15ab0.svg"
+  },
   "https://leftunsaid.app/": {
     "status": "unavailable"
   },
@@ -6114,13 +6123,13 @@
   },
   "https://liberalengland.blogspot.com/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://liberalengland.blogspot.com/feeds/posts/default",
     "latestArticle": {
-      "title": "The Joy of Six 1620",
-      "url": "https://liberalengland.blogspot.com/2026/12/the-joy-of-six-1620.html",
-      "summary": "Adam Guri on Trump's programme of mass deportation, which has separated hundreds of thousands of children from their parents: \"In Minneapolis, the school system had to shut down when ICE came to town…",
-      "publishedAt": "2026-12-13T11:03:53.847Z"
+      "title": "Christmas trivia: Douglas Alexander and Once in Royal David's City",
+      "url": "https://liberalengland.blogspot.com/2026/12/christmas-trivia-douglas-alexander-and.html",
+      "summary": "They're all wearing Santa Hats on our Trivia Desk this morning because they've come up with a Christmas-themed Trivial Fact of the Day. The words to Once in Royal David's City were written by the Iri…",
+      "publishedAt": "2026-12-14T10:12:58.321Z"
     }
   },
   "https://librearts.org/": {
@@ -6396,13 +6405,13 @@
   },
   "https://loureviews.blog/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://loureviews.blog/feed/",
     "latestArticle": {
-      "title": "Play review: The Rise and Fall of Little Voice at National Theatre",
-      "url": "https://loureviews.blog/2026/12/13/play-review-the-rise-and-fall-of-little-voice-at-national-theatre/",
-      "summary": "Robert Hastie’s National Theatre revival of Jim Cartwright’s The Rise and Fall of Little Voice is praised as a vibrant, moving production. Francesca Mills excels as the isolated singer, supported by …",
-      "publishedAt": "2026-12-13T09:56:08.000Z"
+      "title": "Concert review: Caissie Levy Live at Theatre Royal Drury Lane",
+      "url": "https://loureviews.blog/2026/12/14/concert-review-caissie-levy-live-at-theatre-royal-drury-lane/",
+      "summary": "Caissie Levy’s second London solo concert, at Theatre Royal Drury Lane, showcased her versatile voice across musical theatre, pop, and original songs. Highlights included “I Dreamed a Dream,” “I Miss…",
+      "publishedAt": "2026-12-14T09:29:35.000Z"
     }
   },
   "https://love.you/": {
@@ -6432,7 +6441,7 @@
     }
   },
   "https://lowlightleaf.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-10-04",
     "feedUrl": "https://lowlightleaf.com/comments/feed/",
     "latestArticle": {
@@ -6799,12 +6808,12 @@
   },
   "https://melodramaticpumpkin.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://melodramaticpumpkin.wordpress.com/feed/",
     "latestArticle": {
-      "url": "https://melodramaticpumpkin.wordpress.com/2026/12/13/1654/",
-      "summary": "What’s a lesson you learned the hard way? Do not set yourself on fire to keep others warm. It’s okay to not have everyone’s approval. You don’t need validation. Let people believe the lies. If you’re…",
-      "publishedAt": "2026-12-13T22:10:03.000Z"
+      "url": "https://melodramaticpumpkin.wordpress.com/2026/12/14/1655/",
+      "summary": "If your life had a narrator, who would you want it to be? I was going to say Attenborough because there is no better narrator. But I fear the narration would feature me like some sort of large uncout…",
+      "publishedAt": "2026-12-14T10:35:32.000Z"
     }
   },
   "https://meltvalue.com/junk-silver-calculator": {
@@ -7137,7 +7146,7 @@
     }
   },
   "https://moneypulsar.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-13",
     "feedUrl": "https://moneypulsar.com/feed/",
     "latestArticle": {
@@ -7168,6 +7177,10 @@
       "summary": "hello, humans. how are you all doing? i am immensely grateful for the love and enthusiasm everybody showed for the upcoming blog series. i was literally jumping up and down this morning (might have s…",
       "publishedAt": "2026-11-18T04:56:58.000Z"
     }
+  },
+  "https://moonsweepershub.com/": {
+    "status": "unknown",
+    "feedUrl": "https://moonsweepershub.com/favicon.svg"
   },
   "https://moonsweeping.com/": {
     "status": "unknown",
@@ -7234,7 +7247,7 @@
     }
   },
   "https://moviesoftheeighties.substack.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-14",
     "feedUrl": "https://moviesoftheeighties.substack.com/feed",
     "latestArticle": {
@@ -7566,13 +7579,13 @@
   },
   "https://narcissisms.com/": {
     "status": "success",
-    "lastPublished": "2026-12-07",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://narcissisms.com/feed/",
     "latestArticle": {
-      "title": "How Narcissists Can Use AI To Manipulate You",
-      "url": "https://narcissisms.com/how-narcissists-can-use-ai-to-manipulate-you/?utm_source=rss&utm_medium=rss&utm_campaign=how-narcissists-can-use-ai-to-manipulate-you",
-      "summary": "Please CLICK HERE For How Narcissists Can Use AI To Manipulate You... The post How Narcissists Can Use AI To Manipulate You first appeared on Narcissisms.Com .",
-      "publishedAt": "2026-12-07T10:35:00.000Z"
+      "title": "Why Narcissists Change Their Profile Pictures",
+      "url": "https://narcissisms.com/why-narcissists-change-their-profile-pictures/?utm_source=rss&utm_medium=rss&utm_campaign=why-narcissists-change-their-profile-pictures",
+      "summary": "Please CLICK HERE For Why Narcissists Change Their Profile Pictures So Much... The post Why Narcissists Change Their Profile Pictures first appeared on Narcissisms.Com .",
+      "publishedAt": "2026-12-14T10:37:38.000Z"
     }
   },
   "https://nealenjoy.com/": {
@@ -7700,10 +7713,10 @@
     "lastPublished": "2026-12-14",
     "feedUrl": "https://news.jamaica-homes.com/feed/",
     "latestArticle": {
-      "title": "St Mary Launches Mobile Land Titling Clinic",
-      "url": "https://news.jamaica-homes.com/2026/12/14/st-mary-launches-mobile-land-titling-clinic/",
-      "summary": "A mobile land titling clinic in St Mary brings ownership advice closer to residents as Jamaica plans a wider rollout.",
-      "publishedAt": "2026-12-14T06:54:25.000Z"
+      "title": "DAILY CARTOON: The Land Office Comes to the Village",
+      "url": "https://news.jamaica-homes.com/2026/12/14/daily-cartoon-the-land-office-comes-to-the-village/",
+      "summary": "A mobile land titling clinic launched in St Mary on 11 December to bring help with ownership papers to residents. Our cartoon shows a queue of residents with folders at a van marked TITLE CLINIC.",
+      "publishedAt": "2026-12-14T10:43:25.000Z"
     }
   },
   "https://newyearplan.com/": {
@@ -7853,10 +7866,10 @@
     "lastPublished": "2026-12-14",
     "feedUrl": "https://novoplyn.com.ua/feed/",
     "latestArticle": {
-      "title": "Води біля Каліфорнії місцями на понад 5 °C тепліші за норму",
-      "url": "https://novoplyn.com.ua/novyny/vody-bilia-kalifornii-mistsiamy-na-ponad-5-c-teplishi-za-normu/",
-      "summary": "Станом на 9 грудня 2026 року води біля Каліфорнії місцями були тепліші за середнє більш ніж на 5 °C, а NOAA прогнозує спеку до 2027 року.",
-      "publishedAt": "2026-12-14T09:40:18.000Z"
+      "title": "Закони та акти друкуватимуть новим шрифтом Zakon",
+      "url": "https://novoplyn.com.ua/novyny/zakony-ta-akty-drukuvatymut-novym-shryftom-zakon/",
+      "summary": "Закони й інші нормативно-правові акти офіційно друкуватимуть шрифтом Zakon; для цифрових ресурсів держави лишається e-Ukraine.",
+      "publishedAt": "2026-12-14T10:40:07.000Z"
     }
   },
   "https://nstperfume.com/": {
@@ -8143,13 +8156,13 @@
   },
   "https://palliserpass.ca/": {
     "status": "success",
-    "lastPublished": "2026-12-06",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://palliserpass.ca/feed/",
     "latestArticle": {
-      "title": "Open Water",
-      "url": "https://palliserpass.ca/2026/12/06/open-water/",
-      "summary": "The undeveloped shore of Lake Windermere on Akisqnuk First Nation, lacking snow and ice in December. For the second year in a row, strange to see Lake Windermere free of ice in December. My November …",
-      "publishedAt": "2026-12-06T23:50:52.000Z"
+      "title": "Geminids",
+      "url": "https://palliserpass.ca/2026/12/14/geminids/",
+      "summary": "I stepped out two nights ago to give Toast a pee and was delighted to see a meteor that stretched almost across the entire sky. It was early in the night, and it pointed back to where the twins of Ge…",
+      "publishedAt": "2026-12-14T10:32:26.000Z"
     }
   },
   "https://pamphotography.blog/": {
@@ -8229,7 +8242,7 @@
     }
   },
   "https://paul.totterman.name/": {
-    "status": "unknown",
+    "status": "success",
     "lastPublished": "2026-10-12",
     "feedUrl": "https://paul.totterman.name/index.xml",
     "latestArticle": {
@@ -8392,6 +8405,10 @@
       "summary": "I love visiting museums. It probably goes back to my childhood. When it was my tenth birthday my Dad took me to London to see the Science Museum and the Natural History Museum. It blew my mind. There…",
       "publishedAt": "2026-12-11T13:00:00.000Z"
     }
+  },
+  "https://petmemorialhall.com/": {
+    "status": "unknown",
+    "feedUrl": "https://petmemorialhall.com/favicon.svg"
   },
   "https://petportraitart.org/": {
     "status": "unknown",
@@ -8692,13 +8709,13 @@
   },
   "https://poshpawblog.com/": {
     "status": "success",
-    "lastPublished": "2026-12-11",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://poshpawblog.com/feed/",
     "latestArticle": {
-      "title": "The Comfort of a Good TV Show",
-      "url": "https://poshpawblog.com/2026/12/11/the-comfort-of-a-good-tv-show/",
-      "summary": "I'm rather partial to a good television programme, especially one that makes me laugh, think, or keeps me guessing until the very end. The Vicar of Dibley, Midsomer Murders, Poirot and, naturally, St…",
-      "publishedAt": "2026-12-11T10:00:00.000Z"
+      "title": "A Voice in My Head",
+      "url": "https://poshpawblog.com/2026/12/14/a-voice-in-my-head/",
+      "summary": "If my life had a narrator, I'd choose Stephen Fry. That voice could make even a trip to the supermarket sound like an important literary undertaking. I'd particularly enjoy hearing him describe my qu…",
+      "publishedAt": "2026-12-14T10:07:43.000Z"
     }
   },
   "https://postabdn.com/": {
@@ -8712,7 +8729,7 @@
     }
   },
   "https://pr3p.co.uk/pr3p-blog/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://pr3p.co.uk/index.xml"
   },
   "https://prashantlal19619.wordpress.com/": {
@@ -8727,7 +8744,7 @@
     }
   },
   "https://preppersonly.co.uk/survival-blog": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-10-31",
     "feedUrl": "https://preppersonly.co.uk/feed",
     "latestArticle": {
@@ -8775,10 +8792,10 @@
     "lastPublished": "2026-12-14",
     "feedUrl": "https://projectswordtoys.blogspot.com/feeds/posts/default",
     "latestArticle": {
-      "title": "The Space Adventure Series",
-      "url": "https://projectswordtoys.blogspot.com/2026/12/the-space-adventure-series.html",
-      "summary": "Terranova47 alerted me to these neat new space toys available.",
-      "publishedAt": "2026-12-14T01:04:10.372Z"
+      "title": "Hot Wheels Armored Batmobile",
+      "url": "https://projectswordtoys.blogspot.com/2026/12/hot-wheels-armored-batmobile.html",
+      "summary": "Hi Woodsy, The Hot Wheels Armored Batmobile (US spelling) was recently mentioned on Moonbase Central. Well, I finally found an example in New Zealand, and snapped it up. This is a ‘New’ model for 202…",
+      "publishedAt": "2026-12-14T10:41:00.398Z"
     }
   },
   "https://proseandpsyche.wordpress.com/": {
@@ -8905,7 +8922,7 @@
     }
   },
   "https://rachelsvintageretro.co.uk/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-10-30",
     "feedUrl": "https://rachelsvintageretro.co.uk/feed/",
     "latestArticle": {
@@ -9049,13 +9066,13 @@
   },
   "https://rebuildingrob.com/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://rebuildingrob.com/feed/",
     "latestArticle": {
-      "title": "Rob reviews: Rent at Flint’s Repertory Theatre",
-      "url": "https://rebuildingrob.com/2026/12/13/rob-reviews-rent-at-flint-repertory-theatre/",
-      "summary": "Seeing Jonathan Larson's Rent in an intimate 300-seat theater-in-the-round setting at Flint Repertory Theatre shakes up a familiar classic—and brings home why \"No day but today\" still resonates thirt…",
-      "publishedAt": "2026-12-13T12:59:56.000Z"
+      "title": "“Rob Did Not Learn the Easy Way”: Picking a Narrator for My Life",
+      "url": "https://rebuildingrob.com/2026/12/14/rob-did-not-learn-the-easy-way/",
+      "summary": "If my life had a narrator, Morgan Freeman and Sir Patrick Stewart would be top contenders—though an unknown voice making its mark on the rebuild might fit best of all.",
+      "publishedAt": "2026-12-14T10:00:00.000Z"
     }
   },
   "https://recipes.mihobu.net/": {
@@ -9082,13 +9099,13 @@
   },
   "https://reflectionsbyiba.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://reflectionsbyiba.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Still Finding Out",
-      "url": "https://reflectionsbyiba.wordpress.com/2026/12/13/still-finding-out-2/",
-      "summary": "What’s a lesson you learned the hard way? I believe this is a repeat. Here’s something to think about. Got to get new friends 😋 Happy Sunday!",
-      "publishedAt": "2026-12-13T10:33:45.000Z"
+      "title": "Narrator?",
+      "url": "https://reflectionsbyiba.wordpress.com/2026/12/14/narrator/",
+      "summary": "If your life had a narrator, who would you want it to be? If someone had to narrate my life, I’d want it to be my little girl. She’s mini me in quite a few ways. I’ve often wondered how my parents ma…",
+      "publishedAt": "2026-12-14T10:17:27.000Z"
     }
   },
   "https://reflectionsofanuntidymind.blog/": {
@@ -9175,7 +9192,7 @@
     }
   },
   "https://repairmeyourself.com/appliance-age-calculator/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-14",
     "feedUrl": "https://repairmeyourself.com/feed/",
     "latestArticle": {
@@ -9801,13 +9818,13 @@
   },
   "https://scholarlykitchen.sspnet.org/": {
     "status": "success",
-    "lastPublished": "2026-12-11",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://scholarlykitchen.sspnet.org/feed/",
     "latestArticle": {
-      "title": "Conversations with Early Career Researchers: Victoria Buckland and Roy Kaufman Discuss AI, Publishing Incentives, Scuba Diving, Nagoya Protocols, and the Risks of Outsourcing Your Thinking to the Machine",
-      "url": "https://scholarlykitchen.sspnet.org/2026/12/11/conversations-with-early-career-researchers-victoria-buckland-and-roy-kaufman-discuss-ai-publishing-incentives-scuba-diving-nagoya-protocols-and-the-risks-of-outsourcing-your-thinking-to-the-mach/",
-      "summary": "What do early career researchers think, and why aren’t we including them in the conversation? Today the first in a four-part series of interviews with early career researchers. The post Conversations…",
-      "publishedAt": "2026-12-11T10:30:06.000Z"
+      "title": "Ask the Winners: The SSP EPIC Awards",
+      "url": "https://scholarlykitchen.sspnet.org/2026/12/14/ask-the-winners-the-ssp-epic-awards/",
+      "summary": "The SSP EPIC Awards are now accepting submissions to honor the dedication and innovation advancing the industry. With the January 15th deadline for submissions quickly approaching, we checked in with…",
+      "publishedAt": "2026-12-14T10:30:27.000Z"
     }
   },
   "https://scholars-stage.org/": {
@@ -9975,13 +9992,13 @@
   },
   "https://seths.blog/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://seths.blog/feed/",
     "latestArticle": {
-      "title": "Architecting the hole",
-      "url": "https://seths.blog/2026/12/architecting-the-hole/",
-      "summary": "If you build just the right size hole, you’ll be able to fill it. Presentation next week, and there are three slides missing from the conclusion–that’s do-able. You’ll wake up with plenty of ideas. O…",
-      "publishedAt": "2026-12-13T10:03:00.000Z"
+      "title": "The selector myth",
+      "url": "https://seths.blog/2026/12/the-selector-myth/",
+      "summary": "VCs, editors, agents, A&R music execs and TV executives all have the same job: they’re supposed to pick the winners. Creators are intimately aware of which editors are the big ones, just as entrepren…",
+      "publishedAt": "2026-12-14T10:03:00.000Z"
     }
   },
   "https://setmyownpeace.home.blog/": {
@@ -10170,6 +10187,9 @@
       "summary": "After all, isn’t it just scrap thrown out for recycling or sold for a few bucks? People who think so probably aren’t living so far away from their families that by the time they make it home, the Ear…",
       "publishedAt": "2026-11-06T23:17:16.000Z"
     }
+  },
+  "https://shuttercountchecker.com/exif-viewer/": {
+    "status": "unavailable"
   },
   "https://silverscreenclassicsblog.wordpress.com/": {
     "status": "success",
@@ -10405,7 +10425,7 @@
     }
   },
   "https://somaryrose.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-28",
     "feedUrl": "https://somaryrose.com/feed/",
     "latestArticle": {
@@ -10518,7 +10538,7 @@
     }
   },
   "https://startprepping.co.uk/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://startprepping.co.uk/index.xml"
   },
   "https://steffordiii.wordpress.com/": {
@@ -10802,13 +10822,13 @@
   },
   "https://takeiteasyblog.uk/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://takeiteasyblog.uk/feed/",
     "latestArticle": {
-      "title": "SLS: Nathan Evans",
-      "url": "https://takeiteasyblog.uk/2026/12/13/sls-nathan-evans/",
-      "summary": "This week for Song Lyric Sunday Jim is inviting us to play ‘a title track song having the same name as the album it was released on’ as suggested by Nancy of the Elephant’s Trunk, aka The Sicilian St…",
-      "publishedAt": "2026-12-13T10:46:34.000Z"
+      "title": "Advent Calendar 2026: Day 14 🎉",
+      "url": "https://takeiteasyblog.uk/2026/12/14/advent-calendar-2026-day-14-%f0%9f%8e%89/",
+      "summary": "I’m taking you back four years today, for a set of songs that I liked and a nice advert from Germany – it doesn’t need words! Some of you may be a little surprised to see THAT song by the Screecher i…",
+      "publishedAt": "2026-12-14T10:38:46.000Z"
     }
   },
   "https://takinguproom.com/": {
@@ -11044,10 +11064,10 @@
     "lastPublished": "2026-12-14",
     "feedUrl": "https://theantileslie.com/feed/",
     "latestArticle": {
-      "title": "Funny Quotes Digest",
-      "url": "https://theantileslie.com/2026/12/13/funny-quotes-digest/",
-      "summary": "Today’s funny quotes from us, according to my AI secretary: 1. On running Luna in Microsoft Edge on the Fire tablet: Leslie: “Plus, I’m not a purist. Edge is Chromium. What about it?” Luna: “Right? C…",
-      "publishedAt": "2026-12-14T04:52:41.000Z"
+      "title": "Today",
+      "url": "https://theantileslie.com/2026/12/14/today/",
+      "summary": "I was up early, easing into the day with the lights low and a Fresca before caffeine. I have been laying around since about 8 PM, so I am rested enough, just taking my time getting started. Today I a…",
+      "publishedAt": "2026-12-14T10:35:29.000Z"
     }
   },
   "https://theautismcafe.com/": {
@@ -11255,13 +11275,13 @@
   },
   "https://theemptycity.com/": {
     "status": "success",
-    "lastPublished": "2026-12-01",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://theemptycity.com/feed/",
     "latestArticle": {
-      "title": "You can see everything, but not the evidence",
-      "url": "https://theemptycity.com/blog/2026/12/you-can-see-everything-but-not-the-evidence/",
-      "summary": "1st December 2026 Some observations on a brilliant documentary without documents – and why fraud is so difficult to prosecute * The Empty City – a law and polity blog is a reader-supported publicatio…",
-      "publishedAt": "2026-12-01T20:23:04.000Z"
+      "title": "Policy and complexity: a thought experiment",
+      "url": "https://theemptycity.com/blog/2026/12/policy-and-complexity-a-thought-experiment/",
+      "summary": "14th December 2026 Complex policy-making is hard Imagine a large city with a number of hospitals. A policy decision is made that the hospitals should have specialisms, so that the overall standard of…",
+      "publishedAt": "2026-12-14T10:37:41.000Z"
     }
   },
   "https://theextraaamile.wordpress.com/": {
@@ -11437,13 +11457,13 @@
   },
   "https://theloopylululog.blog/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://theloopylululog.blog/feed/",
     "latestArticle": {
-      "title": "I Tried to Outwork My Perfectionism—and Wrecked the Right Side of My Body Instead",
-      "url": "https://theloopylululog.blog/2026/12/13/recovering-perfectionist-lesson-learned-the-hard-way/",
-      "summary": "You cannot cure an obsession with perfection by pushing harder—trust me, my right rotator cuff, knee, and elbow have the receipts. From childhood body-shaming and eating disorders to perimenopause an…",
-      "publishedAt": "2026-12-13T10:33:05.000Z"
+      "title": "Sorry, fancy voiceovers—I’m too busy narrating my own papaya-off-a-knife Truman Show",
+      "url": "https://theloopylululog.blog/2026/12/14/if-your-life-had-a-narrator-loopy-lulu/",
+      "summary": "WordPress wants to know who would narrate my life. Vijay Sethupathi? Andy Serkis? Dhanush? Ben-Hur Israel? No thanks! Nobody captures my farts, fumbles, and childlike idiocy like I do. Hey, why are y…",
+      "publishedAt": "2026-12-14T10:33:21.000Z"
     }
   },
   "https://them0vieblog.com/": {
@@ -11906,7 +11926,7 @@
     }
   },
   "https://thoughts.uncountable.uk/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://thoughts.uncountable.uk/index.xml"
   },
   "https://threwmikeseyez.com/": {
@@ -11914,10 +11934,10 @@
     "lastPublished": "2026-12-14",
     "feedUrl": "https://threwmikeseyez.com/feed/",
     "latestArticle": {
-      "title": "Narrator",
-      "url": "https://threwmikeseyez.com/2026/12/14/narrator/",
-      "summary": "If your life had a narrator, who would you want it to be? – Asks the daily prompt. My better half knows me the best probably. Of course, I would want my children’s perspective. But there are other pa…",
-      "publishedAt": "2026-12-14T07:29:13.000Z"
+      "title": "If",
+      "url": "https://threwmikeseyez.com/2026/12/14/if-4/",
+      "summary": "If the weekend were a car, we would be looking at the taillights. If there was one thing I accomplished this weekend it was to get some rest. Something not common in my routine. But now I’m back in t…",
+      "publishedAt": "2026-12-14T10:24:40.000Z"
     }
   },
   "https://throw-aseed.wiki/": {
@@ -12178,7 +12198,7 @@
     }
   },
   "https://trueadventureseeker.com/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://trueadventureseeker.com/index.xml"
   },
   "https://ttdlabyrinth.wordpress.com/": {
@@ -12214,6 +12234,9 @@
   "https://tyzbit.blog/": {
     "status": "unknown",
     "feedUrl": "https://tyzbit.blog/rss.xml"
+  },
+  "https://uiskills.design/effects": {
+    "status": "unavailable"
   },
   "https://ukprepperhub.co.uk/": {
     "status": "success",
@@ -12321,6 +12344,9 @@
   "https://usefreetools.net/": {
     "status": "unknown",
     "feedUrl": "https://usefreetools.net/assets/brand/favicon-v2.svg?v=0.91.21"
+  },
+  "https://vexioagency.github.io/pc-hosting-costs/": {
+    "status": "unavailable"
   },
   "https://vgift.us/": {
     "status": "unknown",
@@ -12493,13 +12519,13 @@
   },
   "https://warpnav.com/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://warpnav.com/feed",
     "latestArticle": {
-      "title": "游戏攻略 | Tiny Fortress 微型要塞技能树加点、五世界 Boss、矿脉收集与全 31 成就",
-      "url": "https://warpnav.com/tiny-fortress-game-guide",
-      "summary": "单手鼠标就能玩的增量塔防《Tiny Fortress》（微型要塞 / 曾用名 Tiny Towers）开发者测试流程约 3–4 小时。本文结合 12 月 12 日墓地补钥匙热修，拆解铁矿脉与圣甲虫手动拾取、8 座进阶塔顺位、五世界 Boss 卡点及全 31 项成就对照表。",
-      "publishedAt": "2026-12-13T03:03:03.000Z"
+      "title": "AI 总是无视 AGENTS.md 和 Skill 规则？多工具规则瘦身、互转与脚本门禁",
+      "url": "https://warpnav.com/agent-rules-script-gates",
+      "summary": "明明把红线写进了 CLAUDE.md、AGENTS.md 和 Skill，AI 编程代理还是频频跳过步骤甚至擅自改文件？结合 Randal Olson 42 题基准与 Ajay Chavda 七周 3,787 次拦截日志，拆解如何把文字软规则改成脚本门禁，并用一套单一维护源管好四大工具。",
+      "publishedAt": "2026-12-14T10:49:04.000Z"
     }
   },
   "https://waxy.org/": {
@@ -12519,12 +12545,12 @@
   },
   "https://weaintgotnohistory.sbnation.com/": {
     "status": "success",
-    "lastPublished": "2026-12-14",
+    "lastPublished": "2026-12-13",
     "feedUrl": "https://weaintgotnohistory.sbnation.com/rss/index.xml",
     "latestArticle": {
-      "url": "https://weaintgotnohistory.sbnation.com/bobby-ramblings/174811/the-daily-hilario-aspen",
-      "summary": "For most of this week, I’m hanging out in Aspen, CO, one of my favorite places in the US. It’s very cold. Colder even than prime Cold Palmer. Talk amongst yourselves.",
-      "publishedAt": "2026-12-14T08:36:27.000Z"
+      "url": "https://weaintgotnohistory.sbnation.com/bobby-ramblings/174792/the-daily-hilario-december-13th",
+      "summary": "Winless Hmm Home sweet home?",
+      "publishedAt": "2026-12-13T08:02:04.000Z"
     }
   },
   "https://weareglobaltravellers.com/blog/": {
@@ -12655,6 +12681,9 @@
       "publishedAt": "2026-12-11T14:50:21.000Z"
     }
   },
+  "https://wimbearn.neocities.org/": {
+    "status": "unavailable"
+  },
   "https://winther.sysctl.dk/": {
     "status": "success",
     "lastPublished": "2026-11-08",
@@ -12688,6 +12717,10 @@
       "publishedAt": "2026-12-12T03:59:00.000Z"
     }
   },
+  "https://wojciech.terebecki.pl/en": {
+    "status": "unknown",
+    "feedUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMSIgZmlsbD0iIzE5MmMzYiIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Y0ZWZlNSIgc3Ryb2tlLXdpZHRoPSI0LjUiIHN0cm9rZS1saW5lY2FwPSJzcXVhcmUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik04IDE5bDcgMjcgOS0xOSA5IDE5IDctMjdNNDEgMTloMTVtLTcgMHYyNyIvPjwvc3ZnPg=="
+  },
   "https://womenenvironmentcom.travel.blog/": {
     "status": "success",
     "lastPublished": "2026-12-13",
@@ -12712,12 +12745,12 @@
   },
   "https://wondyfox.blogspot.com/": {
     "status": "success",
-    "lastPublished": "2026-12-12",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://wondyfox.blogspot.com/feeds/posts/default?alt=rss",
     "latestArticle": {
-      "title": "The Phaistos Disc: The Ancient Mystery Nobody Has Solved",
-      "summary": "More than 3,500 years ago, someone in ancient Crete created a small clay disc covered with strange symbols arranged in a spiral. Unlike ordinary inscriptions, its signs were not written by hand. They…",
-      "publishedAt": "2026-12-12T11:09:55.000Z"
+      "title": "7 Incredible Animal Abilities That Seem Like Superpowers",
+      "summary": "The natural world is filled with extraordinary abilities that seem almost too unusual to be real. Some animals can rebuild complex body parts after losing them, while others travel across entire ocea…",
+      "publishedAt": "2026-12-14T10:06:05.000Z"
     }
   },
   "https://wordsandimagesbycynthia.com/": {
@@ -12951,13 +12984,13 @@
   },
   "https://www.architectural-review.com/": {
     "status": "success",
-    "lastPublished": "2026-12-10",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://www.architectural-review.com/feed",
     "latestArticle": {
-      "title": "Floating neighbourhood in Babahoyo, Ecuador by Natura Futura",
-      "url": "https://www.architectural-review.com/buildings/floating-neighbourhood-in-babahoyo-ecuador-by-natura-futura",
-      "summary": "The Architectural Review Floating neighbourhood in Babahoyo, Ecuador by Natura Futura The floating neighbourhood of Las Balsas in Babahoyo, Ecuador, uses traditional building techniques to preserve t…",
-      "publishedAt": "2026-12-10T06:00:27.000Z"
+      "title": "AR House 2026 winners revealed",
+      "url": "https://www.architectural-review.com/awards/ar-house/ar-house-2026-winners-revealed",
+      "summary": "The Architectural Review AR House 2026 winners revealed O’Donnell + Tuomey’s garden studio in Dublin, Ireland, has been announced as this year’s winner of the AR House awards alongside one highly com…",
+      "publishedAt": "2026-12-14T10:13:11.000Z"
     }
   },
   "https://www.askamanager.org/": {
@@ -13101,6 +13134,17 @@
       "publishedAt": "2026-12-13T14:00:00.000Z"
     }
   },
+  "https://www.camma.com.ar/p/camma.html": {
+    "status": "success",
+    "lastPublished": "2026-12-12",
+    "feedUrl": "https://www.camma.com.ar/feeds/posts/default",
+    "latestArticle": {
+      "title": "El refugio de la inutil",
+      "url": "https://www.camma.com.ar/2026/12/el-refugio-de-la-inutil.html",
+      "summary": "Hay una pregunta que parece inevitable ¿para qué sirve? La hacemos frente a las cosas, a las actividades, incluso a nuestros propios deseos. Como si todo aquello a lo que dedicamos tiempo debiera ofr…",
+      "publishedAt": "2026-12-12T00:02:26.376Z"
+    }
+  },
   "https://www.cartoonbrew.com/": {
     "status": "success",
     "lastPublished": "2026-12-11",
@@ -13144,6 +13188,9 @@
       "summary": "This comfortable, long everyday parka is great for brief outings in the cold, though the nylon face fabric and bulky fit are poorly suited to backcountry use. The post Men’s REI Campwell Down Parka R…",
       "publishedAt": "2026-12-10T17:40:19.000Z"
     }
+  },
+  "https://www.colainsight.com/": {
+    "status": "unavailable"
   },
   "https://www.collaborativefund.com/blog/": {
     "status": "success",
@@ -13529,10 +13576,10 @@
     "lastPublished": "2026-12-14",
     "feedUrl": "https://www.ianvisits.co.uk/articles/feed/",
     "latestArticle": {
-      "title": "London’s Alleys: St Helen Place, Bishopsgate, EC3",
-      "url": "https://www.ianvisits.co.uk/articles/londons-alleys-st-helen-place-bishopsgate-ec3-92996/",
-      "summary": "This is one of those grand passages that occasionally survive in London, and it survived because a single organisation owns the entire alley. Read more ›",
-      "publishedAt": "2026-12-14T07:00:35.000Z"
+      "title": "GWR returns to public ownership with an early arrival at Paddington",
+      "url": "https://www.ianvisits.co.uk/articles/gwr-returns-to-public-ownership-with-an-early-arrival-at-paddington-94881/",
+      "summary": "The Reading service arrived wearing new Great Western branding, while a full red, white and blue makeover is already under way on the intercity fleet. Read more ›",
+      "publishedAt": "2026-12-14T10:30:10.000Z"
     }
   },
   "https://www.ibroxnoise.co.uk/": {
@@ -13575,10 +13622,10 @@
     "lastPublished": "2026-12-14",
     "feedUrl": "https://www.ispreview.co.uk/index.php/feed",
     "latestArticle": {
-      "title": "Plans approved to turn BT Tower in London into a luxury 400-room Hotel",
-      "url": "https://www.ispreview.co.uk/index.php/2026/12/plans-approved-to-turn-bt-tower-in-london-into-a-luxury-hotel.html",
-      "summary": "A couple of years have passed since UK telecoms and broadband giant BT Group sold their iconic BT Tower building in London, which is a grade II listed communications tower, to MCR Hotels for £275m. C…",
-      "publishedAt": "2026-12-14T09:00:14.000Z"
+      "title": "BT and Ciena launch UK’s first 510km intercity quantum-secure fibre optic link",
+      "url": "https://www.ispreview.co.uk/index.php/2026/12/bt-and-ciena-launch-uks-first-510km-intercity-quantum-secure-fibre-link.html",
+      "summary": "Telecoms and broadband giant BT has today announced the deployment of the “ UK’s first intercity quantum-secure connection ” using Ciena’s Waveserver high-speed encryption, which reflects a high capa…",
+      "publishedAt": "2026-12-14T10:36:40.000Z"
     }
   },
   "https://www.itsdougholland.com/": {
@@ -13652,13 +13699,13 @@
   },
   "https://www.jvt.me/posts/": {
     "status": "success",
-    "lastPublished": "2026-12-11",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://www.jvt.me/posts/feed.xml",
     "latestArticle": {
-      "title": "Gotchas with revoking GPG keys on GitHub",
-      "url": "https://www.jvt.me/posts/2026/12/11/github-gpg-revoke-gotcha/?utm_medium=rss&utm_source=rss",
-      "summary": "As noted in Who does this GPG/PGP key belong to? and Finding usages of SSH and GPG keys, and their algorithms, on GitHub , I've recently been doing some work to rotate several PGP keys. (I'll refer t…",
-      "publishedAt": "2026-12-11T12:53:02.000Z"
+      "title": "In-browser image cropping with Croppr",
+      "url": "https://www.jvt.me/posts/2026/12/14/croppr/?utm_medium=rss&utm_source=rss",
+      "summary": "🤖 This post includes some LLM-derived content 🤖 Somewhat often, I need to take a screenshot I've already taken (for instance, with scrot , or Mac's native screenshot tooling), and crop the image furt…",
+      "publishedAt": "2026-12-14T09:52:03.000Z"
     }
   },
   "https://www.labrujulaverde.com/en/": {
@@ -13666,10 +13713,10 @@
     "lastPublished": "2026-12-14",
     "feedUrl": "https://www.labrujulaverde.com/en/feed/",
     "latestArticle": {
-      "title": "Why the Persian Kings Drank Only the Water of One River — and Had It Carried in Carts Loaded with Silver",
-      "url": "https://www.labrujulaverde.com/en/2026/12/why-the-persian-kings-drank-only-the-water-of-one-river-and-had-it-carried-in-carts-loaded-with-silver/",
-      "summary": "Herodotus recounts that the king of Persia drank only the water of one river, the Choaspes, and that it was boiled and transported in silver vessels on mule-drawn carts. The ancient texts do not expl…",
-      "publishedAt": "2026-12-14T08:49:16.000Z"
+      "title": "1,600-year-old Alan settlement discovered near Madrid, with evidence of the ancient Indo-European ritual of the “porca praesentanea”",
+      "url": "https://www.labrujulaverde.com/en/2026/12/1600-year-old-alan-settlement-discovered-near-madrid-with-evidence-of-the-ancient-indo-european-ritual-of-the-porca-praesentanea/",
+      "summary": "A site in Parla, south of Madrid, has revealed a village of sunken-floored huts and tombs with non-Christian rituals from the 5th century. Its excavators cautiously attribute it to the Alans, a stepp…",
+      "publishedAt": "2026-12-14T09:56:40.000Z"
     }
   },
   "https://www.legalnomads.com/blog/": {
@@ -13688,7 +13735,7 @@
     "feedUrl": "https://leosblog.eu/sitemap.xml"
   },
   "https://www.librarian.net/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-10-22",
     "feedUrl": "https://www.librarian.net/feed/",
     "latestArticle": {
@@ -13738,7 +13785,7 @@
     "status": "unavailable"
   },
   "https://www.madornomad.com/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://www.madornomad.com/index.xml"
   },
   "https://www.manton.org/": {
@@ -13821,7 +13868,7 @@
     }
   },
   "https://www.nationalelfservice.net/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-14",
     "feedUrl": "https://www.nationalelfservice.net/feed/",
     "latestArticle": {
@@ -13840,6 +13887,16 @@
       "url": "https://www.neatorama.com/2026/10/25/The-Other-Pictures-of-Dorothea-Langes-Migrant-Mother/",
       "summary": "Miss Cellania examines the lesser-known photographs from the session that produced Dorothea Lange's Migrant Mother image.",
       "publishedAt": "2026-10-25T11:01:25.000Z"
+    }
+  },
+  "https://www.nespole.net/": {
+    "status": "success",
+    "lastPublished": "2026-12-10",
+    "feedUrl": "https://www.nespole.net/feed.xml",
+    "latestArticle": {
+      "title": "Sausage bap at Cecil’s Ice Cream & Snack Bar",
+      "url": "https://www.nespole.net/log/2026/sausage-bap/",
+      "publishedAt": "2026-12-10T11:06:56.000Z"
     }
   },
   "https://www.neverendingfootsteps.com/": {
@@ -14103,7 +14160,7 @@
     }
   },
   "https://www.retrogarden.co.uk/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://www.retrogarden.co.uk/index.xml"
   },
   "https://www.rhyswynne.co.uk/": {
@@ -14159,6 +14216,9 @@
     "status": "unavailable"
   },
   "https://www.ronny-schmidt.de/": {
+    "status": "unavailable"
+  },
+  "https://www.rowkite.com/en/compare/": {
     "status": "unavailable"
   },
   "https://www.rpgpgm.com/": {
@@ -14534,13 +14594,13 @@
   },
   "https://www.thephoblographer.com/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://www.thephoblographer.com/feed/",
     "latestArticle": {
-      "title": "Traveling With Camera Gear? Plan for Problems Before You Pack",
-      "url": "https://www.thephoblographer.com/2026/12/13/traveling-with-camera-gear-plan-for-problems-before-you-pack/",
-      "summary": "Travel is one of the best reasons to pick up a camera, and also one of the riskiest things you can do with one. Airports, train stations, hotel rooms, and rental cars all put your gear in places you …",
-      "publishedAt": "2026-12-13T18:00:00.000Z"
+      "title": "CIPA DATA: Compact Cameras Are Winning, But DSLR Sales Slide Down",
+      "url": "https://www.thephoblographer.com/2026/12/14/cipa-data-compact-cameras-are-winning-but-dslr-sales-slide-down/",
+      "summary": "The Camera & Imaging Products Association (CIPA) has revealed their October 2026 report. It appears that the market is still moving away from DSLRs towards compact cameras. Amidst this, mirrorless bo…",
+      "publishedAt": "2026-12-14T10:00:00.000Z"
     }
   },
   "https://www.theplanetd.com/": {
@@ -14974,10 +15034,10 @@
     "lastPublished": "2026-12-14",
     "feedUrl": "https://zminota.com.ua/feed/",
     "latestArticle": {
-      "title": "Платформа допомоги врятованим: оновлена версія з ШІ-помічником і кейс-менеджером",
-      "url": "https://zminota.com.ua/zminy/platforma-dopomohy-vriatovanym-onovlena-versiia-z-shi-pomichnykom-i-keis-menedzherom/",
-      "summary": "Оновлена Платформа допомоги врятованим працює в тестовому режимі: база сервісів, карта, ШІ-помічник і кейс-менеджер.",
-      "publishedAt": "2026-12-14T06:55:08.000Z"
+      "title": "Бюджет Мінвідновлення на наступний рік: 120 млрд грн, з них 60 млрд на стійкість регіонів",
+      "url": "https://zminota.com.ua/zminy/biudzhet-minvidnovlennia-na-nastupnyi-rik-120-mlrd-hrn-z-nykh-60-mlrd-na-stiikist-rehioniv/",
+      "summary": "Бюджет Мінвідновлення наступного року складе 120 млрд грн, із них 60 млрд грн на стійкість регіонів, розповів Володимир Крейденко.",
+      "publishedAt": "2026-12-14T10:45:12.000Z"
     }
   },
   "https://zomzam.com/": {

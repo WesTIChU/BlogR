@@ -525,7 +525,7 @@
     }
   },
   "https://alishawhittam.com/blog/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://alishawhittam.com/index.xml"
   },
   "https://alisonwilder.com/blog/": {
@@ -726,13 +726,13 @@
   },
   "https://anolderwomanswayoftheworld.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://anolderwomanswayoftheworld.wordpress.com/feed/",
     "latestArticle": {
-      "title": "To let his lordship cook lasagna, my pasta always turns out harder than it went in.",
-      "url": "https://anolderwomanswayoftheworld.wordpress.com/2026/12/13/to-let-his-lordship-cook-lasagna-my-pasta-always-turns-out-harder-than-it-went-in/",
-      "summary": "What’s a lesson you learned the hard way?",
-      "publishedAt": "2026-12-13T03:01:23.000Z"
+      "title": "Stephen Fry or Morgan Freeman",
+      "url": "https://anolderwomanswayoftheworld.wordpress.com/2026/12/14/stephen-fry-or-morgan-freeman/",
+      "summary": "If your life had a narrator, who would you want it to be?",
+      "publishedAt": "2026-12-14T03:22:21.000Z"
     }
   },
   "https://antharris.co/": {
@@ -1411,13 +1411,13 @@
   },
   "https://blog.computationalcomplexity.org/": {
     "status": "success",
-    "lastPublished": "2026-12-09",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://blog.computationalcomplexity.org/feeds/posts/default",
     "latestArticle": {
-      "title": "Cryptography Primer",
-      "url": "https://blog.computationalcomplexity.org/2026/12/cryptography-primer.html",
-      "summary": "On December 2, the US National Security Agency advised an immediate transition to post-quantum cryptography . On December 5, OpenAI and Anthropic issued a joint statement : In recent months, while te…",
-      "publishedAt": "2026-12-09T15:04:05.372Z"
+      "title": "Updates Needed on the Demaine-Gasarch-Hajiaghayi book",
+      "url": "https://blog.computationalcomplexity.org/2026/12/updates-needed-on-demaine-gasarch.html",
+      "summary": "For this post, unless otherwise noted, I will assume 1) that everything OpenAI and Anthropic claim to have proved was in fact proved, and 2) that all of the proofs will eventually be understood by hu…",
+      "publishedAt": "2026-12-14T03:15:47.541Z"
     }
   },
   "https://blog.dreamcs6.com/": {
@@ -2121,13 +2121,13 @@
   },
   "https://ceritauntukesok.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://ceritauntukesok.wordpress.com/feed/",
     "latestArticle": {
-      "title": "A RULER, A RASTER, AND A HARD LESSON",
-      "url": "https://ceritauntukesok.wordpress.com/2026/12/13/a-ruler-a-raster-and-a-hard-lesson/",
-      "summary": "What’s a lesson you learned the hard way? You know what’s painful? Having to learn something the hard way, especially when you know damn well you could have avoided all that trouble if you had just b…",
-      "publishedAt": "2026-12-13T03:21:11.000Z"
+      "title": "IF MY LIFE HAD A NATIONAL GEOGRAPHIC NARRATOR",
+      "url": "https://ceritauntukesok.wordpress.com/2026/12/14/if-my-life-had-a-national-geographic-narrator/",
+      "summary": "If your life had a narrator, who would you want it to be? Have you ever watched those wildlife documentaries on National Geographic or Discovery Channel? Man, they’re so damn entertaining. It’s not j…",
+      "publishedAt": "2026-12-14T03:41:49.000Z"
     }
   },
   "https://channel87uhf.com/": {
@@ -2760,10 +2760,10 @@
     "lastPublished": "2026-12-14",
     "feedUrl": "https://cryptonews.mobile/feed.xml",
     "latestArticle": {
-      "title": "BNB Chain opens Devnet-3 for its new layer 1, retiring Devnet-2",
-      "url": "https://cryptonews.mobile/news/bnb-chain-devnet-3-new-layer-1-opens",
-      "summary": "BNB Chain opened Devnet-3 for its separate new layer 1 at 02:00 UTC on December 14, 2026, and deprecated Devnet-2. Test BNB left behind is lost, contracts must be redeployed, and builders can now tes…",
-      "publishedAt": "2026-12-14T02:05:02.000Z"
+      "title": "Dormant Bitcoin address moves 3,901 BTC after six years",
+      "url": "https://cryptonews.mobile/news/dormant-bitcoin-address-moves-3901-btc",
+      "summary": "A Bitcoin address untouched since May 2020 sent its full 3,900.91 BTC, about $186 million, to a fresh address at 22:27 UTC on December 13, with no onward move confirmed.",
+      "publishedAt": "2026-12-14T03:35:02.000Z"
     }
   },
   "https://css-tricks.com/": {
@@ -2908,7 +2908,7 @@
     }
   },
   "https://davidgerard.co.uk/blockchain/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-07",
     "feedUrl": "https://davidgerard.co.uk/blockchain/feed/",
     "latestArticle": {
@@ -3467,7 +3467,7 @@
     "status": "unavailable"
   },
   "https://ejesim.com/blog/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://ejesim.com/index.xml"
   },
   "https://eklausmeier.goip.de/": {
@@ -3663,13 +3663,13 @@
   },
   "https://fangirlish.com/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://fangirlish.com/feed/",
     "latestArticle": {
-      "title": "Jonah Hauer-King Is Booked & Busy",
-      "url": "https://fangirlish.com/2026/12/13/jonah-hauer-king-is-booked-busy/",
-      "summary": "We're loving that Prince Eric has booked some new roles, because we're fangirling over Jonah Hauer King. His latest role.. The post Jonah Hauer-King Is Booked & Busy appeared first on Fangirlish .",
-      "publishedAt": "2026-12-13T22:00:00.000Z"
+      "title": "The Gilded Age Season 4, Episode 7 Review: ‘Vive la Révolution!’",
+      "url": "https://fangirlish.com/2026/12/13/the-gilded-age-season-4-episode-7-review-vive-la-revolution/",
+      "summary": "We were in the thick of the drama on the last episode of The Gilded Age. George Russell (Morgan Spector) was detoxing. Marian’s (Louisa Jacobson) aunts found out she is pregnant out of wedlock. Glady…",
+      "publishedAt": "2026-12-14T03:00:00.000Z"
     }
   },
   "https://favicon.now/": {
@@ -4001,7 +4001,7 @@
     }
   },
   "https://gardenrant.com/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://gardenrant.com/index.xml"
   },
   "https://gardenstaterockhound.wordpress.com/": {
@@ -5235,13 +5235,13 @@
   },
   "https://jixifox.me/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://jixifox.me/feed/",
     "latestArticle": {
-      "title": "absolutely just in case",
-      "url": "https://jixifox.me/2026/12/12/absolutely-just-in-case/?utm_source=rss&utm_medium=rss&utm_campaign=absolutely-just-in-case",
-      "summary": "in case you couldn’t reach mei deleted you not by accidenti figured severed tieswould suit us bestand i am dressedfor the occasion jixi fox 🦊 The post absolutely just in case first appeared on JixiFo…",
-      "publishedAt": "2026-12-13T04:33:55.000Z"
+      "title": "there are ways",
+      "url": "https://jixifox.me/2026/12/13/there-are-ways/?utm_source=rss&utm_medium=rss&utm_campaign=there-are-ways",
+      "summary": "waves crashing onto the shorekeys shaking as unlocking doorsthere are ways to sayi love you in so many other ways jixi fox 🦊 The post there are ways first appeared on JixiFox .",
+      "publishedAt": "2026-12-14T03:11:41.000Z"
     }
   },
   "https://jlopes.eu/": {
@@ -5267,7 +5267,7 @@
     }
   },
   "https://joegardener.com/blog/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://joegardener.com/index.xml"
   },
   "https://joelchrono.xyz/": {
@@ -5700,13 +5700,13 @@
   },
   "https://kittandditakeonlife.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://kittandditakeonlife.wordpress.com/feed/",
     "latestArticle": {
-      "title": "December 12, 2026… weird day…",
-      "url": "https://kittandditakeonlife.wordpress.com/2026/12/12/december-12-2026-weird-day/",
-      "summary": "Not bad in anyway. Just weird. It started when I woke up. I would have sworn the clock said 7:16am. I got out of bed quick because I had some things to do before my son and husband got up. When I loo…",
-      "publishedAt": "2026-12-13T03:31:47.000Z"
+      "title": "December 13, 2026 … relax and do nothing…",
+      "url": "https://kittandditakeonlife.wordpress.com/2026/12/13/december-13-2026-relax-and-do-nothing/",
+      "summary": "That was me today. For about 30 minutes had an inkling of a thought of a want to do something. But I really didn’t want too. Lol Today I played games on my phone. Of corse I read. Then I watched the …",
+      "publishedAt": "2026-12-14T03:35:20.000Z"
     }
   },
   "https://kmflett.blog/": {
@@ -6025,13 +6025,13 @@
   },
   "https://lifeandbrains.com/": {
     "status": "success",
-    "lastPublished": "2026-12-09",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://lifeandbrains.com/feed/",
     "latestArticle": {
-      "title": "Day 578, Counting The Broken Horseshoes.",
-      "url": "https://lifeandbrains.com/2026/12/08/day-578-counting-the-broken-horseshoes/",
-      "summary": "With the glowing iron and hammer head littered with the glowing fragments of the casted horseshoe, the future seen by the cast of our Ginger and Seal Point cat is seeing the future of the trade and c…",
-      "publishedAt": "2026-12-09T03:01:23.000Z"
+      "title": "Day 579, It Is Not The Why, It Is The Why Not.",
+      "url": "https://lifeandbrains.com/2026/12/13/day-579-it-is-not-the-why-it-is-the-why-not/",
+      "summary": "Into the pondering I go thinking of the reasons of the rise in crime. I have thought more and more about the reasons and to be honest this is not the best way to put it, It is not the why, It is the …",
+      "publishedAt": "2026-12-14T03:20:33.000Z"
     }
   },
   "https://lifeinaword.com/": {
@@ -6061,13 +6061,13 @@
   },
   "https://liliflorida.com/": {
     "status": "success",
-    "lastPublished": "2026-12-10",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://liliflorida.com/feed/",
     "latestArticle": {
-      "title": "What’s the best self-help book of all time?",
-      "url": "https://liliflorida.com/2026/12/09/whats-the-best-self-help-book-of-all-time/",
-      "summary": "The Teaching of Buddha is good. I am not a religious person. I just want to be peaceful. This book explains the life story of Buddha and the core of Buddhism. While traveling in Japan, I stayed two n…",
-      "publishedAt": "2026-12-10T03:02:18.000Z"
+      "title": "Huis Ten Bosch【3】",
+      "url": "https://liliflorida.com/2026/12/13/huis-ten-bosch-nagasaki-japan-3/",
+      "summary": "I took photos at Huis Ten Bosch. My favorite is the rose garden. National Rose Day is celebrated on the second Saturday in June. In Japan, Rose Day is June 2. Roses are so beautiful. Huis Ten Bosch：1…",
+      "publishedAt": "2026-12-14T03:02:06.000Z"
     }
   },
   "https://lillianthehomepoet.com/": {
@@ -6160,7 +6160,7 @@
   },
   "https://livelaugh.blog/": {
     "status": "success",
-    "lastPublished": "2026-12-08",
+    "lastPublished": "2026-12-13",
     "feedUrl": "https://livelaugh.blog/rss.xml"
   },
   "https://livenowherenow.com/en": {
@@ -6491,13 +6491,13 @@
   },
   "https://marichulambino.com/": {
     "status": "success",
-    "lastPublished": "2026-12-12",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://marichulambino.com/feed/",
     "latestArticle": {
-      "title": "Take pack walks! Join the Friends of Campus Animals of the University of the Philippines (FOCA-UP) pack walk every Saturday! (photo/TikTok vid from this packwalk this morning 8am)",
-      "url": "https://marichulambino.com/2026/12/12/take-pack-walks-join-the-friends-of-campus-animals-of-the-university-of-the-philippines-foca-up-pack-walk-every-saturday-photo-tiktok-vid-from-this-packwalk-this-morning-8am/",
-      "summary": "Answer to WordPress Prompt: Take pack walks! Join the Friends of Campus Animals of the University of the Philippines (FOCA-UP) pack walk every Saturday! (photo/TikTok vid from this packwalk this morn…",
-      "publishedAt": "2026-12-12T09:48:59.000Z"
+      "title": "Hopeful Voices. Hopeful Christmas Greetings from the Squishy-Giggly UPCMC Law on Media and Comm Wednesday Classes, University of the Philippines Diliman College of Media and Communication",
+      "url": "https://marichulambino.com/2026/12/14/hopeful-voices-hopeful-christmas-greetings-from-the-squishy-giggly-upcmc-law-on-media-and-comm-wednesday-classes-university-of-the-philippines-diliman-college-of-media-and-communication/",
+      "summary": "Answer to WordPress Prompt: Hopeful Voices. Hopeful Christmas Greetings from the Squishy-Giggly UPCMC Law on Media and Comm Wednesday Classes University of the Philippines Diliman College of Media an…",
+      "publishedAt": "2026-12-14T03:34:09.000Z"
     }
   },
   "https://marinehowto.com/": {
@@ -6809,13 +6809,13 @@
   },
   "https://mindfulchapters.com/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://mindfulchapters.com/feed/",
     "latestArticle": {
-      "title": "An Urgent Appointment With Absolutely Nothing!",
-      "url": "https://mindfulchapters.com/2026/12/13/i-was-in-a-hurry-even-the-birds-werent/",
-      "summary": "We rush through breakfast, race against traffic, chase deadlines and even turn holidays into military operations! But one little bird at a traffic signal made me realise something important: life isn…",
-      "publishedAt": "2026-12-13T05:03:05.000Z"
+      "title": "“Lights, Camera… What Am I Doing?” 😂",
+      "url": "https://mindfulchapters.com/2026/12/14/my-life-a-documentary-nobody-asked-for/",
+      "summary": "If my life had a narrator, I'd hire a wildlife documentary host, a dramatic sports commentator and a judgmental GPS. Ordinary life would never sound the same again.",
+      "publishedAt": "2026-12-14T03:01:45.000Z"
     }
   },
   "https://mindfulmary.org/": {
@@ -7209,10 +7209,10 @@
     "lastPublished": "2026-12-14",
     "feedUrl": "https://musingsbydoddzilla.org/feed/",
     "latestArticle": {
-      "title": "Finals week free verse",
-      "url": "https://musingsbydoddzilla.org/2026/12/13/finals-week-free-verse/",
-      "summary": "And so it begins The beginning of the end The impending conclusion of another chapter Not an ultimate destination But the turning of the page As we write the final words to this year’s chapter How do…",
-      "publishedAt": "2026-12-14T02:24:45.000Z"
+      "title": "Leap of faith-2025 advent day 14",
+      "url": "https://musingsbydoddzilla.org/2026/12/13/leap-of-faith/",
+      "summary": "Rejoice always they said Pray without ceasing Let your faith keep increasing day after day It seems at face value So unrealistic How could we possibly remain in that place When the weight of the worl…",
+      "publishedAt": "2026-12-14T03:24:27.000Z"
     }
   },
   "https://musingsofanoldfart.wordpress.com/": {
@@ -7508,7 +7508,7 @@
     }
   },
   "https://netzhi.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-04",
     "feedUrl": "https://netzhi.com/feed/",
     "latestArticle": {
@@ -8182,13 +8182,13 @@
   },
   "https://penelopescott13.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-12",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://penelopescott13.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Failure to Launch…",
-      "url": "https://penelopescott13.wordpress.com/2026/12/12/failure-to-launch/",
-      "summary": "You’re writing your autobiography. What’s your opening sentence? Life, trauma, chronic illness I always feel like while I live, have done many things and most of all survived the biggest thing is a f…",
-      "publishedAt": "2026-12-12T02:37:53.000Z"
+      "title": "Holidays and Watching Your Kids grow up.",
+      "url": "https://penelopescott13.wordpress.com/2026/12/14/holidays-and-watching-your-kids-grow-up/",
+      "summary": "I have loved every single stage of Watching my daughter grow up. In recent months she has matured in such a way that the sweet innocence of a little girl is fading. While she is only 8 there has been…",
+      "publishedAt": "2026-12-14T02:59:59.000Z"
     }
   },
   "https://pennedconnections.wordpress.com/": {
@@ -8235,7 +8235,7 @@
   },
   "https://personalsit.es/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://personalsit.es/feed/all.xml"
   },
   "https://petersnextchapter.blog/": {
@@ -9043,13 +9043,13 @@
   },
   "https://repairmeyourself.com/appliance-age-calculator/": {
     "status": "success",
-    "lastPublished": "2026-12-12",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://repairmeyourself.com/feed/",
     "latestArticle": {
-      "title": "AEG Dishwasher Symbols: Every Light and Programme Explained",
-      "url": "https://repairmeyourself.com/aeg-dishwasher-symbols/",
-      "summary": "AEG dishwasher symbols split into two jobs: lights that ask you for salt, rinse aid or a clean, and icons that pick a wash.… The post AEG Dishwasher Symbols: Every Light and Programme Explained appea…",
-      "publishedAt": "2026-12-12T00:00:00.000Z"
+      "title": "Zanussi Dishwasher Symbols: Lights, Programmes and Options",
+      "url": "https://repairmeyourself.com/zanussi-dishwasher-symbols/",
+      "summary": "A Zanussi dishwasher’s salt and rinse aid lights mean a dispenser needs refilling. The cleaning, rinsing and drying lights only mark the phase that’s… The post Zanussi Dishwasher Symbols: Lights, Pro…",
+      "publishedAt": "2026-12-14T03:00:00.000Z"
     }
   },
   "https://replicate.com/blog": {
@@ -9488,13 +9488,13 @@
   },
   "https://rutheh.com/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://rutheh.com/feed/",
     "latestArticle": {
-      "title": "Silent Sunday",
-      "url": "https://rutheh.com/2026/12/12/silent-sunday-208/",
-      "summary": "Photographed by granddaughter Prema (11)",
-      "publishedAt": "2026-12-13T04:01:27.000Z"
+      "title": "My Grandson Jack Found This",
+      "url": "https://rutheh.com/2026/12/13/my-grandson-jack-found-this/",
+      "summary": "In the West Village. NYC. and shared it with me. I love that someone left a little yellow duck on that door handle. The vehicle almost looks like an armored car but I guess it’s a jeep?",
+      "publishedAt": "2026-12-14T03:46:03.000Z"
     }
   },
   "https://ruvan.one/": {
@@ -10176,13 +10176,13 @@
   },
   "https://smallmariofindings.tumblr.com/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://smallmariofindings.tumblr.com/rss",
     "latestArticle": {
-      "title": "Top: the cover of the second (and final) issue of Nintendo Comics System, a magazine that compiled&hellip;",
-      "url": "https://smallmariofindings.tumblr.com/post/835927512949424128",
-      "summary": "Top: the cover of the second (and final) issue of Nintendo Comics System, a magazine that compiled the licensed Nintendo Valiant comics in 1990. Bottom: zooming in on the Mario part of the illustrati…",
-      "publishedAt": "2026-12-13T22:56:39.000Z"
+      "title": "Officially licensed 2004 Super Mario Bros. keychain from Japan, featuring a unique coloration of the&hellip;",
+      "url": "https://smallmariofindings.tumblr.com/post/835935564697157632",
+      "summary": "Officially licensed 2004 Super Mario Bros. keychain from Japan, featuring a unique coloration of the Small Mario sprite from that game. While it at first appears to resemble the “30th Anniversary Mar…",
+      "publishedAt": "2026-12-14T01:04:38.000Z"
     }
   },
   "https://smallobservations.net/": {
@@ -10423,12 +10423,13 @@
   },
   "https://stoprightnowandreadmyblog.blog/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://stoprightnowandreadmyblog.blog/feed/",
     "latestArticle": {
-      "url": "https://stoprightnowandreadmyblog.blog/2026/12/13/1283/",
-      "summary": "What’s a lesson you learned the hard way? Patience. And I’m still learning 😀",
-      "publishedAt": "2026-12-13T18:59:54.000Z"
+      "title": "Soup Snakes",
+      "url": "https://stoprightnowandreadmyblog.blog/2026/12/13/soup-snakes-3/",
+      "summary": "Good morning lovers.🪻💜 December 14th, 2025 Everything and everyone around me has asked me to slow down this December. I’ve been working on that for a bit now, but it definitely feels easier and nicer…",
+      "publishedAt": "2026-12-14T02:57:57.000Z"
     }
   },
   "https://storiesfromoffthegrid.wordpress.com/": {
@@ -10779,7 +10780,7 @@
     }
   },
   "https://tellyspotting.kera.org/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-30",
     "feedUrl": "https://tellyspotting.kera.org/feed/",
     "latestArticle": {
@@ -11209,13 +11210,13 @@
   },
   "https://thehermitsrest.blog/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://thehermitsrest.blog/feed/",
     "latestArticle": {
-      "title": "A day in my cocoon",
-      "url": "https://thehermitsrest.blog/2026/12/12/a-day-in-my-cocoon/",
-      "summary": "Today I had a lot of chores and indulgence on the agenda, so I didn’t leave the property, even though I could have. Too busy with laundry and animal chores. Sometimes it’s nice to just tidy things up…",
-      "publishedAt": "2026-12-13T04:05:58.000Z"
+      "title": "Kind does not pay but crochet helps",
+      "url": "https://thehermitsrest.blog/2026/12/13/kind-does-not-pay-but-crochet-helps/",
+      "summary": "What’s a lesson you learned the hard way? I’ve learned a very hard lesson from being soft-hearted and wanting to help people who are hurting. I repeatedly experienced the hurtful consequences of peop…",
+      "publishedAt": "2026-12-14T03:08:45.000Z"
     }
   },
   "https://thehighburylibrary.com/": {
@@ -11750,7 +11751,7 @@
     }
   },
   "https://thoughts.uncountable.uk/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://thoughts.uncountable.uk/index.xml"
   },
   "https://threwmikeseyez.com/": {
@@ -11980,13 +11981,13 @@
   },
   "https://trendgridnews.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-11",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://trendgridnews.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Why OpenAI, Anthropic and Google Want Post-Quantum Cryptography Faster: A Beginner’s Guide",
-      "url": "https://trendgridnews.wordpress.com/2026/12/11/post-quantum-cryptography-openai-anthropic-december-2026-guide/",
-      "summary": "OpenAI, Anthropic and other tech companies are accelerating post-quantum security migration. What the December 2026 announcements mean, what NIST standardized and what to do.",
-      "publishedAt": "2026-12-11T15:30:00.000Z"
+      "title": "Google AX Explained: How AI Agent Workloads Move From a Laptop to Kubernetes",
+      "url": "https://trendgridnews.wordpress.com/2026/12/14/google-ax-agent-executor-kubernetes-explained/",
+      "summary": "Google's December 10 developer walkthrough explains how AX helps run AI agent workloads locally and on Kubernetes. Learn the architecture, costs and limits.",
+      "publishedAt": "2026-12-14T03:10:08.000Z"
     }
   },
   "https://trendsfaq.com/": {
@@ -12023,7 +12024,7 @@
     }
   },
   "https://trueadventureseeker.com/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://trueadventureseeker.com/index.xml"
   },
   "https://ttdlabyrinth.wordpress.com/": {
@@ -12639,10 +12640,10 @@
     "lastPublished": "2026-12-14",
     "feedUrl": "https://www.6wire.ca/feeds/posts/default",
     "latestArticle": {
-      "title": "TRCA Issues Flood Outlook for Toronto as Up to 50 mm of Rain Is Forecast",
-      "url": "https://www.6wire.ca/2026/12/trca-flood-outlook-toronto-rain.html",
-      "summary": "Photo: Bryce Edwards / Wikimedia Commons , CC BY 2.0 . File photo taken in Toronto in 2009, cropped and logo added. TRCA, the region's conservation authority for Toronto-area watersheds, is warning p…",
-      "publishedAt": "2026-12-14T02:44:56.749Z"
+      "title": "Two-Alarm Fire Hits North York Auto Shop Near Sheppard and Longmore; No Injuries Reported",
+      "url": "https://www.6wire.ca/2026/12/willowdale-auto-shop-fire.html",
+      "summary": "Photo: PvOberstein / Wikimedia Commons , CC0 . File photo of a Toronto Fire Services truck, not from the scene; cropped and logo added. An auto shop in North York caught fire on Sunday night, and par…",
+      "publishedAt": "2026-12-14T03:15:28.069Z"
     }
   },
   "https://www.actionfigurebarbecue.com/": {
@@ -12959,13 +12960,13 @@
   },
   "https://www.cleverdude.com/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://www.cleverdude.com/feed/",
     "latestArticle": {
-      "title": "Think You Own the Digital Movies You’ve Purchased? Why It’s Still Worth Keeping a DVD or Blu-ray Player",
-      "url": "https://www.cleverdude.com/content/buying-digital-movies-vs-owning-dvds-blu-rays/",
-      "summary": "Somewhere in your house, there’s probably a stack of DVDs you haven’t touched in years. Maybe there’s an old Blu-ray player collecting dust beneath the television, too. With practically everything av…",
-      "publishedAt": "2026-12-13T20:51:32.000Z"
+      "title": "Gas Up and Go: 7 Scenic U.S. Road Trips You Can Do in a Weekend",
+      "url": "https://www.cleverdude.com/content/gas-up-and-go-7-scenic-u-s-road-trips-you-can-do-in-a-weekend/",
+      "summary": "This article was graciously made possible by the support of Cozy Cozy. Sometimes, a full vacation isn’t in the cards—but that doesn’t mean you can’t escape for a couple of days. The U.S. is filled wi…",
+      "publishedAt": "2026-12-14T00:02:07.000Z"
     }
   },
   "https://www.cleverhiker.com/blog": {
@@ -13116,13 +13117,13 @@
   },
   "https://www.disneytouristblog.com/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://www.disneytouristblog.com/feed/",
     "latestArticle": {
-      "title": "Disney World’s Most Underrated Christmas Experience Is at Animal Kingdom",
-      "url": "https://www.disneytouristblog.com/disney-worlds-most-underrated-christmas-experience-is-at-animal-kingdom/",
-      "summary": "Walt Disney World is at its best when it evokes an emotional response, gets guests to suspend disbelief, or creates a connection to others. It’s exceedingly rare to have all three in a single experie…",
-      "publishedAt": "2026-12-13T23:45:38.000Z"
+      "title": "Extinct Disneyland Attractions We Want Back, Some of Which Could Actually Return",
+      "url": "https://www.disneytouristblog.com/extinct-disneyland-attractions-we-want-back-some-of-which-could-actually-return/",
+      "summary": "The ‘Defunct Disney’ genre has gone mainstream, and for good reason. There are a lot of great extinct attractions, along with more than a few questionable ones, that have developed their own loyal fa…",
+      "publishedAt": "2026-12-14T03:26:58.000Z"
     }
   },
   "https://www.dutchgenealogy.nl/blog/": {
@@ -13522,7 +13523,7 @@
     "feedUrl": "https://leosblog.eu/sitemap.xml"
   },
   "https://www.librarian.net/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-10-22",
     "feedUrl": "https://www.librarian.net/feed/",
     "latestArticle": {
@@ -13569,7 +13570,7 @@
     }
   },
   "https://www.madornomad.com/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://www.madornomad.com/index.xml"
   },
   "https://www.manton.org/": {
@@ -13577,9 +13578,9 @@
     "lastPublished": "2026-12-14",
     "feedUrl": "https://www.manton.org/feed.xml",
     "latestArticle": {
-      "url": "https://www.manton.org/2026/12/13/another-ornament-for-day-of.html",
-      "summary": "Another ornament for day 6 of the photo challenge, “handmade”. 🎄",
-      "publishedAt": "2026-12-14T02:09:58.000Z"
+      "url": "https://www.manton.org/2026/12/13/great-second-half-and-ot.html",
+      "summary": "Great second half and OT for the Spurs tonight after being down 24. Amazing game from Gillespie shooting out of his mind. Guess we’ll be seeing more of him this season! Wemby not bad either with 46 p…",
+      "publishedAt": "2026-12-14T02:53:00.000Z"
     }
   },
   "https://www.manunitedblogs.com/": {
@@ -13934,7 +13935,7 @@
     }
   },
   "https://www.retrogarden.co.uk/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://www.retrogarden.co.uk/index.xml"
   },
   "https://www.rhyswynne.co.uk/": {
@@ -14325,10 +14326,10 @@
     "lastPublished": "2026-12-14",
     "feedUrl": "https://www.themovieblog.com/feed/",
     "latestArticle": {
-      "title": "Dragon Ball Super: Beerus Episode 9 Clash F Synopsis and Stills Released",
-      "url": "https://www.themovieblog.com/2026/12/dragon-ball-super-beerus-episode-9-clash-f-synopsis-and-stills-released/",
-      "summary": "The latest episode of the enhanced edition of Dragon Ball Super: Beerus has arrived, bringing fans closer to the fated battle between iconic rivals. The post Dragon Ball Super: Beerus Episode 9 Clash…",
-      "publishedAt": "2026-12-14T02:12:00.000Z"
+      "title": "Kountry Wayne and Coco Jones Celebrate Upcoming Romantic Comedy That’s Her",
+      "url": "https://www.themovieblog.com/2026/12/kountry-wayne-coco-jones-thats-her-celebration/",
+      "summary": "The cast and crew of the upcoming romantic comedy That's Her gathered in Los Angeles to celebrate the film's official campaign launch. The post Kountry Wayne and Coco Jones Celebrate Upcoming Romanti…",
+      "publishedAt": "2026-12-14T02:48:00.000Z"
     }
   },
   "https://www.themovieboards.net/": {
@@ -14344,12 +14345,12 @@
   },
   "https://www.thenewestrant.com/": {
     "status": "success",
-    "lastPublished": "2026-12-12",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://www.thenewestrant.com/rss.xml",
     "latestArticle": {
-      "title": "\"The Power Fantasy,\" Returns With a Stellar 17th Issue",
-      "summary": "I've written multiple times about my great enjoyment of, \"The Power Fantasy,\" which is published by Image Comics. From a first issue that gripped me to an amazing 16th issue that seemed like a possib…",
-      "publishedAt": "2026-12-12T20:54:59.000Z"
+      "title": "This Year's Final ToyMan Show Was Excellent",
+      "summary": "Today was the last ToyMan show of 2026. There's no need to be too sad, however, as the next one will be here before we know it on January 10th, 2027. The show was packed full of vendors selling every…",
+      "publishedAt": "2026-12-14T02:49:26.000Z"
     }
   },
   "https://www.thephoblographer.com/": {
@@ -14513,13 +14514,13 @@
   },
   "https://www.web-goddess.org/": {
     "status": "success",
-    "lastPublished": "2026-12-13",
+    "lastPublished": "2026-12-14",
     "feedUrl": "https://www.web-goddess.org/feed",
     "latestArticle": {
-      "title": "Blockin’ bots ballistically",
-      "url": "https://www.web-goddess.org/archive/96170",
-      "summary": "Last month I was excited to see Terence’s post Blunt Banhammer Blocks Basic Bots Ballistically. It’s a simple idea: create a honeypot directory on your site; disallow access to it in your robots.txt;…",
-      "publishedAt": "2026-12-13T04:52:25.000Z"
+      "title": "Epic NZ Trip: Day 8 (Taieri Gorge)",
+      "url": "https://www.web-goddess.org/archive/96016",
+      "summary": "Day 8 of our trip involved a small return trip on the Taieri Gorge Scenic Train. We headed back to the railway station and took a proper selfie out in front. Honestly, the inside is really cool too! …",
+      "publishedAt": "2026-12-14T03:05:28.000Z"
     }
   },
   "https://www.web3isgoinggreat.com/": {

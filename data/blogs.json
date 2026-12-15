@@ -311,7 +311,7 @@
     "country": null,
     "subcategory": "History & Heritage",
     "clicks": 32,
-    "reliableClicks": 0
+    "reliableClicks": 1
   },
   {
     "name": "Liberal England",
@@ -469,7 +469,7 @@
     "country": null,
     "subcategory": "History & Heritage",
     "clicks": 56,
-    "reliableClicks": 0
+    "reliableClicks": 1
   },
   {
     "name": "The Empty City",
@@ -4375,7 +4375,7 @@
     "addedAt": "2026-10-09T15:36:39.193Z",
     "country": null,
     "clicks": 281,
-    "reliableClicks": 0
+    "reliableClicks": 1
   },
   {
     "name": "LWN.net",
@@ -10333,7 +10333,7 @@
     "addedDate": "2026-10-22",
     "addedAt": "2026-10-22T00:00:00.000Z",
     "clicks": 37,
-    "reliableClicks": 0
+    "reliableClicks": 1
   },
   {
     "name": "designswarm",
@@ -10573,7 +10573,7 @@
     "addedDate": "2026-10-23",
     "addedAt": "2026-10-23T15:31:28.468Z",
     "clicks": 62,
-    "reliableClicks": 0
+    "reliableClicks": 2
   },
   {
     "name": "Hackaday",
@@ -13452,7 +13452,7 @@
     "addedDate": "2026-11-06",
     "addedAt": "2026-11-06T09:00:00.000Z",
     "clicks": 24,
-    "reliableClicks": 1
+    "reliableClicks": 2
   },
   {
     "name": "Writers Without Money",
@@ -20633,7 +20633,8 @@
     "favourite": false,
     "noLongerUpdated": false,
     "clicks": 0,
-    "addedAt": "2026-12-14T10:07:32.000Z"
+    "addedAt": "2026-12-14T10:07:32.000Z",
+    "reliableClicks": 0
   },
   {
     "name": "Appunti di Zelda",
@@ -20648,7 +20649,8 @@
     "favourite": false,
     "noLongerUpdated": false,
     "clicks": 0,
-    "addedAt": "2026-12-14T10:07:32.000Z"
+    "addedAt": "2026-12-14T10:07:32.000Z",
+    "reliableClicks": 0
   },
   {
     "name": "iVikrant",
@@ -20663,7 +20665,8 @@
     "favourite": false,
     "noLongerUpdated": false,
     "clicks": 0,
-    "addedAt": "2026-12-14T10:07:32.000Z"
+    "addedAt": "2026-12-14T10:07:32.000Z",
+    "reliableClicks": 0
   },
   {
     "name": "Days of Code Journal",
@@ -20677,7 +20680,8 @@
     "favourite": false,
     "noLongerUpdated": false,
     "clicks": 0,
-    "addedAt": "2026-12-14T10:07:32.000Z"
+    "addedAt": "2026-12-14T10:07:32.000Z",
+    "reliableClicks": 0
   },
   {
     "name": "Lukas Marquardt",
@@ -20691,7 +20695,8 @@
     "favourite": false,
     "noLongerUpdated": false,
     "clicks": 0,
-    "addedAt": "2026-12-14T10:07:32.000Z"
+    "addedAt": "2026-12-14T10:07:32.000Z",
+    "reliableClicks": 0
   },
   {
     "name": "BeeOnTourWithUs",
@@ -20706,7 +20711,8 @@
     "favourite": false,
     "noLongerUpdated": false,
     "clicks": 0,
-    "addedAt": "2026-12-14T10:07:32.000Z"
+    "addedAt": "2026-12-14T10:07:32.000Z",
+    "reliableClicks": 0
   },
   {
     "name": "RPGPGM.COM",
@@ -20721,7 +20727,8 @@
     "favourite": false,
     "noLongerUpdated": false,
     "clicks": 0,
-    "addedAt": "2026-12-14T10:07:32.000Z"
+    "addedAt": "2026-12-14T10:07:32.000Z",
+    "reliableClicks": 0
   },
   {
     "name": "Hey, Miss J!",
@@ -20864,7 +20871,7 @@
     "noLongerUpdated": false,
     "addedDate": "2026-12-14",
     "clicks": 0,
-    "reliableClicks": 0,
+    "reliableClicks": 2,
     "addedAt": "2026-12-14T10:27:00.000Z"
   },
   {
@@ -21074,7 +21081,7 @@
     "addedDate": "2026-12-14",
     "addedAt": "2026-12-14T11:41:48.140Z",
     "clicks": 0,
-    "reliableClicks": 0
+    "reliableClicks": 1
   },
   {
     "name": "The Lilly That Grows Every Day",
@@ -21138,6 +21145,6 @@
     "addedDate": "2026-12-14",
     "addedAt": "2026-12-14T11:41:48.144Z",
     "clicks": 0,
-    "reliableClicks": 0
+    "reliableClicks": 1
   }
 ]

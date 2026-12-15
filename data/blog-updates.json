@@ -402,8 +402,8 @@
   },
   "https://davidgerard.co.uk/blockchain/": {
     "lastPublished": "2026-12-07",
-    "lastChecked": "2026-12-15T19:44:34.807Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
+    "status": "success",
     "feedUrl": "https://davidgerard.co.uk/blockchain/feed/",
     "latestArticle": {
       "title": "AI cracks bitcoin — SELL SELL SELL! Or maybe not",
@@ -496,14 +496,14 @@
   },
   "https://alis.me/": {
     "lastPublished": "2026-12-15",
-    "lastChecked": "2026-12-15T21:44:31.005Z",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://alis.me/feed/",
     "latestArticle": {
-      "title": "Wednesday @ 8:24 am",
-      "url": "https://alis.me/x/wednesday-824-am-2/",
-      "summary": "Disney's Snow White, lol. (It was very, very definitely a re-screening... but still.)RE: https://fandom.ink/@Fragglemuppet/1177922353803584",
-      "publishedAt": "2026-12-15T21:24:00.000Z"
+      "title": "Wednesday @ 9:36 am",
+      "url": "https://alis.me/x/wednesday-936-am-3/",
+      "summary": "> Nobody really sets out to make something that’s truly vulgar. Reading this in like the first paragraph of an interview and it’s li",
+      "publishedAt": "2026-12-15T22:36:43.000Z"
     }
   },
   "https://alisonwilder.com/blog/": {
@@ -728,9 +728,9 @@
   },
   "https://cassidoo.co/blog/": {
     "lastPublished": "2026-12-14",
-    "lastChecked": "2026-12-15T00:44:28.235Z",
-    "status": "success",
-    "feedUrl": "https://cassidoo.co/rss.xml",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
+    "status": "unknown",
+    "feedUrl": "https://cassidoo.co/favicon.ico",
     "latestArticle": {
       "title": "Comparing analytics services: Fathom vs. NeatStats",
       "url": "https://cassidoo.co/post/fathom-vs-neatstats/",
@@ -1780,8 +1780,8 @@
   },
   "https://www.ispreview.co.uk/": {
     "lastPublished": "2026-12-15",
-    "lastChecked": "2026-12-15T22:44:32.585Z",
-    "status": "success",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
+    "status": "unavailable",
     "feedUrl": "https://www.ispreview.co.uk/index.php/feed",
     "latestArticle": {
       "title": "Guernsey telecoms provider Sure loses appeal over GCRA license fee hike",
@@ -1803,14 +1803,14 @@
   },
   "https://www.jvt.me/posts/": {
     "lastPublished": "2026-12-15",
-    "lastChecked": "2026-12-15T09:44:31.259Z",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://www.jvt.me/posts/feed.xml",
     "latestArticle": {
-      "title": "Using Renovate to update `LinkedIn-Version` headers",
-      "url": "https://www.jvt.me/posts/2026/12/15/renovate-linkedin-version/?utm_medium=rss&utm_source=rss",
-      "summary": "🤖 This post includes some LLM-derived content 🤖 If you're working on integrating with LinkedIn's Marketing APIs - as I you may be if you're cross-posting your content to LinkedIn - you may find that …",
-      "publishedAt": "2026-12-15T09:06:20.000Z"
+      "title": "Encoding/decoding text for a JSON string on the command-line (with Ruby)",
+      "url": "https://www.jvt.me/posts/2026/12/15/json-string-ruby/?utm_medium=rss&utm_source=rss",
+      "summary": "Every so often, I need to take a string like the following: > [!NOTE] > This is a notice, about something we're doing here. > > \"This is something quoted, which shouldn't be broken. > > Oh, and this …",
+      "publishedAt": "2026-12-15T23:00:29.000Z"
     }
   },
   "https://joost.blog/": {
@@ -1945,9 +1945,9 @@
   },
   "https://www.smarthomebeginner.com/": {
     "lastPublished": "2026-11-28",
-    "lastChecked": "2026-12-15T22:44:32.585Z",
-    "status": "unknown",
-    "feedUrl": "https://www.simplehomelab.com/favicon.svg",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
+    "status": "success",
+    "feedUrl": "https://www.simplehomelab.com/feed/",
     "latestArticle": {
       "title": "TWIL 2026 Wk48: MariaDB Docker Upgrade Mistake I Never Saw",
       "url": "https://www.simplehomelab.com/mariadb-docker-upgrade/",
@@ -2517,15 +2517,15 @@
     }
   },
   "https://androidessence.com/posts/": {
-    "lastPublished": "2026-05-17",
-    "lastChecked": "2026-10-12T14:39:04.156Z",
+    "lastPublished": "2026-12-15",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://androidessence.com/posts/index.xml",
     "latestArticle": {
-      "title": "Leave Me Behind",
-      "url": "http://androidessence.com/leave-me-behind/",
-      "summary": "“If you don’t learn how to use AI, you’re going to be left behind.” So leave me behind. I learned to build Android applications in 2014. I was in college taking a Java programming class, when a class…",
-      "publishedAt": "2026-05-17T00:00:00.000Z"
+      "title": "Building A Custom Android Launcher",
+      "url": "http://androidessence.com/building-custom-launcher/",
+      "summary": "I’ve always been inspired by the variety of custom Android launchers (an application that serves as a custom home screen) that have been made over the years. For a long time I was a big user of Nova …",
+      "publishedAt": "2026-12-15T00:00:00.000Z"
     }
   },
   "https://discontinuednotes.com/": {
@@ -3142,14 +3142,14 @@
   },
   "https://www.disneytouristblog.com/": {
     "lastPublished": "2026-12-15",
-    "lastChecked": "2026-12-15T18:44:33.698Z",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://www.disneytouristblog.com/feed/",
     "latestArticle": {
-      "title": "Universal Orlando Offers 20% Discount & Refunds After Rocky Rollout of Epic Universe Annual Passes",
-      "url": "https://www.disneytouristblog.com/universal-orlando-offers-20-discount-refunds-after-rocky-rollout-of-epic-universe-annual-passes/",
-      "summary": "After the rough rollout (trainwreck is probably more accurate) of Annual Passes with Epic Universe that resulted in widespread complaints from longtime fans and Floridians, Universal Orlando has back…",
-      "publishedAt": "2026-12-15T18:06:01.000Z"
+      "title": "Why Disney World Is Selling Out of Park Reservations on ‘Red Flag’ Crowd Days in December",
+      "url": "https://www.disneytouristblog.com/why-disney-world-is-selling-out-of-park-reservations-on-red-flag-crowd-days-in-december/",
+      "summary": "Walt Disney World has hit capacity on park reservations for several days in December 2026 at Magic Kingdom, EPCOT, and Hollywood Studios (and occasionally Animal Kingdom) for Annual Passholders. Some…",
+      "publishedAt": "2026-12-15T22:48:00.000Z"
     }
   },
   "https://thehappiestblogonearth.com/": {
@@ -3315,15 +3315,15 @@
     "feedUrl": "https://gardenrant.com/index.xml"
   },
   "https://gardenbetty.com/": {
-    "lastPublished": "2026-12-13",
-    "lastChecked": "2026-12-13T06:44:32.318Z",
+    "lastPublished": "2026-12-15",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://gardenbetty.com/feed/",
     "latestArticle": {
-      "title": "Amaryllis Care: How to Get Blooms Year After Year",
-      "url": "https://gardenbetty.com/amaryllis/",
-      "summary": "The article Amaryllis Care: How to Get Blooms Year After Year appeared first on Garden Betty . Got an amaryllis bulb? It blooms 6 to 8 weeks after planting. Here’s how to care for it after it flowers…",
-      "publishedAt": "2026-12-13T02:35:00.000Z"
+      "title": "How to Use Beneficial Nematodes to Control the Worst Plant Pests",
+      "url": "https://gardenbetty.com/beneficial-nematodes/",
+      "summary": "The article How to Use Beneficial Nematodes to Control the Worst Plant Pests appeared first on Garden Betty . Are beneficial nematodes worth using? For fungus gnats and white grubs, I think so. Here'…",
+      "publishedAt": "2026-12-15T23:37:05.000Z"
     }
   },
   "https://savvygardening.com/": {
@@ -3500,15 +3500,15 @@
     }
   },
   "https://www.actionfigurebarbecue.com/": {
-    "lastPublished": "2026-12-14",
-    "lastChecked": "2026-12-14T23:44:27.886Z",
+    "lastPublished": "2026-12-15",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://www.actionfigurebarbecue.com/feeds/posts/default",
     "latestArticle": {
-      "title": "Action Figure Review: Those Who Trespass from Operation: Monster Force Dark Directives by Big Bad Workshop and Fresh Monkey Fiction",
-      "url": "https://www.actionfigurebarbecue.com/2026/12/action-figure-review-those-who-trespass.html",
-      "summary": "Today is the wrap up day for Operation: Monster Force as this is the last set I currently have that I picked up this year. Those Who Trespass is an army builder 2-pack of skeletal servants of the evi…",
-      "publishedAt": "2026-12-14T23:00:00.000Z"
+      "title": "Action Figure Review: Axel \"Synapse\" Soma from G.I. Joe: Classified Series by Hasbro",
+      "url": "https://www.actionfigurebarbecue.com/2026/12/action-figure-review-axel-synapse-soma.html",
+      "summary": "Guess what? We're back to the G.I. Joe: Classified Series! I actually have the latest series on the way (Daina, H.E.A.T. Viper, Shipwreck, Hardball, and Flatline) but I still have figures from the pr…",
+      "publishedAt": "2026-12-15T23:30:00.000Z"
     }
   },
   "https://bricknerd.com/": {
@@ -3810,15 +3810,15 @@
     }
   },
   "https://wyrdbritain.blogspot.com/": {
-    "lastPublished": "2026-12-06",
-    "lastChecked": "2026-12-11T21:44:28.917Z",
+    "lastPublished": "2026-12-15",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://wyrdbritain.blogspot.com/feeds/posts/default",
     "latestArticle": {
-      "title": "Dutch Schlitz's Shoes",
-      "url": "https://wyrdbritain.blogspot.com/2026/12/dutch-schlitzs-shoes.html",
-      "summary": "Originally appearing in the second series - now lost - of ' Ace of Wands ', 'Mr Stabs' ( Russell Hunter ) returned in the first series of the mid 70's anthology series 'Shadows' on a mission to steal…",
-      "publishedAt": "2026-12-06T11:34:13.450Z"
+      "title": "NEWS: NEWS: Yale University Press publish \"Weird: A Life of Arthur Machen in Six Unearthly Books\" by Felix John Taylor.",
+      "url": "https://wyrdbritain.blogspot.com/2026/12/news-news-yale-university-press-publish.html",
+      "summary": "Incoming in late January from author Felix John Taylor and Yale University Press is a fascinating new exploration of the life and works of one of the core figures of Wyrd Britain. From the press rele…",
+      "publishedAt": "2026-12-15T23:26:52.625Z"
     }
   },
   "https://mojobob.blogspot.com/": {
@@ -3835,14 +3835,14 @@
   },
   "https://www.web-goddess.org/": {
     "lastPublished": "2026-12-15",
-    "lastChecked": "2026-12-15T21:44:31.005Z",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://www.web-goddess.org/feed",
     "latestArticle": {
-      "title": "Spicy cold noodles (bibim naengmyeon)",
-      "url": "https://www.web-goddess.org/archive/96223",
-      "summary": "I woke up with the taste of raw garlic in my mouth. What the—? Then I remembered what the Snook made us for dinner last night. Delicious, and minimal cooking on a hot day.",
-      "publishedAt": "2026-12-15T21:33:03.000Z"
+      "title": "Epic NZ Trip: Day 10 (Aoraki/Mount Cook)",
+      "url": "https://www.web-goddess.org/archive/96051",
+      "summary": "Day 10 of our trip actually started the best of any day yet. We both felt well-rested and raring to go for our three hour glacial cruise. Yay! I’m wearing, like, 5 different layers in this photo. Exc…",
+      "publishedAt": "2026-12-15T23:37:13.000Z"
     }
   },
   "https://danielbowen.com/": {
@@ -3883,14 +3883,14 @@
   },
   "https://vhistory.wordpress.com/": {
     "lastPublished": "2026-12-15",
-    "lastChecked": "2026-12-15T14:44:27.985Z",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://vhistory.wordpress.com/comments/feed/",
     "latestArticle": {
-      "title": "Comment on Doctor Who – Doctor Who Confidential – 21 May 2011 by Simon S",
-      "url": "https://vhistory.wordpress.com/2026/12/15/doctor-who-doctor-who-confidential-21-may-2011/comment-page-1/#comment-22084",
-      "summary": "I nearly said something about Mark Bonnar the other day. I'd clearly forgotten he was in this story (and others?) I first clocked him as Eric Morecambe in that drama I liked. It's bemusing to see him…",
-      "publishedAt": "2026-12-15T14:13:30.000Z"
+      "title": "Comment on Doctor Who – Doctor Who Confidential – 21 May 2011 by VHiStory",
+      "url": "https://vhistory.wordpress.com/2026/12/15/doctor-who-doctor-who-confidential-21-may-2011/comment-page-1/#comment-22085",
+      "summary": "He popped up on The Wheel the other day and was very good fun.",
+      "publishedAt": "2026-12-15T22:45:58.000Z"
     }
   },
   "https://glitternight.com/": {
@@ -4971,14 +4971,14 @@
   },
   "https://horrormovieblog.com/": {
     "lastPublished": "2026-12-15",
-    "lastChecked": "2026-12-15T22:44:32.585Z",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://horrormovieblog.com/feed/",
     "latestArticle": {
-      "title": "The Top Ten Horror Books of 2026",
-      "url": "https://horrormovieblog.com/the-top-ten-horror-books-of-2026/?utm_source=rss&utm_medium=rss&utm_campaign=the-top-ten-horror-books-of-2026",
-      "summary": "Being a proper book nerd (I generally read 90+ books per year), it used to be a great challenge finding more diverse voices and titles. Specifically, by non-Western/non-White writers in bookstores he…",
-      "publishedAt": "2026-12-15T17:54:18.000Z"
+      "title": "The Top 10 Horror TV Shows Of 2026",
+      "url": "https://horrormovieblog.com/the-top-10-horror-tv-shows-of-2026/?utm_source=rss&utm_medium=rss&utm_campaign=the-top-10-horror-tv-shows-of-2026",
+      "summary": "Horror TV showed up this year, and I was here for it. Even in the midst of cancellations (Teacup, Hysteria!, Goosebumps, etc.), horror came out strong, delivering scares and laughs left and right. Wh…",
+      "publishedAt": "2026-12-15T17:56:51.000Z"
     }
   },
   "https://horror-movie-a-day.blogspot.com/": {
@@ -6223,15 +6223,15 @@
     }
   },
   "https://thisisnthappiness.com/": {
-    "lastPublished": "2026-12-14",
-    "lastChecked": "2026-12-15T03:44:28.657Z",
+    "lastPublished": "2026-12-15",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://thisisnthappiness.com/rss",
     "latestArticle": {
-      "title": "Disaster being latin for &lsquo;bad star&rsquo;, Rob Hann",
-      "url": "https://thisisnthappiness.com/post/836010316279185408",
-      "summary": "Disaster being latin for ‘bad star’, Rob Hann",
-      "publishedAt": "2026-12-14T20:52:46.000Z"
+      "title": "Thirty-Six Views of Mount Fuji, Mineko Orisaku",
+      "url": "https://thisisnthappiness.com/post/836106678616440832",
+      "summary": "Thirty-Six Views of Mount Fuji, Mineko Orisaku",
+      "publishedAt": "2026-12-15T22:24:25.000Z"
     }
   },
   "https://banbantonton.com/": {
@@ -7114,14 +7114,14 @@
   },
   "https://nstperfume.com/": {
     "lastPublished": "2026-12-15",
-    "lastChecked": "2026-12-15T19:44:34.807Z",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://nstperfume.com/feed/",
     "latestArticle": {
-      "title": "The daily lemming",
-      "url": "https://nstperfume.com/2026/12/15/the-daily-lemming-1983/",
-      "summary": "One of Mariage Frères' holiday teas for 2026: Noël Over the Rainbow. \"MARIAGE FRÈRES imagines a Christmas of dreams in an enchanting world beyond the rainbow, where the happiness of being together is…",
-      "publishedAt": "2026-12-15T17:24:25.000Z"
+      "title": "Giorgio Armani Power of You Extremely & Stronger With You Extremely ~ new fragrances",
+      "url": "https://nstperfume.com/2026/12/15/giorgio-armani-power-of-you-extremely-stronger-with-you-extremely-new-fragrance/",
+      "summary": "Giorgio Armani will launch two new fragrances, Power of You Extremely and Stronger With You Extremely, later this month. Power of You Extremely is a flanker to 2026's Power of You for Women , and Str…",
+      "publishedAt": "2026-12-15T21:56:53.000Z"
     }
   },
   "https://www.askamanager.org/": {
@@ -7191,15 +7191,15 @@
     }
   },
   "https://karlwilcox.com/": {
-    "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-15T05:37:56.370Z",
+    "lastPublished": "2026-12-08",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://karlwilcox.com/feed.xml",
     "latestArticle": {
-      "title": "Kamogawa Food Detectives",
-      "url": "https://karlwilcox.com/reviews/books/kamogawa-food-detectives/",
-      "summary": "This novel, set in a Kyoto restaurant down obscure side street is episodic to the point of repetition. The same thing happens in the same order in every chapter. There are only a handful of character…",
-      "publishedAt": "2026-12-01T00:00:00.000Z"
+      "title": "Blade Runner 2099",
+      "url": "https://karlwilcox.com/reviews/tvshows/blade-runner-2099-s1/",
+      "summary": "This was beautiful to look at, even if rather bleak both visually and narratively. Every frame was filled with detail and despite taking place mostly at night or under heavy overcast the lighting was…",
+      "publishedAt": "2026-12-08T00:00:00.000Z"
     }
   },
   "https://hashset.dev/": {
@@ -7540,14 +7540,14 @@
   },
   "https://www.worldofreel.com/": {
     "lastPublished": "2026-12-15",
-    "lastChecked": "2026-12-15T22:44:32.585Z",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://www.worldofreel.com/blog?format=rss",
     "latestArticle": {
-      "title": "Barry Levinson Shooting John Lennon Biopic ‘Lost Weekend,’ Sam Claflin to Star",
-      "url": "https://www.worldofreel.com/blog/2026/12/15/ywcbiwpc0f3eqla9flwlo47xo1vxrk",
-      "summary": "Talk about timing. Sam Mendes is almost done shooting his four Beatles movies, and yet here comes Barry Levinson, 84, deciding to make a solo Beatle movie.",
-      "publishedAt": "2026-12-15T22:15:32.000Z"
+      "title": "‘Avengers: Doomsday' Reviews Are Brutal: 40 on Metacritic, 46% on Rotten Tomatoes — I Walked Out at the 110-Minute Mark",
+      "url": "https://www.worldofreel.com/blog/2026/12/15/avengers-doomsday-reviews-are-brutal-40-on-metacritic-46-on-rotten-tomatoes-i-walked-out-at-the-110-minute-mark",
+      "summary": "Here's the scariest part for Marvel: the Russos are still at the helm for 'Secret Wars.' Same living organism. Same improv. That one supposedly comes out next December.",
+      "publishedAt": "2026-12-15T23:42:01.000Z"
     }
   },
   "https://fossilhuntress.blogspot.com/": {
@@ -7735,9 +7735,9 @@
   },
   "https://www.neatorama.com/": {
     "lastPublished": "2026-10-25",
-    "lastChecked": "2026-12-15T22:44:32.585Z",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "unknown",
-    "feedUrl": "https://www.neatorama.com/feed.xml",
+    "feedUrl": "https://www.neatorama.com/feed/",
     "latestArticle": {
       "title": "The Other Pictures of Dorothea Lange's Migrant Mother",
       "url": "https://www.neatorama.com/2026/10/25/The-Other-Pictures-of-Dorothea-Langes-Migrant-Mother/",
@@ -8104,26 +8104,26 @@
   },
   "https://www.cleverdude.com/": {
     "lastPublished": "2026-12-15",
-    "lastChecked": "2026-12-15T22:44:32.585Z",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://www.cleverdude.com/feed/",
     "latestArticle": {
-      "title": "7 Things You Can Find Out About a Used Car From Its VIN Before You Buy It",
-      "url": "https://www.cleverdude.com/content/used-car-vin-check-before-buying/",
-      "summary": "Before driving across town to look at a used car, ask the seller for its vehicle identification number (VIN). Those 17 characters can help you uncover information that might otherwise take considerab…",
-      "publishedAt": "2026-12-15T22:27:03.000Z"
+      "title": "Would You Let ChatGPT Order Your Dinner? A New Startup Is Betting You Will",
+      "url": "https://www.cleverdude.com/content/chatgpt-ai-food-ordering-bites/",
+      "summary": "By the time you’ve scrolled through three restaurant menus, compared delivery fees, and discovered that your $18 dinner will actually cost $30, ordering takeout can feel considerably less convenient …",
+      "publishedAt": "2026-12-15T23:19:35.000Z"
     }
   },
   "https://www.savingadvice.com/": {
     "lastPublished": "2026-12-15",
-    "lastChecked": "2026-12-15T22:44:32.585Z",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://www.savingadvice.com/feed/",
     "latestArticle": {
-      "title": "Can Losing Weight After 65 Change How Much Medication You Need?",
-      "url": "https://www.savingadvice.com/articles/2026/12/15/10776153_weight-loss-and-medication-needs-after-65.html",
-      "summary": "Quick Read Significant weight loss can change your blood pressure and blood sugar, potentially requiring adjustments to certain prescriptions. Older adults taking insulin, certain diabetes medication…",
-      "publishedAt": "2026-12-15T22:05:44.000Z"
+      "title": "A Popular Money-Saving App Is Facing Federal Action Over Its Subscription Practices — What Customers Should Know",
+      "url": "https://www.savingadvice.com/articles/2026/12/15/10776157_rocket-money-ftc-settlement-refunds-subscription-practices.html",
+      "summary": "Quick Read Rocket Money has agreed to a proposed $27.5 million settlement following an enforcement action by the FTC and five states. Federal regulators allege that most users saved nothing despite a…",
+      "publishedAt": "2026-12-15T23:08:21.000Z"
     }
   },
   "https://mchakriwrites.blogspot.com/": {
@@ -8608,13 +8608,13 @@
   },
   "https://theprepperjournal.com/": {
     "lastPublished": "2026-08-09",
-    "lastChecked": "2026-12-13T15:44:31.692Z",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://theprepperjournal.com/feed/",
     "latestArticle": {
       "title": "Supply Chain Shortages: What Preppers Should Stock Up On Now",
       "url": "https://theprepperjournal.com/2026/08/09/supply-chain-shortages/",
-      "summary": "Quick Summary: Supply chain shortages don’t need a headline event to hit your household — tariffs, storms, port slowdowns, and factory outages all squeeze the same handful of import-dependent categor…",
+      "summary": "Supply chain shortages don't need a headline event to hit your household — tariffs, storms, port slowdowns, and factory outages all squeeze the same handful of import-dependent categories. Here's wha…",
       "publishedAt": "2026-08-09T19:36:13.000Z"
     }
   },
@@ -9539,13 +9539,13 @@
   },
   "https://msamba.blog/": {
     "lastPublished": "2026-12-15",
-    "lastChecked": "2026-12-15T22:44:32.585Z",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://msamba.blog/feed/",
     "latestArticle": {
-      "title": "A repeating trio pattern that emerges where African and European influences meet: An accordeon, a drum and an idiophone",
-      "url": "https://msamba.blog/2026/12/15/a-repeating-trio-pattern-that-emerges-where-african-and-european-influences-meet-an-accordeon-a-drum-and-an-idiophone/",
-      "publishedAt": "2026-12-15T22:13:53.000Z"
+      "title": "Trueharmony (@trueharmony.bsky.social)",
+      "url": "https://msamba.blog/2026/12/15/trueharmony-trueharmony-bsky-social/",
+      "publishedAt": "2026-12-15T23:45:41.000Z"
     }
   },
   "https://acorneredgurl.wordpress.com/": {
@@ -9633,15 +9633,15 @@
     }
   },
   "https://overhillanddale.wordpress.com/": {
-    "lastPublished": "2026-12-14",
-    "lastChecked": "2026-12-14T22:44:30.873Z",
+    "lastPublished": "2026-12-15",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://overhillanddale.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Dino Park, Portland, Maine 12/4/26",
-      "url": "https://overhillanddale.wordpress.com/2026/12/14/dino-park-portland-maine-12-4-26/",
-      "summary": ". Family. Dino Park. Boats in the water. Wood chips. Cat in a window. Sun set between two houses. Hopscotch. A walk home, Counting 1-2-3, 1-2-3 as we lift our boy between us, Mäds laughing all the wh…",
-      "publishedAt": "2026-12-14T22:08:59.000Z"
+      "title": "Matthew’s Pub, Portland, Maine 12/5/26",
+      "url": "https://overhillanddale.wordpress.com/2026/12/15/matthews-pub-portland-maine-12-5-26/",
+      "summary": ". . Matthew’s Pub, oldest one in town. mellow vibes, juke box & jive. karaoke about to hit. Tim O’ takes us through the Who’s “Seeker”, tells me of the time we drove up to see Kristen Mueller Trio he…",
+      "publishedAt": "2026-12-15T23:18:44.000Z"
     }
   },
   "https://authorelliepotts.wordpress.com/": {
@@ -13110,14 +13110,14 @@
   },
   "https://www.6wire.ca/": {
     "lastPublished": "2026-12-15",
-    "lastChecked": "2026-12-15T22:44:32.585Z",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://www.6wire.ca/feeds/posts/default",
     "latestArticle": {
-      "title": "Sarkaria Tells Chow to Fix TTC Waste Instead of Threatening Cuts to Lines 5 and 6",
-      "url": "https://www.6wire.ca/2026/12/sarkaria-chow-ttc-letter.html",
-      "summary": "File photo: Dillan Payne / Wikimedia Commons ( CC BY-SA 4.0 ). A Line 5 Eglinton train at Eglinton station, February 2026. Ontario’s transportation minister has sent Toronto Mayor Olivia Chow a sharp…",
-      "publishedAt": "2026-12-15T22:28:17.087Z"
+      "title": "Chow Warns Toronto May Face Above-Inflation Tax Hike and Service Cuts Without Provincial Help",
+      "url": "https://www.6wire.ca/2026/12/chow-tax-increase-service-cuts.html",
+      "summary": "File photo: Tom Fournier Park / Wikimedia Commons ( CC BY-SA 2.0 ). Mayor Olivia Chow on a float at the Toronto Pride Parade, June 30, 2024. Toronto homeowners could face a property tax hike above in…",
+      "publishedAt": "2026-12-15T23:42:49.279Z"
     }
   },
   "https://novoplyn.com.ua/": {
@@ -13205,15 +13205,15 @@
     }
   },
   "https://manojnaironline.wordpress.com/": {
-    "lastPublished": "2026-12-14",
-    "lastChecked": "2026-12-14T23:44:27.886Z",
+    "lastPublished": "2026-12-15",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://manojnaironline.wordpress.com/feed/",
     "latestArticle": {
-      "title": "What do you do when people add you as friends on social media and you don’t know them?",
-      "url": "https://manojnaironline.wordpress.com/2026/12/15/what-do-you-do-when-people-add-you-as-friends-on-social-media-and-you-dont-know-them/",
-      "summary": "Unknown friend requests? Privacy settings, blocking and reporting protect me.",
-      "publishedAt": "2026-12-14T23:07:56.000Z"
+      "title": "How can you save money without sacrificing your lifestyle?",
+      "url": "https://manojnaironline.wordpress.com/2026/12/16/how-can-you-save-money-without-sacrificing-your-lifestyle/",
+      "summary": "Saving 80% monthly: living simply now for dignified twilight years.",
+      "publishedAt": "2026-12-15T23:09:07.000Z"
     }
   },
   "https://puppyinboots.wordpress.com/": {
@@ -13361,15 +13361,14 @@
     }
   },
   "https://midnightdemon.com/": {
-    "lastPublished": "2026-12-14",
-    "lastChecked": "2026-12-14T20:44:34.831Z",
+    "lastPublished": "2026-12-15",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://midnightdemon.com/feed/",
     "latestArticle": {
-      "title": "If your life had a narrator, who would it be?",
-      "url": "https://midnightdemon.com/2026/12/14/if-your-life-had-a-narrator-who-would-it-be/",
-      "summary": "If your life had a narrator, who would you want it to be? Morgan Freeman. He has a great voice",
-      "publishedAt": "2026-12-14T19:55:14.000Z"
+      "title": "Pic",
+      "url": "https://midnightdemon.com/2026/12/15/pic-143/",
+      "publishedAt": "2026-12-15T23:35:34.000Z"
     }
   },
   "https://germaninteractive.wordpress.com/": {
@@ -13422,14 +13421,14 @@
   },
   "https://diaryofaloneman.blog/": {
     "lastPublished": "2026-12-15",
-    "lastChecked": "2026-12-15T08:44:28.692Z",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://diaryofaloneman.blog/feed/",
     "latestArticle": {
-      "title": "Squandered talent",
-      "url": "https://diaryofaloneman.blog/2026/12/15/squandered-talent/",
-      "summary": "15.12.2026 Society squanders talent. In my life, I have met supremely talented people that have had to give up their special abilities because it does not pay. I have met a world class sprinter that …",
-      "publishedAt": "2026-12-15T08:32:40.000Z"
+      "title": "Diary 10.35 pm on 15.12.2026",
+      "url": "https://diaryofaloneman.blog/2026/12/15/diary-10-35-pm-on-15-12-2026/",
+      "summary": "Most of the people that see my posts on social media do not interact with them. They probably don’t read them. Most people probably don’t read the self published books that I write on my blog. Most p…",
+      "publishedAt": "2026-12-15T22:49:46.000Z"
     }
   },
   "https://braidwoodguy.com/": {
@@ -13734,14 +13733,14 @@
   },
   "https://aloysius5.com/": {
     "lastPublished": "2026-12-15",
-    "lastChecked": "2026-12-15T22:44:32.585Z",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://aloysius5.com/feed/",
     "latestArticle": {
-      "title": "Top 5 sights on the road less travelled – Vaduz",
-      "url": "https://aloysius5.com/2026/12/16/top-5-sights-on-the-road-less-travelled-vaduz-5/",
-      "summary": "The Road‑Less‑Travelled in Vaduz: 5 Hidden Gems Worth Exploring Vaduz may be tiny, but it’s brimming with surprises for the curious traveller. While most visitors gravitate toward the iconic castle, …",
-      "publishedAt": "2026-12-15T22:30:00.000Z"
+      "title": "What I learned about writing – A hand written manuscript is not an advertisement your word processor has died",
+      "url": "https://aloysius5.com/2026/12/16/what-i-learned-about-writing-a-hand-written-manuscript-is-not-an-advertisement-your-word-processor-has-died-2/",
+      "summary": "OK. We’re not doing much writing, and today, we have another suggestion, one that might cause an unnecessary rush at the stationery store for pencils. I was in one today, a place called Office Works,…",
+      "publishedAt": "2026-12-15T23:30:00.000Z"
     }
   },
   "https://tesserology.com/": {
@@ -13818,14 +13817,14 @@
   },
   "https://creepycatalog.com/": {
     "lastPublished": "2026-12-15",
-    "lastChecked": "2026-12-15T22:44:32.585Z",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://creepycatalog.com/feed/",
     "latestArticle": {
-      "title": "Why Chris Columbus Says He Passed on ‘Christmas Vacation’",
-      "url": "https://creepycatalog.com/why-chris-columbus-says-he-passed-on-christmas-vacation/",
-      "summary": "Chris Columbus says he’d already filmed Christmas scenes in Chicago for National Lampoon’s Christmas Vacation when he told screenwriter John Hughes he couldn’t direct the movie. He recalled on Wildme…",
-      "publishedAt": "2026-12-15T21:51:59.000Z"
+      "title": "AMC Is Developing a Donner Party Season of ‘the Terror’",
+      "url": "https://creepycatalog.com/amc-is-developing-a-donner-party-season-of-the-terror/",
+      "summary": "AMC is developing a fourth season of the horror anthology series The Terror. This time the season will be about the Donner Party, the families who spent months during 1846 and 1847 snowbound in the S…",
+      "publishedAt": "2026-12-15T23:21:59.000Z"
     }
   },
   "https://markhstevens.wordpress.com/": {
@@ -14429,14 +14428,14 @@
   },
   "https://regenaxe.com/": {
     "lastPublished": "2026-12-15",
-    "lastChecked": "2026-12-15T12:44:27.572Z",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://regenaxe.com/feed/",
     "latestArticle": {
-      "title": "Christmas Ornaments",
-      "url": "https://regenaxe.com/2026/12/15/christmas-ornaments-4/",
-      "summary": "Christmas Ornaments",
-      "publishedAt": "2026-12-15T12:00:00.000Z"
+      "title": "Silly Hat Lady",
+      "url": "https://regenaxe.com/2026/12/15/silly-hat-lady/",
+      "summary": "Seen here is Anne modeling my new knit cap. It is way too big for her. It is even too big for me. But there is method to her madness. She plans on washing, drying and shrinking it. This will … Contin…",
+      "publishedAt": "2026-12-15T23:42:01.000Z"
     }
   },
   "https://alankarkaushik.wordpress.com/": {
@@ -15148,14 +15147,14 @@
   },
   "https://thenotsomightyom.com/": {
     "lastPublished": "2026-12-15",
-    "lastChecked": "2026-12-15T22:44:32.585Z",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://thenotsomightyom.com/feed/",
     "latestArticle": {
-      "title": "#HeadlineTherapy German’s far-right governor lays out plans on migrants, media and genre-inclusive terms",
-      "url": "https://thenotsomightyom.com/2026/12/15/headlinetherapy-germans-far-right-governor-lays-out-plans-on-migrants-media-and-genre-inclusive-terms/",
-      "summary": "Let’s hope that Germany’s first far-right Governor since World War Two is a flash in the pan. The new Governor of Saxony-Anhait who won the election last week has already followed through on an elect…",
-      "publishedAt": "2026-12-15T22:37:49.000Z"
+      "title": "#HeadlineTherapy Connection issue: Competition watchdog blocks £2bn broadband merger",
+      "url": "https://thenotsomightyom.com/2026/12/15/headlinetherapy-connection-issue-competition-watchdog-blocks-2bn-broadband-merger/",
+      "summary": "Thanks to Felix Armstrong and City AM online for the Headline The Competition and Markets Authority have recently protected the consumer from the prospect of higher prices and worse services for Brit…",
+      "publishedAt": "2026-12-15T23:10:56.000Z"
     }
   },
   "https://riseandinspire.co.in/": {
@@ -15871,9 +15870,9 @@
   },
   "https://usefreetools.net/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-15T22:44:32.585Z",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "unknown",
-    "feedUrl": "https://usefreetools.net/assets/brand/favicon-v2.svg?v=3.0.3"
+    "feedUrl": "https://usefreetools.net/assets/brand/favicon-v2.svg?v=3.0.4"
   },
   "https://junkcarworth.com/": {
     "lastPublished": null,
@@ -16888,14 +16887,14 @@
   },
   "https://news.jamaica-homes.com/": {
     "lastPublished": "2026-12-15",
-    "lastChecked": "2026-12-15T22:44:32.585Z",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://news.jamaica-homes.com/feed/",
     "latestArticle": {
-      "title": "Daily Design: The Three-Yard Homes",
-      "url": "https://news.jamaica-homes.com/2026/12/15/daily-design-the-three-yard-homes/",
-      "summary": "Three small independent Jamaican homes share a central green while retaining distinct entrances, private gardens and domestic dignity.",
-      "publishedAt": "2026-12-15T22:00:00.000Z"
+      "title": "Melissa Cut the NHT’s Profit by More Than J$4 Billion, Yet It Still Sent J$11.4 Billion to the Government",
+      "url": "https://news.jamaica-homes.com/2026/12/15/nht-annual-report-2025-26-melissa-profit-falls/",
+      "summary": "The NHT's annual report for 2025/26 shows profit of just under J$16 billion, down from almost J$20 billion, as Hurricane Melissa relief lifted costs by 51 per cent. It still transferred J$11.4 billio…",
+      "publishedAt": "2026-12-15T23:00:00.000Z"
     }
   },
   "https://sherubhaigames.net/": {
@@ -17358,15 +17357,15 @@
     "feedUrl": "https://fortuneripple.com/index.xml"
   },
   "https://www.takethatffc.hu/": {
-    "lastPublished": "2026-12-14",
-    "lastChecked": "2026-12-14T12:44:30.418Z",
+    "lastPublished": "2026-12-15",
+    "lastChecked": "2026-12-15T23:44:31.254Z",
     "status": "success",
     "feedUrl": "https://www.takethatffc.hu/rss.xml",
     "latestArticle": {
-      "title": "Robbie Williams  interjú a The Observer magazinban - összefoglaló",
-      "url": "https://www.takethatffc.hu/robbie-williams-interju-a-the-observer-magazinban-osszefoglalo",
-      "summary": "Robbie Williams interjú a The Observer magazinban - összefoglaló Hír cimke Robbie Williams takethatffc h, 14 Dec 2026 - 10:19 A The Observer december 13-i New Review mellékletében megjelent hosszabb …",
-      "publishedAt": "2026-12-14T09:19:10.000Z"
+      "title": "Take That a Heart Christmas Live-on (2026.12.14)",
+      "url": "https://www.takethatffc.hu/take-that-a-heart-christmas-live-on-20261214",
+      "summary": "Take That a Heart Christmas Live-on (2026.12.14) Hír cimke Take That takethatffc sze, 16 Dec 2026 - 00:06 A Take That december 14-én a londoni Royal Albert Hallban megrendezett Heart Christmas Live v…",
+      "publishedAt": "2026-12-15T23:06:31.000Z"
     }
   }
 }

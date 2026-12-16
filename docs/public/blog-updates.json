@@ -525,7 +525,7 @@
     }
   },
   "https://alishawhittam.com/blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://alishawhittam.com/index.xml"
   },
   "https://alisonwilder.com/blog/": {
@@ -2281,9 +2281,9 @@
     }
   },
   "https://chrislt.nz/": {
-    "status": "success",
+    "status": "unknown",
     "lastPublished": "2026-12-14",
-    "feedUrl": "https://chrislt.nz/feed/",
+    "feedUrl": "https://chrislt.nz/myhost-verify?r=%2findex%2exml%3f",
     "latestArticle": {
       "title": "Moving to a private newsletter on 1 January",
       "url": "https://chrislt.nz/private-newsletter/",
@@ -2362,9 +2362,9 @@
     "lastPublished": "2026-12-16",
     "feedUrl": "https://cityxtra.co.uk/rss/CITYXTRA/full",
     "latestArticle": {
-      "url": "https://cityxtra.co.uk/CITYXTRA/news/ball-numbers-how-to-watch-live-fixture-dates-potential-opponents-carabao-cup-semi-final-draw",
-      "summary": "Manchester City became the first team to reach the latest semi-final stage of the Carabao Cup and will find out their opponents for the last-four of the tournament this week.",
-      "publishedAt": "2026-12-16T10:30:24.000Z"
+      "url": "https://cityxtra.co.uk/CITYXTRA/news/its-easy---enzo-maresca-explains-rayan-ait-nouris-manchester-city-struggles-as-january-exit-looms",
+      "summary": "Manchester City manager Enzo Maresca has explained Rayan Ait-Nouri's lack of game-time after the left-back scored in Tuesday night's 5-0 win over Bradford City.",
+      "publishedAt": "2026-12-16T12:30:05.000Z"
     }
   },
   "https://clancatlab.com/": {
@@ -3520,7 +3520,7 @@
     "status": "unavailable"
   },
   "https://ejesim.com/blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://ejesim.com/index.xml"
   },
   "https://eklausmeier.goip.de/": {
@@ -5045,10 +5045,10 @@
     "lastPublished": "2026-12-16",
     "feedUrl": "https://insidegunners.site/rss.xml",
     "latestArticle": {
-      "title": "REPORT: Antonio Nusa Favours Arsenal as PSG Join January Race",
-      "url": "https://insidegunners.site/transfer-news/report-antonio-nusa-arsenal-psg-record-fee-leipzig",
-      "summary": "Antonio Nusa reportedly favours Arsenal over Paris Saint-Germain, but RB Leipzig could demand a club record fee for a January sale. The Independent say Antonio Nusa favours Arsenal over PSG. The Time…",
-      "publishedAt": "2026-12-16T05:08:54.000Z"
+      "title": "Lewis-Skelly Needs One New Habit to Take Minutes Back From Bruno",
+      "url": "https://insidegunners.site/opinion/myles-lewis-skelly-arsenal-bruno-guimaraes-minutes-box-runs",
+      "summary": "Myles Lewis-Skelly played one minute against Bournemouth while Bruno Guimaraes scored. The numbers show what Arteta wants from the third midfielder. In the Premier League, Lewis-Skelly has 506 minute…",
+      "publishedAt": "2026-12-16T10:45:29.000Z"
     }
   },
   "https://integratedintegrity.wordpress.com/": {
@@ -6879,7 +6879,7 @@
     "feedUrl": "https://meltvalue.com/favicon.svg"
   },
   "https://meme.am/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://meme.am/static/favicon.svg?v=20260901-ui-10"
   },
   "https://memoirsofanairwarrior.wordpress.com/": {
@@ -8840,7 +8840,7 @@
     }
   },
   "https://pr3p.co.uk/pr3p-blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://pr3p.co.uk/index.xml"
   },
   "https://prashantlal19619.wordpress.com/": {
@@ -10663,7 +10663,7 @@
     }
   },
   "https://startprepping.co.uk/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://startprepping.co.uk/index.xml"
   },
   "https://steffordiii.wordpress.com/": {
@@ -13169,7 +13169,7 @@
     }
   },
   "https://www.architectural-review.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-16",
     "feedUrl": "https://www.architectural-review.com/feed",
     "latestArticle": {
@@ -13825,7 +13825,7 @@
     }
   },
   "https://www.ispreview.co.uk/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-16",
     "feedUrl": "https://www.ispreview.co.uk/index.php/feed",
     "latestArticle": {
@@ -14088,7 +14088,7 @@
   "https://www.neatorama.com/": {
     "status": "unknown",
     "lastPublished": "2026-10-25",
-    "feedUrl": "https://www.neatorama.com/feed.xml",
+    "feedUrl": "https://www.neatorama.com/atom.xml",
     "latestArticle": {
       "title": "The Other Pictures of Dorothea Lange's Migrant Mother",
       "url": "https://www.neatorama.com/2026/10/25/The-Other-Pictures-of-Dorothea-Langes-Migrant-Mother/",

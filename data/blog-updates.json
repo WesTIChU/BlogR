@@ -1780,8 +1780,8 @@
   },
   "https://www.ispreview.co.uk/": {
     "lastPublished": "2026-12-16",
-    "lastChecked": "2026-12-16T12:44:28.262Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-16T12:52:15.148Z",
+    "status": "success",
     "feedUrl": "https://www.ispreview.co.uk/index.php/feed",
     "latestArticle": {
       "title": "Govt reveal £150 Universal Household Levy to solve UK BBC TV Licence fee",
@@ -5384,13 +5384,13 @@
   },
   "https://cityxtra.co.uk/": {
     "lastPublished": "2026-12-16",
-    "lastChecked": "2026-12-16T11:44:31.533Z",
+    "lastChecked": "2026-12-16T12:52:15.148Z",
     "status": "success",
     "feedUrl": "https://cityxtra.co.uk/rss/CITYXTRA/full",
     "latestArticle": {
-      "url": "https://cityxtra.co.uk/CITYXTRA/news/ball-numbers-how-to-watch-live-fixture-dates-potential-opponents-carabao-cup-semi-final-draw",
-      "summary": "Manchester City became the first team to reach the latest semi-final stage of the Carabao Cup and will find out their opponents for the last-four of the tournament this week.",
-      "publishedAt": "2026-12-16T10:30:24.000Z"
+      "url": "https://cityxtra.co.uk/CITYXTRA/news/its-easy---enzo-maresca-explains-rayan-ait-nouris-manchester-city-struggles-as-january-exit-looms",
+      "summary": "Manchester City manager Enzo Maresca has explained Rayan Ait-Nouri's lack of game-time after the left-back scored in Tuesday night's 5-0 win over Bradford City.",
+      "publishedAt": "2026-12-16T12:30:05.000Z"
     }
   },
   "https://www.sarasoueidan.com/": {
@@ -7042,8 +7042,8 @@
   },
   "https://www.architectural-review.com/": {
     "lastPublished": "2026-12-16",
-    "lastChecked": "2026-12-16T12:44:28.262Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-16T12:52:15.148Z",
+    "status": "success",
     "feedUrl": "https://www.architectural-review.com/feed",
     "latestArticle": {
       "title": "Artist’s house in Mae On, Thailand by Ekar Architects",
@@ -7694,8 +7694,8 @@
   },
   "https://alishawhittam.com/blog/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-16T12:44:28.262Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-16T12:52:15.148Z",
+    "status": "unknown",
     "feedUrl": "https://alishawhittam.com/index.xml"
   },
   "https://thesicktimes.org/": {
@@ -7735,9 +7735,9 @@
   },
   "https://www.neatorama.com/": {
     "lastPublished": "2026-10-25",
-    "lastChecked": "2026-12-16T11:44:31.533Z",
+    "lastChecked": "2026-12-16T12:52:15.148Z",
     "status": "unknown",
-    "feedUrl": "https://www.neatorama.com/feed.xml",
+    "feedUrl": "https://www.neatorama.com/atom.xml",
     "latestArticle": {
       "title": "The Other Pictures of Dorothea Lange's Migrant Mother",
       "url": "https://www.neatorama.com/2026/10/25/The-Other-Pictures-of-Dorothea-Langes-Migrant-Mother/",
@@ -7795,8 +7795,8 @@
   },
   "https://ejesim.com/blog/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-16T12:44:28.262Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-16T12:52:15.148Z",
+    "status": "unknown",
     "feedUrl": "https://ejesim.com/index.xml"
   },
   "https://meeow.org/": {
@@ -8038,9 +8038,9 @@
   },
   "https://chrislt.nz/": {
     "lastPublished": "2026-12-14",
-    "lastChecked": "2026-12-16T12:44:28.262Z",
-    "status": "success",
-    "feedUrl": "https://chrislt.nz/feed/",
+    "lastChecked": "2026-12-16T12:52:15.148Z",
+    "status": "unknown",
+    "feedUrl": "https://chrislt.nz/myhost-verify?r=%2findex%2exml%3f",
     "latestArticle": {
       "title": "Moving to a private newsletter on 1 January",
       "url": "https://chrislt.nz/private-newsletter/",
@@ -8578,8 +8578,8 @@
   },
   "https://startprepping.co.uk/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-16T12:44:28.262Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-16T12:52:15.148Z",
+    "status": "unknown",
     "feedUrl": "https://startprepping.co.uk/index.xml"
   },
   "https://www.thebugout.co.uk/blog": {
@@ -8590,8 +8590,8 @@
   },
   "https://pr3p.co.uk/pr3p-blog/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-16T12:44:28.262Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-16T12:52:15.148Z",
+    "status": "unknown",
     "feedUrl": "https://pr3p.co.uk/index.xml"
   },
   "https://preppersonly.co.uk/survival-blog": {
@@ -15066,14 +15066,14 @@
   },
   "https://insidegunners.site/": {
     "lastPublished": "2026-12-16",
-    "lastChecked": "2026-12-16T12:44:28.262Z",
+    "lastChecked": "2026-12-16T12:52:15.148Z",
     "status": "success",
     "feedUrl": "https://insidegunners.site/rss.xml",
     "latestArticle": {
-      "title": "REPORT: Antonio Nusa Favours Arsenal as PSG Join January Race",
-      "url": "https://insidegunners.site/transfer-news/report-antonio-nusa-arsenal-psg-record-fee-leipzig",
-      "summary": "Antonio Nusa reportedly favours Arsenal over Paris Saint-Germain, but RB Leipzig could demand a club record fee for a January sale. The Independent say Antonio Nusa favours Arsenal over PSG. The Time…",
-      "publishedAt": "2026-12-16T05:08:54.000Z"
+      "title": "Lewis-Skelly Needs One New Habit to Take Minutes Back From Bruno",
+      "url": "https://insidegunners.site/opinion/myles-lewis-skelly-arsenal-bruno-guimaraes-minutes-box-runs",
+      "summary": "Myles Lewis-Skelly played one minute against Bournemouth while Bruno Guimaraes scored. The numbers show what Arteta wants from the third midfielder. In the Premier League, Lewis-Skelly has 506 minute…",
+      "publishedAt": "2026-12-16T10:45:29.000Z"
     }
   },
   "https://www.nextstoplisbon.com/": {
@@ -16930,8 +16930,8 @@
   },
   "https://meme.am/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-04T09:44:28.373Z",
-    "status": "unknown",
+    "lastChecked": "2026-12-16T12:52:15.148Z",
+    "status": "unavailable",
     "feedUrl": "https://meme.am/static/favicon.svg?v=20260901-ui-10"
   },
   "https://museumofslowthings.org/": {

@@ -525,7 +525,7 @@
     }
   },
   "https://alishawhittam.com/blog/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://alishawhittam.com/index.xml"
   },
   "https://alisonwilder.com/blog/": {
@@ -726,13 +726,13 @@
   },
   "https://anolderwomanswayoftheworld.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-15",
+    "lastPublished": "2026-12-16",
     "feedUrl": "https://anolderwomanswayoftheworld.wordpress.com/feed/",
     "latestArticle": {
-      "title": "It doesn’t happen as I’m not fan of social media.",
-      "url": "https://anolderwomanswayoftheworld.wordpress.com/2026/12/15/it-doesnt-happen-as-im-not-fan-of-social-media/",
-      "summary": "What do you do when people add you as friends on social media and you don’t know them?",
-      "publishedAt": "2026-12-15T01:05:47.000Z"
+      "title": "By making your lifestyle what you Really need, not what you Think you need.",
+      "url": "https://anolderwomanswayoftheworld.wordpress.com/2026/12/16/by-making-your-lifestyle-what-you-really-need-not-what-you-think-you-need/",
+      "summary": "How can you save money without sacrificing your lifestyle?",
+      "publishedAt": "2026-12-16T01:36:53.000Z"
     }
   },
   "https://antharris.co/": {
@@ -1030,7 +1030,7 @@
     }
   },
   "https://babakfakhamzadeh.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-06",
     "feedUrl": "https://babakfakhamzadeh.com/feed/",
     "latestArticle": {
@@ -2176,7 +2176,7 @@
     "status": "unavailable"
   },
   "https://chaoslife.findchaos.com/comic": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-10-25",
     "feedUrl": "https://chaoslife.findchaos.com/feed",
     "latestArticle": {
@@ -2281,9 +2281,9 @@
     }
   },
   "https://chrislt.nz/": {
-    "status": "unknown",
+    "status": "success",
     "lastPublished": "2026-12-14",
-    "feedUrl": "https://chrislt.nz/myhost-verify?r=%2findex%2exml%3f",
+    "feedUrl": "https://chrislt.nz/feed/",
     "latestArticle": {
       "title": "Moving to a private newsletter on 1 January",
       "url": "https://chrislt.nz/private-newsletter/",
@@ -2689,10 +2689,10 @@
     "lastPublished": "2026-12-16",
     "feedUrl": "https://creepycatalog.com/feed/",
     "latestArticle": {
-      "title": "Yoga Horror Movie ‘Namaslay’ Is Now Available on VOD",
-      "url": "https://creepycatalog.com/yoga-horror-movie-namaslay-is-now-available-on-vod/",
-      "summary": "In Namaslay, Gayatri moves to Los Angeles while grieving the death of her grandmother. The two of them bonded through Gayatri’s grandmother guiding her in the ways of Yoga. So when she’s invited to t…",
-      "publishedAt": "2026-12-16T01:17:02.000Z"
+      "title": "What Pedro Pascal Remembers About Playing Eddie on ‘Buffy’",
+      "url": "https://creepycatalog.com/what-pedro-pascal-remembers-about-playing-eddie-on-buffy/",
+      "summary": "Pedro Pascal guest-starred in the first episode of Buffy the Vampire Slayer’s fourth season, “The Freshman,” which debuted on October 5, 1999. Portraying a UC Sunnydale student named Eddie, he strike…",
+      "publishedAt": "2026-12-16T01:45:49.000Z"
     }
   },
   "https://cri.cl/": {
@@ -2810,10 +2810,10 @@
     "lastPublished": "2026-12-16",
     "feedUrl": "https://cryptonews.mobile/feed.xml",
     "latestArticle": {
-      "title": "Record 23,100 bitcoin dormant for 15 years moved in 30 days, Galaxy says",
-      "url": "https://cryptonews.mobile/news/bitcoin-dormant-15-years-moved-record",
-      "summary": "A record 23,100 bitcoin that had not moved for at least 15 years changed addresses in the 30 days through December 14, 2026, Galaxy Research said on December 15, 2026. The move looks like a shift to …",
-      "publishedAt": "2026-12-16T01:20:02.000Z"
+      "title": "Binance hacker swaps $45.1 million in stolen ether for bitcoin",
+      "url": "https://cryptonews.mobile/news/binance-hacker-swaps-stolen-ether-bitcoin",
+      "summary": "Beosin Trace says 32,612.5 ETH worth about $45.1 million was swapped to bitcoin via THORChain in 24 hours to December 16, 2026, and 5,274 ETH was still moving.",
+      "publishedAt": "2026-12-16T01:38:24.000Z"
     }
   },
   "https://css-tricks.com/": {
@@ -3286,7 +3286,7 @@
     }
   },
   "https://dom.blog/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-28",
     "feedUrl": "https://dom.blog/feed/",
     "latestArticle": {
@@ -3474,7 +3474,7 @@
     }
   },
   "https://econbrowser.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-15",
     "feedUrl": "https://econbrowser.com/feed",
     "latestArticle": {
@@ -3521,7 +3521,7 @@
     "status": "unavailable"
   },
   "https://ejesim.com/blog/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://ejesim.com/index.xml"
   },
   "https://eklausmeier.goip.de/": {
@@ -4078,7 +4078,7 @@
     }
   },
   "https://gardenrant.com/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://gardenrant.com/index.xml"
   },
   "https://gardenstaterockhound.wordpress.com/": {
@@ -5435,7 +5435,7 @@
     }
   },
   "https://joegardener.com/blog/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://joegardener.com/index.xml"
   },
   "https://joelchrono.xyz/": {
@@ -6054,13 +6054,13 @@
   },
   "https://lawakhigbe.com/": {
     "status": "success",
-    "lastPublished": "2026-12-15",
+    "lastPublished": "2026-12-16",
     "feedUrl": "https://lawakhigbe.com/feed/",
     "latestArticle": {
-      "title": "The Shining City Switches Off the Lights",
-      "url": "https://lawakhigbe.com/2026/12/15/the-shining-city-switches-off-the-lights/",
-      "summary": "Ronald Reagan once sold the world a postcard vision of America: a tall, proud city built on rocks stronger than oceans, windswept, God-blessed, and teeming with people living in harmony and peace. Th…",
-      "publishedAt": "2026-12-15T22:00:00.000Z"
+      "title": "Save a Penny/Kobo/Cent a day",
+      "url": "https://lawakhigbe.com/2026/12/16/save-a-penny-kobo-cent-a-day/",
+      "summary": "How can you save money without sacrificing your lifestyle? And send a rich man through the eye of a needle for a camel to enter heaven without sacrifices",
+      "publishedAt": "2026-12-16T01:40:00.000Z"
     }
   },
   "https://lawasked.com/": {
@@ -7592,13 +7592,13 @@
   },
   "https://mysteryfile.com/blog/": {
     "status": "success",
-    "lastPublished": "2026-12-15",
+    "lastPublished": "2026-12-16",
     "feedUrl": "https://mysteryfile.com/blog/?feed=rss2",
     "latestArticle": {
-      "title": "SF Diary Review: ASTOUNDING SF – January 1947.",
-      "url": "https://mysteryfile.com/blog/?p=93138",
-      "summary": "ASTOUNDING SF – January 1947. Editor: John W. Campbell, Jr. Cover art by [William] Timmins. Overall rating: *** LEWIS PADGETT “Tomorrow and Tomorrow.” Serial; part 1 of 2. A review of the complete st…",
-      "publishedAt": "2026-12-15T02:49:29.000Z"
+      "title": "Stories I’m Reading: STEPHEN KING “Quitters, Inc.”",
+      "url": "https://mysteryfile.com/blog/?p=93139",
+      "summary": "STEPHEN KING “Quitters, Inc.” First appeared in Night Shift (Doubleday, hardcover, 1978). Reprinted in Best Detective Stories of the Year, edited by Edward D. Hoch (1079) and in Prime Suspects, edite…",
+      "publishedAt": "2026-12-16T01:43:03.000Z"
     }
   },
   "https://mytordstifeswords.wordpress.com/": {
@@ -8844,7 +8844,7 @@
     }
   },
   "https://pr3p.co.uk/pr3p-blog/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://pr3p.co.uk/index.xml"
   },
   "https://prashantlal19619.wordpress.com/": {
@@ -10668,7 +10668,7 @@
     }
   },
   "https://startprepping.co.uk/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://startprepping.co.uk/index.xml"
   },
   "https://steffordiii.wordpress.com/": {
@@ -11100,7 +11100,7 @@
     "feedUrl": "https://tenebraelux.site/_a/icon.7cba5dee73.svg"
   },
   "https://tenfootpole.org/ironspike/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-14",
     "feedUrl": "https://tenfootpole.org/ironspike/?feed=rss2",
     "latestArticle": {
@@ -12090,7 +12090,7 @@
     }
   },
   "https://thoughts.uncountable.uk/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://thoughts.uncountable.uk/index.xml"
   },
   "https://threwmikeseyez.com/": {
@@ -12363,7 +12363,7 @@
     }
   },
   "https://trueadventureseeker.com/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://trueadventureseeker.com/index.xml"
   },
   "https://ttdlabyrinth.wordpress.com/": {
@@ -13514,7 +13514,7 @@
     }
   },
   "https://www.designswarm.com/blog/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-08",
     "feedUrl": "https://www.designswarm.com/blog/feed/",
     "latestArticle": {
@@ -13615,7 +13615,7 @@
     }
   },
   "https://www.fluxblog.org/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-10",
     "feedUrl": "https://www.fluxblog.org/feed/",
     "latestArticle": {
@@ -13751,7 +13751,7 @@
     }
   },
   "https://www.horrorsociety.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-15",
     "feedUrl": "https://www.horrorsociety.com/feed/",
     "latestArticle": {
@@ -13997,7 +13997,7 @@
     "status": "unavailable"
   },
   "https://www.madornomad.com/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://www.madornomad.com/index.xml"
   },
   "https://www.manton.org/": {
@@ -14014,7 +14014,7 @@
     "status": "unavailable"
   },
   "https://www.maproomblog.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-10",
     "feedUrl": "https://www.maproomblog.com/feed/",
     "latestArticle": {
@@ -14128,13 +14128,13 @@
   },
   "https://www.newsfromme.com/": {
     "status": "success",
-    "lastPublished": "2026-12-15",
+    "lastPublished": "2026-12-16",
     "feedUrl": "https://www.newsfromme.com/feed/",
     "latestArticle": {
-      "title": "Dandy Randy",
-      "url": "https://www.newsfromme.com/2026/12/15/dandy-randy-2/",
-      "summary": "Mr. Rainbow wishes us all a Merry Tsunami… [...] Read More... from Dandy Randy",
-      "publishedAt": "2026-12-15T16:33:14.000Z"
+      "title": "12 Days of Christmas Videos – Day 2",
+      "url": "https://www.newsfromme.com/2026/12/15/12-days-of-christmas-videos-day-2/",
+      "summary": "You've seen this one here before. Josh Turner's band and two young ladies who call themselves The Ladybugs do their version of \"Rockin' Around the Christmas Tree,\" made famous by the great Brenda Lee…",
+      "publishedAt": "2026-12-16T01:41:39.000Z"
     }
   },
   "https://www.nextstoplisbon.com/": {
@@ -14351,7 +14351,7 @@
     }
   },
   "https://www.qwantz.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-14",
     "feedUrl": "https://qwantz.com/rssfeed.php",
     "latestArticle": {
@@ -14375,7 +14375,7 @@
     }
   },
   "https://www.retrogarden.co.uk/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://www.retrogarden.co.uk/index.xml"
   },
   "https://www.rhyswynne.co.uk/": {
@@ -14494,9 +14494,9 @@
     }
   },
   "https://www.smarthomebeginner.com/": {
-    "status": "unknown",
+    "status": "success",
     "lastPublished": "2026-11-28",
-    "feedUrl": "https://www.simplehomelab.com/favicon.svg",
+    "feedUrl": "https://www.simplehomelab.com/feed/",
     "latestArticle": {
       "title": "TWIL 2026 Wk48: MariaDB Docker Upgrade Mistake I Never Saw",
       "url": "https://www.simplehomelab.com/mariadb-docker-upgrade/",
@@ -14678,7 +14678,7 @@
     "status": "unavailable"
   },
   "https://www.thedarkmagazine.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-01",
     "feedUrl": "https://www.thedarkmagazine.com/feed/",
     "latestArticle": {
@@ -14689,7 +14689,7 @@
     }
   },
   "https://www.thefrugalgamer.net/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-08",
     "feedUrl": "https://www.thefrugalgamer.net/rss.xml",
     "latestArticle": {
@@ -14700,7 +14700,7 @@
     }
   },
   "https://www.thefrugalgamer.net/blog/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-08",
     "feedUrl": "https://www.thefrugalgamer.net/rss.xml",
     "latestArticle": {
@@ -14743,7 +14743,7 @@
     }
   },
   "https://www.theimpulsivebuy.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-15",
     "feedUrl": "https://www.theimpulsivebuy.com/wordpress/feed/",
     "latestArticle": {
@@ -14754,7 +14754,7 @@
     }
   },
   "https://www.theimpulsivebuy.com/wordpress/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-15",
     "feedUrl": "https://www.theimpulsivebuy.com/wordpress/feed/",
     "latestArticle": {
@@ -14852,7 +14852,7 @@
     }
   },
   "https://www.thisishorror.co.uk/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-14",
     "feedUrl": "https://www.thisishorror.co.uk/feed/",
     "latestArticle": {

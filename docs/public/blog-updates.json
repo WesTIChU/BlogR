@@ -525,7 +525,7 @@
     }
   },
   "https://alishawhittam.com/blog/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://alishawhittam.com/index.xml"
   },
   "https://alisonwilder.com/blog/": {
@@ -2281,9 +2281,9 @@
     }
   },
   "https://chrislt.nz/": {
-    "status": "unknown",
+    "status": "success",
     "lastPublished": "2026-12-14",
-    "feedUrl": "https://chrislt.nz/myhost-verify?r=%2findex%2exml%3f",
+    "feedUrl": "https://chrislt.nz/feed/",
     "latestArticle": {
       "title": "Moving to a private newsletter on 1 January",
       "url": "https://chrislt.nz/private-newsletter/",
@@ -2510,8 +2510,9 @@
     "lastPublished": "2026-12-16",
     "feedUrl": "https://comicsdc.blogspot.com/rss.xml",
     "latestArticle": {
-      "title": "Summit Souvenir by Daniel Boris",
-      "publishedAt": "2026-12-16T04:19:55.000Z"
+      "title": "Comics Research Bibliography citations update, 12/15/2026",
+      "summary": "*Poskit, Kjartan and Daniel Postgate [illos]. 2008. Murder Maths: Awesome Arithmetricks [reprint of 1999’s The Essential Arithmetricks]. London: Scholastic. *Unknown. 2015. Clangers: After Their Debu…",
+      "publishedAt": "2026-12-16T13:01:14.000Z"
     }
   },
   "https://comicss.art/": {
@@ -2578,10 +2579,10 @@
     "lastPublished": "2026-12-16",
     "feedUrl": "https://conservativehome.com/feed/",
     "latestArticle": {
-      "title": "Julian Ellacott: The selections process has changed, the party has changed, it’s a change members should get behind",
-      "url": "https://conservativehome.com/2026/12/16/julian-ellacott-the-selections-process-has-changed-the-party-has-changed-its-a-change-members-should-get-behind/",
-      "summary": "The prize is to have candidates whom local members are proud to campaign for, knowing that they have been selected against the very best competitors. That means putting the best possible choice of ap…",
-      "publishedAt": "2026-12-16T11:00:48.000Z"
+      "title": "Shivani Raja MP: Police warrant cards should not come at the expense of women’s safeguards",
+      "url": "https://conservativehome.com/2026/12/16/shivani-raja-mp-police-warrant-cards-should-not-come-at-the-expense-of-womens-safeguards/",
+      "summary": "The Government must now provide answers on the warrant card issue and demonstrate that it is serious about protecting single-sex safeguards. Public confidence in policing depends on it, and women's r…",
+      "publishedAt": "2026-12-16T13:00:36.000Z"
     }
   },
   "https://convertheictojpg.org/": {
@@ -2809,10 +2810,10 @@
     "lastPublished": "2026-12-16",
     "feedUrl": "https://cryptonews.mobile/feed.xml",
     "latestArticle": {
-      "title": "Bitcoin exchanges lose 46,601 BTC in biggest weekly outflow in a year",
-      "url": "https://cryptonews.mobile/news/bitcoin-exchange-outflows-46601-btc-week",
-      "summary": "Net Bitcoin exchange withdrawals reached 46,601 BTC in the seven days through December 15, 2026, the largest weekly outflow in a year, with 21,909 BTC leaving on December 15 alone while the price sta…",
-      "publishedAt": "2026-12-16T12:36:02.000Z"
+      "title": "Kraken resolves deposit and withdrawal delays after seven hours",
+      "url": "https://cryptonews.mobile/news/kraken-resolves-deposit-withdrawal-delays-december",
+      "summary": "Kraken marked a deposit and withdrawal incident resolved at 11:14 UTC on December 16, 2026, about seven hours and twenty minutes after warning transfers could be delayed. All 730 funding entries were…",
+      "publishedAt": "2026-12-16T13:34:02.000Z"
     }
   },
   "https://css-tricks.com/": {
@@ -2961,7 +2962,7 @@
     }
   },
   "https://davidgerard.co.uk/blockchain/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-07",
     "feedUrl": "https://davidgerard.co.uk/blockchain/feed/",
     "latestArticle": {
@@ -3297,13 +3298,13 @@
   },
   "https://donalclancy.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-15",
+    "lastPublished": "2026-12-16",
     "feedUrl": "https://donalclancy.wordpress.com/feed/",
     "latestArticle": {
-      "title": "In the Convent Church",
-      "url": "https://donalclancy.wordpress.com/2026/12/15/in-the-convent-church/",
-      "summary": "A couple of photographs from inside the Franciscan Convent church. I would describe it as a very plain and a very old fashioned chapel. Mostly whitewashed walls without murals or paintings. As you ca…",
-      "publishedAt": "2026-12-15T20:54:19.000Z"
+      "title": "The towers of Avalle",
+      "url": "https://donalclancy.wordpress.com/2026/12/16/the-towers-of-avalle/",
+      "summary": "One of my all time favourite fantasy novels is Tigana by Guy Gavriel Kay. If you have never read it, then do. Even if you detest fantasy as a concept it will not disappoint. Much of the plot revolves…",
+      "publishedAt": "2026-12-16T13:25:26.000Z"
     }
   },
   "https://doneintab.com/": {
@@ -3520,7 +3521,7 @@
     "status": "unavailable"
   },
   "https://ejesim.com/blog/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://ejesim.com/index.xml"
   },
   "https://eklausmeier.goip.de/": {
@@ -3915,13 +3916,13 @@
   },
   "https://fossilhuntress.blogspot.com/": {
     "status": "success",
-    "lastPublished": "2026-12-15",
+    "lastPublished": "2026-12-16",
     "feedUrl": "https://fossilhuntress.blogspot.com/feeds/posts/default",
     "latestArticle": {
-      "title": "BOREALOPELTA — THE DAY A HEAVY EQUIPMENT OPERATOR FOUND A DRAGON",
-      "url": "https://fossilhuntress.blogspot.com/2026/12/borealopelta-day-heavy-equipment.html",
-      "summary": "There are good days at work. There are exceptionally good days at work. And then there is the day you accidentally excavate a 110-million-year-old dragon.On the afternoon of March 21, 2011, Shawn Fun…",
-      "publishedAt": "2026-12-15T13:00:00.000Z"
+      "title": "A WEE TUSK SHELL AND THE ART OF LIVING IN DENIAL",
+      "url": "https://fossilhuntress.blogspot.com/2026/12/a-wee-tusk-shell-and-art-of-living-in.html",
+      "summary": "If you are going to spend your entire adult life with your head buried in the sand, you may as well have a rather splendid little shell in which to do it.This lovely wee beastie is a fossil tusk shel…",
+      "publishedAt": "2026-12-16T13:00:00.000Z"
     }
   },
   "https://found-media-archive.neocities.org/": {
@@ -4381,7 +4382,7 @@
     }
   },
   "https://greg.org/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2017-12-12",
     "feedUrl": "https://greg.org/atom.xml",
     "latestArticle": {
@@ -4679,13 +4680,13 @@
   },
   "https://heningstories.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-15",
+    "lastPublished": "2026-12-16",
     "feedUrl": "https://heningstories.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Before Accepting a Friend Request",
-      "url": "https://heningstories.wordpress.com/2026/12/15/before-accepting-a-friend-request/",
-      "summary": "A simple reflection on friendship, trust and keeping sensible boundaries in the digital world.",
-      "publishedAt": "2026-12-15T09:03:08.000Z"
+      "title": "Enjoy Life, Spend Less",
+      "url": "https://heningstories.wordpress.com/2026/12/16/enjoy-life-spend-less/",
+      "summary": "Saving money does not mean giving up life's pleasures. It is about spending mindfully, making sensible choices, and finding a balance between financial responsibility and enjoying life. 🌹",
+      "publishedAt": "2026-12-16T13:10:21.000Z"
     }
   },
   "https://herdailydoses.wordpress.com/": {
@@ -5045,10 +5046,10 @@
     "lastPublished": "2026-12-16",
     "feedUrl": "https://insidegunners.site/rss.xml",
     "latestArticle": {
-      "title": "Lewis-Skelly Needs One New Habit to Take Minutes Back From Bruno",
-      "url": "https://insidegunners.site/opinion/myles-lewis-skelly-arsenal-bruno-guimaraes-minutes-box-runs",
-      "summary": "Myles Lewis-Skelly played one minute against Bournemouth while Bruno Guimaraes scored. The numbers show what Arteta wants from the third midfielder. In the Premier League, Lewis-Skelly has 506 minute…",
-      "publishedAt": "2026-12-16T10:45:29.000Z"
+      "title": "REPORT: Antonio Nusa Favours Arsenal as PSG Join January Race",
+      "url": "https://insidegunners.site/transfer-news/report-antonio-nusa-arsenal-psg-record-fee-leipzig",
+      "summary": "Antonio Nusa reportedly favours Arsenal over Paris Saint-Germain, but RB Leipzig could demand a club record fee for a January sale. The Independent say Antonio Nusa favours Arsenal over PSG. The Time…",
+      "publishedAt": "2026-12-16T05:08:54.000Z"
     }
   },
   "https://integratedintegrity.wordpress.com/": {
@@ -5218,10 +5219,10 @@
     "lastPublished": "2026-12-16",
     "feedUrl": "https://ivorplumberpoet.press/feed/",
     "latestArticle": {
-      "title": "Infatigable (a Haiku)",
-      "url": "https://ivorplumberpoet.press/2026/12/16/infatigable-a-haiku/",
-      "summary": "Confined to home for the day, I found myself looking upward. A butterfly crossed the afternoon sky, moving effortlessly through sunlight and cloud, and my HB pencil took note. Indefatigable (a Haiku)…",
-      "publishedAt": "2026-12-16T05:13:43.000Z"
+      "title": "Our Chromatic Evening Sky (a Tanka)",
+      "url": "https://ivorplumberpoet.press/2026/12/17/our-chromatic-evening-sky-a-tanka/",
+      "summary": "As summer daylight slips beyond the horizon, the evening sky begins its slow transformation. Last night’s colours inspired this tanka. Our Chromatic Evening Sky (a Tanka) Today’s summer sunHas alread…",
+      "publishedAt": "2026-12-16T13:01:00.000Z"
     }
   },
   "https://jahir.dev/": {
@@ -5890,9 +5891,8 @@
     "lastPublished": "2026-12-16",
     "feedUrl": "https://kmflett.blog/feed/atom/",
     "latestArticle": {
-      "url": "https://kmflett.blog/2026/12/16/margaret-thatchers-favourite-christmas-song/",
-      "summary": "Mrs. Thatcher I love it, I love it, and we now have got the most beautiful record player, a stereophonic one, which gives us enormous pleasure, the sound is lovely and somehow it just transports you …",
-      "publishedAt": "2026-12-16T10:59:38.000Z"
+      "url": "https://kmflett.blog/2026/12/16/yaxley-lennon-escapes-jail/",
+      "publishedAt": "2026-12-16T13:34:14.000Z"
     }
   },
   "https://knifesteelnerds.com/": {
@@ -6029,13 +6029,13 @@
   },
   "https://laststandonzombieisland.com/": {
     "status": "success",
-    "lastPublished": "2026-12-15",
+    "lastPublished": "2026-12-16",
     "feedUrl": "https://laststandonzombieisland.com/feed/",
     "latestArticle": {
-      "title": "Canucks Leaning into Vintage Camo",
-      "url": "https://laststandonzombieisland.com/2026/12/15/canucks-leaning-into-vintage-camo/",
-      "summary": "The 5,000-ton Halifax-class frigate HMCS Toronto (FFH 333) recently returned to HMC Dockyard Halifax sporting a WWII-inspired Admiralty Western Approaches camouflage design. The 43-year-old frigate j…",
-      "publishedAt": "2026-12-15T13:00:59.000Z"
+      "title": "Warship Wednesday 16 December 2026: From Nanking to Copenhagen and Back",
+      "url": "https://laststandonzombieisland.com/2026/12/16/warship-wednesday-16-december-2026-from-nanking-to-copenhagen-and-back/",
+      "summary": "Here at LSOZI, we take a break every Wednesday to explore the old steam/diesel navies from 1833 to 1954, profiling a different ship each week. These ships have a life, a tale all their own, and somet…",
+      "publishedAt": "2026-12-16T13:00:27.000Z"
     }
   },
   "https://laurasmiscmusings.blogspot.com/": {
@@ -6054,10 +6054,10 @@
     "lastPublished": "2026-12-16",
     "feedUrl": "https://lawakhigbe.com/feed/",
     "latestArticle": {
-      "title": "Save a Penny/Kobo/Cent a day",
-      "url": "https://lawakhigbe.com/2026/12/16/save-a-penny-kobo-cent-a-day/",
-      "summary": "How can you save money without sacrificing your lifestyle? And send a rich man through the eye of a needle for a camel to enter heaven without sacrifices",
-      "publishedAt": "2026-12-16T01:40:00.000Z"
+      "title": "Nuremberg at 80: The Trial That Changed International Law and the Unfinished Business of Justice by Lawson Akhigbe",
+      "url": "https://lawakhigbe.com/2026/12/16/nuremberg-at-80-the-trial-that-changed-international-law-and-the-unfinished-business-of-justice-by-lawson-akhigbe/",
+      "summary": "Eighty years after the verdicts at Nuremberg, the world is still struggling with the question that confronted the victorious Allied powers in 1945: can those who exercise political and military power…",
+      "publishedAt": "2026-12-16T13:00:00.000Z"
     }
   },
   "https://lawasked.com/": {
@@ -6879,7 +6879,7 @@
     "feedUrl": "https://meltvalue.com/favicon.svg"
   },
   "https://meme.am/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://meme.am/static/favicon.svg?v=20260901-ui-10"
   },
   "https://memoirsofanairwarrior.wordpress.com/": {
@@ -7270,13 +7270,13 @@
   },
   "https://mossandfog.com/": {
     "status": "success",
-    "lastPublished": "2026-12-15",
+    "lastPublished": "2026-12-16",
     "feedUrl": "https://mossandfog.com/feed/",
     "latestArticle": {
-      "title": "We Put 87 Years of Concept Cars on the Same Stretch of Highway",
-      "url": "https://mossandfog.com/87-years-of-concept-cars/",
-      "summary": "We made a short film to see what 18 of our favorite concept cars would look like passing one another, from the 1938 Buick Y-Job to the 2025 Electra Orbit. The post We Put 87 Years of Concept Cars on …",
-      "publishedAt": "2026-12-15T19:54:33.000Z"
+      "title": "Rain Szeto Paints Crowded Little Rooms Full of Life (and Usually a Cat)",
+      "url": "https://mossandfog.com/rain-szeto-ink-watercolor-illustrations/",
+      "summary": "San Francisco artist Rain Szeto fills small ink and watercolor paintings with corner shops, cluttered kitchens, invented city streets and, almost always, a cat. The post Rain Szeto Paints Crowded Lit…",
+      "publishedAt": "2026-12-16T13:07:00.000Z"
     }
   },
   "https://mottlegame.dev/": {
@@ -7452,13 +7452,13 @@
   },
   "https://musingsofanoldfart.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-15",
+    "lastPublished": "2026-12-16",
     "feedUrl": "https://musingsofanoldfart.wordpress.com/feed/",
     "latestArticle": {
-      "title": "“Overtly unlawful backroom deal",
-      "url": "https://musingsofanoldfart.wordpress.com/2026/12/15/overtly-unlawful-backroom-deal/",
-      "summary": "A Reuters headline caught my eye – “Eight states sue Trump administration over $1.1bn deal to cancel offshore wind lease.” The subheading is alarming –“Democratic-led states argue the agreement to pa…",
-      "publishedAt": "2026-12-15T12:48:50.000Z"
+      "title": "Another workaround leads to a trade agreement",
+      "url": "https://musingsofanoldfart.wordpress.com/2026/12/16/another-workaround-leads-to-a-trade-agreement/",
+      "summary": "I have spoken on many occasions when an organization or company becomes difficult to deal with, others will vote with their feet and find other sources. This defines the US under Trump, as he has mad…",
+      "publishedAt": "2026-12-16T13:31:23.000Z"
     }
   },
   "https://mybpool.wordpress.com/": {
@@ -7813,10 +7813,10 @@
     "lastPublished": "2026-12-16",
     "feedUrl": "https://news.jamaica-homes.com/feed/",
     "latestArticle": {
-      "title": "The Proposed 50-Year Mortgage: Affordable Housing or Generational Debt?",
-      "url": "https://news.jamaica-homes.com/2026/12/16/the-proposed-50-year-mortgage-affordable-housing-or-generational-debt/",
-      "summary": "Jamaica’s ambition to make homeownership accessible to tourism workers deserves recognition. But stretching mortgage repayments across half a century risks turning the dream of owning a home into a f…",
-      "publishedAt": "2026-12-16T12:40:06.000Z"
+      "title": "Jamaica Bought 2,500 Homes. A Year Later, Families Are Still Waiting.",
+      "url": "https://news.jamaica-homes.com/2026/12/16/two-thousand-houses-nowhere-to-put-them-melissa-modular-homes/",
+      "summary": "As a second Christmas approaches after Hurricane Melissa, Jamaica’s emergency housing programme exposes the costly divide between buying houses and creating places where people can actually live.",
+      "publishedAt": "2026-12-16T13:44:16.000Z"
     }
   },
   "https://newyearplan.com/": {
@@ -7966,10 +7966,10 @@
     "lastPublished": "2026-12-16",
     "feedUrl": "https://novoplyn.com.ua/feed/",
     "latestArticle": {
-      "title": "Слухання про свободу слова в Раді заплановані на січень–лютий 2027 року",
-      "url": "https://novoplyn.com.ua/novyny/slukhannia-pro-svobodu-slova-v-radi-zaplanovani-na-sichen-liutyi-2027-roku/",
-      "summary": "Профільні комітети Верховної Ради проведуть спільні слухання про стан свободи слова в Україні протягом січня–лютого 2027 року.",
-      "publishedAt": "2026-12-16T11:35:13.000Z"
+      "title": "Двоє законопроєктів про захист працівників у воєнний час рекомендовано до розгляду",
+      "url": "https://novoplyn.com.ua/novyny/dvoie-zakonoproiektiv-pro-zakhyst-pratsivnykiv-u-voiennyi-chas-rekomendovano-do-rozghliadu/",
+      "summary": "Комітет рекомендував Раді взяти за основу законопроєкти №16126 і №15502 про соціальний захист і затвердив пропозиції до плану на 2027 рік.",
+      "publishedAt": "2026-12-16T12:55:07.000Z"
     }
   },
   "https://nstperfume.com/": {
@@ -8061,13 +8061,13 @@
   },
   "https://occupy25.com/": {
     "status": "success",
-    "lastPublished": "2026-12-15",
+    "lastPublished": "2026-12-16",
     "feedUrl": "https://occupy25.com/feed/",
     "latestArticle": {
-      "title": "From Occupy Wall Street to Virginia: Medical Debt Abolition Becomes Public Policy",
-      "url": "https://occupy25.com/2026/12/15/from-occupy-wall-street-to-virginia-medical-debt-abolition/",
-      "summary": "Fifteen years after Occupy Wall Street pioneered grassroots debt abolition, Virginia proposes using $3 million to eliminate hundreds of millions in medical debt through the organization co-founded by…",
-      "publishedAt": "2026-12-15T14:05:00.000Z"
+      "title": "The Men’s Mental Health Crisis: When Being Able to Work Is Mistaken for Being Well",
+      "url": "https://occupy25.com/2026/12/16/the-mens-mental-health-crisis-when-being-able-to-work-is-mistaken-for-being-well/",
+      "summary": "Men die by suicide at nearly four times the rate of women in America, yet receive mental health treatment less frequently. Just Another First Occupier examines the destructive culture of toughness, i…",
+      "publishedAt": "2026-12-16T13:05:00.000Z"
     }
   },
   "https://ofcoffeethoughts.com/": {
@@ -8289,13 +8289,13 @@
   },
   "https://pantsaflame.blogspot.com/": {
     "status": "success",
-    "lastPublished": "2026-11-30",
+    "lastPublished": "2026-12-16",
     "feedUrl": "https://pantsaflame.blogspot.com/feeds/posts/default",
     "latestArticle": {
-      "title": "Monday Update: Pre-Trial Hearing, Etc.",
-      "url": "https://pantsaflame.blogspot.com/2026/11/monday-update-pre-trial-hearing-etc.html",
-      "summary": "It's November 30, which means Bill is back in court today, in a pre-trial appearance for his five new charges (1x Obstruction of Justice, 2x Failure to Comply, 2x Failure to Attend Court). I have no …",
-      "publishedAt": "2026-11-30T14:06:02.021Z"
+      "title": "Pre-Christmas Update",
+      "url": "https://pantsaflame.blogspot.com/2026/12/pre-christmas-update.html",
+      "summary": "I don't have any significant Bill updates for you - he's still in jail (and isn't likely to get out any time soon; as I've mentioned previously, he will remain there until sentencing on January 12, a…",
+      "publishedAt": "2026-12-16T13:45:14.805Z"
     }
   },
   "https://paperpools.blogspot.com/": {
@@ -8840,7 +8840,7 @@
     }
   },
   "https://pr3p.co.uk/pr3p-blog/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://pr3p.co.uk/index.xml"
   },
   "https://prashantlal19619.wordpress.com/": {
@@ -9335,10 +9335,10 @@
     "lastPublished": "2026-12-15",
     "feedUrl": "https://restaurantsbrighton.co.uk/feed/",
     "latestArticle": {
-      "title": "Cork Talk: This Year’s Festive Wine Picks, by Brighton & Hove Restaurateurs",
-      "url": "https://restaurantsbrighton.co.uk/christmas-wine-pairings/",
-      "summary": "Wine know-how at Christmas can not only impress your guests but also make your kitchen efforts sing louder. From the celebratory fizz to pairing perfection to your choice of meat or veggies, they lif…",
-      "publishedAt": "2026-12-15T11:36:50.000Z"
+      "title": "New Year’s Eve Brighton 2026",
+      "url": "https://restaurantsbrighton.co.uk/new-years-eve-events-brighton/",
+      "summary": "New Year’s Eve Brighton 2026 New Year’s Eve in Brighton and Hove Written by Nick Harvey, Brighton local, December 16th New Year’s Eve in Brighton falls on Thursday 31 December 2026, and the city is r…",
+      "publishedAt": "2026-12-15T14:08:36.000Z"
     }
   },
   "https://retiredkalam.com/": {
@@ -10454,13 +10454,13 @@
   },
   "https://sloopie72.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-14",
+    "lastPublished": "2026-12-16",
     "feedUrl": "https://sloopie72.wordpress.com/feed/",
     "latestArticle": {
-      "title": "BASS 2026: Tiphanie Yanique, “Looking House” from Conjunctions #84",
-      "url": "https://sloopie72.wordpress.com/2026/12/14/bass-2026-tiphanie-yanique-looking-house-from-conjunctions-84/",
-      "summary": "I have sons, a brother, and many men in my life whom I adore. I am very interested in how manhood is made. In this piece, I wanted to see what it might mean to take someone from boyhood to manhood – …",
-      "publishedAt": "2026-12-14T13:00:00.000Z"
+      "title": "BASS 2026: Paul Yoon, “The New Coast” from The New Yorker, 11/9/2025",
+      "url": "https://sloopie72.wordpress.com/2026/12/16/bass-2026-paul-yoon-the-new-coast-from-the-new-yorker-11-9-2025/",
+      "summary": "I was in the middle of working on a novel called “Etna,” which is coming out next summer—it’s about a dog traversing a fictional country recovering from war. There’s a part where the dog spends some …",
+      "publishedAt": "2026-12-16T13:00:00.000Z"
     }
   },
   "https://sluggerotoole.com/": {
@@ -10653,17 +10653,17 @@
   },
   "https://starfirelounge.com/": {
     "status": "success",
-    "lastPublished": "2026-12-11",
+    "lastPublished": "2026-12-16",
     "feedUrl": "https://starfirelounge.com/feed/",
     "latestArticle": {
-      "title": "Sukie’s Witch Mode",
-      "url": "https://starfirelounge.com/2026/12/11/sukie-s-witch-mode/",
-      "summary": "I’ve always considered The Witches of Eastwick to be the gold standard when it comes to all-time hair movies. It’s a glorious showcase for the mesmerizing locks on the heads of its three leads—Cher, …",
-      "publishedAt": "2026-12-11T13:37:00.000Z"
+      "title": "What I’ve Been Watching: Late Fall 2026",
+      "url": "https://starfirelounge.com/2026/12/16/what-ive-been-watching-2/",
+      "summary": "It’s time for another rundown of the movies I’ve been watching recently! Most of these were November watches, as so far my December has been pretty light on movie watching, unfortunately, thanks to a…",
+      "publishedAt": "2026-12-16T13:37:00.000Z"
     }
   },
   "https://startprepping.co.uk/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://startprepping.co.uk/index.xml"
   },
   "https://steffordiii.wordpress.com/": {
@@ -11186,13 +11186,13 @@
   },
   "https://theantileslie.com/": {
     "status": "success",
-    "lastPublished": "2026-12-15",
+    "lastPublished": "2026-12-16",
     "feedUrl": "https://theantileslie.com/feed/",
     "latestArticle": {
-      "title": "Being a Baldwin",
-      "url": "https://theantileslie.com/2026/12/15/being-a-baldwin/",
-      "summary": "My hairdresser is Monet at Hair Cuttery in Pikesville, and I cannot recommend her enough. She makes me into a Baldwin every time. And it’s just so cute that references to Clueless fit. 🙂 Anyway, I wa…",
-      "publishedAt": "2026-12-15T15:04:17.000Z"
+      "title": "Define Your Parameters Before You Spend",
+      "url": "https://theantileslie.com/2026/12/16/define-your-parameters-before-you-spend/",
+      "summary": "How can you save money without sacrificing your lifestyle? View all responses I have found that it is really hard to mess up a budget on purpose. What derails it is deciding to spend money out of a b…",
+      "publishedAt": "2026-12-16T12:54:47.000Z"
     }
   },
   "https://theautismcafe.com/": {
@@ -12778,13 +12778,13 @@
   },
   "https://wellafter50.page/": {
     "status": "success",
-    "lastPublished": "2026-12-15",
+    "lastPublished": "2026-12-16",
     "feedUrl": "https://sturdyyears.com/feed/",
     "latestArticle": {
-      "title": "Live Like the Blue Zones on a Small Retirement Check",
-      "url": "https://sturdyyears.com/blue-zones-on-a-budget/",
-      "summary": "You don't need money to live like the Blue Zones. Here's how folks on a small retirement check can eat, move and find their people the way the longest-lived do.",
-      "publishedAt": "2026-12-15T13:00:00.000Z"
+      "title": "Old Soul, Late Bloomer: Your Spirit Is Just Getting Started",
+      "url": "https://sturdyyears.com/old-soul-late-bloomer/",
+      "summary": "Ram Dass, Louise Hay and Eckhart Tolle found their spirit came alive late in life. Why getting older can be the season your inner life finally blooms.",
+      "publishedAt": "2026-12-16T13:00:00.000Z"
     }
   },
   "https://whatisemptiness.com/": {
@@ -13122,10 +13122,10 @@
     "lastPublished": "2026-12-16",
     "feedUrl": "https://www.animesparks.blog/rss.xml",
     "latestArticle": {
-      "title": "Are the Bocchi the Rock! Recap Movies Worth It After the Series?",
-      "url": "https://www.animesparks.blog/blog/bocchi-the-rock-recap-movies-worth-watching",
-      "summary": "The recap films aren’t a sequel. Here’s what the new music and theatrical cut add, and when the TV episodes are the better rewatch.",
-      "publishedAt": "2026-12-16T11:01:49.000Z"
+      "title": "Do You Need to Watch The Tatami Galaxy Before Time Machine Blues?",
+      "url": "https://www.animesparks.blog/blog/tatami-galaxy-before-time-machine-blues",
+      "summary": "Time Machine Blues tells its own story. Here’s when to watch The Tatami Galaxy first and when to jump straight into the follow-up.",
+      "publishedAt": "2026-12-16T13:03:42.000Z"
     }
   },
   "https://www.annaeverywhere.com/": {
@@ -13347,10 +13347,10 @@
     "lastPublished": "2026-12-16",
     "feedUrl": "https://www.celticquicknews.co.uk/feed/",
     "latestArticle": {
-      "title": "Newco accounts: we have seen this movie before",
-      "url": "https://www.celticquicknews.co.uk/newco-accounts-we-have-seen-this-movie-before/",
-      "summary": "Celtic and Newco have both published accounts for the year to 30 June 2026. Celtic had a poor year by our standards: no Champions League money, a £4.8m loss and £10.9m less in the bank. Newco lost £1…",
-      "publishedAt": "2026-12-16T12:03:36.000Z"
+      "title": "LEE IN CHARGE",
+      "url": "https://www.celticquicknews.co.uk/lee-in-charge-2/",
+      "summary": "RYAN LEE will be in charge of Celtic’s Premiership encounter against Aberdeen in the High Noon showdown at Pittodrie on Sunday. It will be the referee’s fourth game involving the Hoops this season wi…",
+      "publishedAt": "2026-12-16T13:20:42.000Z"
     }
   },
   "https://www.clauseandeffect.uk/": {
@@ -13366,13 +13366,13 @@
   },
   "https://www.cleverdude.com/": {
     "status": "success",
-    "lastPublished": "2026-12-15",
+    "lastPublished": "2026-12-16",
     "feedUrl": "https://www.cleverdude.com/feed/",
     "latestArticle": {
-      "title": "Would You Let ChatGPT Order Your Dinner? A New Startup Is Betting You Will",
-      "url": "https://www.cleverdude.com/content/chatgpt-ai-food-ordering-bites/",
-      "summary": "By the time you’ve scrolled through three restaurant menus, compared delivery fees, and discovered that your $18 dinner will actually cost $30, ordering takeout can feel considerably less convenient …",
-      "publishedAt": "2026-12-15T23:19:35.000Z"
+      "title": "Seven Household Expenses That Could Be Eating Into Your Savings",
+      "url": "https://www.cleverdude.com/content/seven-household-expenses-that-could-be-eating-into-your-savings/",
+      "summary": "Some household expenses arrive with a warning label. Others quietly collect money every month while nobody pays much attention. The second category deserves a closer look because familiar bills have …",
+      "publishedAt": "2026-12-16T13:44:22.000Z"
     }
   },
   "https://www.cleverhiker.com/blog": {
@@ -13825,7 +13825,7 @@
     }
   },
   "https://www.ispreview.co.uk/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-16",
     "feedUrl": "https://www.ispreview.co.uk/index.php/feed",
     "latestArticle": {
@@ -14347,13 +14347,13 @@
   },
   "https://www.qwantz.com/": {
     "status": "success",
-    "lastPublished": "2026-12-14",
+    "lastPublished": "2026-12-16",
     "feedUrl": "https://qwantz.com/rssfeed.php",
     "latestArticle": {
-      "title": "fred ott's LIE",
-      "url": "http://www.qwantz.com/index.php?comic=4554",
-      "summary": "archive - contact - sexy exciting merchandise - search - about holiday Dinosaur Comics merchandise deadlines approach! &larr; previous December 14th, 2026 next December 14th, 2026: Here it is: Fred O…",
-      "publishedAt": "2026-12-14T08:00:00.000Z"
+      "title": "ever wish you lived in a castle?  well hey here is a comic specifically engineered for you AND YOU ALONE",
+      "url": "http://www.qwantz.com/index.php?comic=4555",
+      "summary": "archive - contact - sexy exciting merchandise - search - about holiday Dinosaur Comics merchandise deadlines approach! &larr; previous December 16th, 2026 next December 16th, 2026: If you're interest…",
+      "publishedAt": "2026-12-16T08:00:00.000Z"
     }
   },
   "https://www.rangersreview.co.uk/": {
@@ -14448,13 +14448,13 @@
   },
   "https://www.savingadvice.com/": {
     "status": "success",
-    "lastPublished": "2026-12-15",
+    "lastPublished": "2026-12-16",
     "feedUrl": "https://www.savingadvice.com/feed/",
     "latestArticle": {
-      "title": "Rocket Money Is Facing Federal Action Over Its Subscription Practices — What Customers Should Know",
-      "url": "https://www.savingadvice.com/articles/2026/12/15/10776157_rocket-money-ftc-settlement-refunds-subscription-practices.html",
-      "summary": "Quick Read Rocket Money has agreed to a proposed $27.5 million settlement following an enforcement action by the FTC and five states. Federal regulators allege that most users saved nothing despite a…",
-      "publishedAt": "2026-12-15T23:08:21.000Z"
+      "title": "California Sushi Restaurant Owners Plead Guilty to $14 Million Tax and Insurance Fraud Scheme, Ordered to Pay $22 Million in Restitution",
+      "url": "https://www.savingadvice.com/articles/2026/12/16/10776198_california-sushi-restaurant-owners-guilty-plea-tax-insurance-fraud.html",
+      "summary": "Quick Read California Attorney General Rob Bonta announced guilty pleas from two sushi restaurant co-owners who ran a multi-year tax and workers' compensation fraud scheme totaling more than $14 mill…",
+      "publishedAt": "2026-12-16T13:44:20.000Z"
     }
   },
   "https://www.scottishstoater.com/": {
@@ -14772,13 +14772,13 @@
   },
   "https://www.theminimalists.com/": {
     "status": "success",
-    "lastPublished": "2026-12-14",
+    "lastPublished": "2026-12-16",
     "feedUrl": "https://www.theminimalists.com/feed/",
     "latestArticle": {
-      "title": "Podcast Ep. 566 | Expensive Taste",
-      "url": "https://www.theminimalists.com/p566/",
-      "summary": "You can spend a fortune trying to look like you don’t care. The post Podcast Ep. 566 | Expensive Taste appeared first on The Minimalists .",
-      "publishedAt": "2026-12-14T13:00:00.000Z"
+      "title": "Counting Smiles",
+      "url": "https://www.theminimalists.com/smiles/",
+      "summary": "By Joshua Fields Millburn You can spend a fortune trying to look like you don’t care. Let me show you what I mean… Open a luxury magazine and count the smiles. Take your time. What you’ll notice, pag…",
+      "publishedAt": "2026-12-16T13:03:00.000Z"
     }
   },
   "https://www.themovieblog.com/": {
@@ -14797,10 +14797,10 @@
     "lastPublished": "2026-12-16",
     "feedUrl": "https://www.themovieboards.net/feed/",
     "latestArticle": {
-      "title": "Sour Patch Kids Launches Crunchers",
-      "url": "https://www.themovieboards.net/2026/12/16/sour-patch-kids-launches-crunchers/",
-      "summary": "SOUR PATCH KIDS is launching CRUNCHERS, bite-sized candies with a soft, chewy center and a crunchy, sour coating. The new CRUNCHERS offer a multi-textured, SOUR THEN SWEET experience in every bite. O…",
-      "publishedAt": "2026-12-16T12:41:00.000Z"
+      "title": "The LEGO® Yeti Trades Its Mountaintop for the New York City Skyline",
+      "url": "https://www.themovieboards.net/2026/12/16/the-lego-yeti-trades-its-mountaintop-for-the-new-york-city-skyline/",
+      "summary": "The LEGO® Yeti has spent weeks preparing and stacking gifts at the LEGO Holiday Workshop, and now it is ready for its biggest delivery yet. The Yeti traded its snow-capped mountaintop for one of New …",
+      "publishedAt": "2026-12-16T13:11:14.000Z"
     }
   },
   "https://www.thenewestrant.com/": {
@@ -14873,10 +14873,10 @@
     "lastPublished": "2026-12-16",
     "feedUrl": "https://www.timeextension.com/feeds/latest",
     "latestArticle": {
-      "title": "Taki Udon Confirms New SuperStation Memory Cards Are 'Shipping Now' and Offers Minor Updates on Other Projects",
-      "url": "https://www.timeextension.com/#article-210667",
-      "summary": "A bird in hand and nine in the bush. Easily-distracted techhead Taki Udon has offered some very slight updates on the status of his myriad projects. The updates came alongside images of a new batch o…",
-      "publishedAt": "2026-12-16T12:00:00.000Z"
+      "title": "Titus' 1994 Game Boy Adventure Monster Max Getting New Physical Release from Limited Run Games",
+      "url": "https://www.timeextension.com/#article-210636",
+      "summary": "It was a Graveyard... Smax... Given that the Game Boy had a staggering library of over 1000 games, it figures that some great titles slipped through the cracks. Fortunately, once and again, the hand …",
+      "publishedAt": "2026-12-16T13:00:00.000Z"
     }
   },
   "https://www.tootlepedal.com/": {
@@ -15182,13 +15182,13 @@
   },
   "https://yugenologyblog.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-15",
+    "lastPublished": "2026-12-16",
     "feedUrl": "https://yugenologyblog.wordpress.com/feed/",
     "latestArticle": {
-      "title": "A stranger’s kindness",
-      "url": "https://yugenologyblog.wordpress.com/2026/12/15/a-strangers-kindness/",
-      "summary": "A word in the right moment A gift that shouldn’t be Yet when it appears It’s everything you need The hand up when you are down The upgrade without a sound The time it takes to heal a wound Is shorten…",
-      "publishedAt": "2026-12-15T22:42:26.000Z"
+      "title": "From one hand to another",
+      "url": "https://yugenologyblog.wordpress.com/2026/12/16/from-one-hand-to-another/",
+      "summary": "Mystery becomes synergy When held in the right hand For all we’ve lost is somehow found Cast about in this here land Trinkets become treasures For some reason, or another Perhaps because who held the…",
+      "publishedAt": "2026-12-16T13:46:26.000Z"
     }
   },
   "https://yutengfei.com/en": {
@@ -15265,10 +15265,10 @@
     "lastPublished": "2026-12-16",
     "feedUrl": "https://zminota.com.ua/feed/",
     "latestArticle": {
-      "title": "Фонд безбар’єрності та єдині правила для всіх сфер: законопроєкт схвалив Кабмін",
-      "url": "https://zminota.com.ua/zminy/fond-bezbariernosti-ta-yedyni-pravyla-dlia-vsikh-sfer-zakonoproiekt-skhvalyv-kabmin/",
-      "summary": "Уряд схвалив законопроєкт про єдину політику безбар'єрності та Фонд безбар'єрності, який має фінансувати проєкти на конкурсній основі.",
-      "publishedAt": "2026-12-16T11:50:24.000Z"
+      "title": "Знак довіри НКРЕКП для сервісів порівняння цін на електроенергію",
+      "url": "https://zminota.com.ua/zminy/znak-doviry-nkrekp-dlia-servisiv-porivniannia-tsin-na-elektroenerhiiu/",
+      "summary": "НКРЕКП змінила Правила роздрібного ринку: з'являться вимоги до сервісів порівняння пропозицій електропостачальників і знак довіри.",
+      "publishedAt": "2026-12-16T13:40:18.000Z"
     }
   },
   "https://zomzam.com/": {

@@ -2176,7 +2176,7 @@
     "status": "unavailable"
   },
   "https://chaoslife.findchaos.com/comic": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-10-25",
     "feedUrl": "https://chaoslife.findchaos.com/feed",
     "latestArticle": {
@@ -2859,13 +2859,13 @@
   },
   "https://dafy.site/en/": {
     "status": "success",
-    "lastPublished": "2026-12-18",
+    "lastPublished": "2026-12-19",
     "feedUrl": "https://dafy.site/feed/",
     "latestArticle": {
-      "title": "Как установить и настроить Meitou Client для Kenshi",
-      "url": "https://dafy.site/meitou-client-kenshi/",
-      "summary": "Meitou Client для Kenshi привлекает новой графикой, но перед первым запуском возникает вопрос: получится ли перенести привычную сборку модов и сохранить мир долгого прохождения? У лаунчера и самой иг…",
-      "publishedAt": "2026-12-18T12:22:07.000Z"
+      "title": "Вышел ModPort для Oblivion Remastered: конвертер модов из оригинального Oblivion",
+      "url": "https://dafy.site/oblivion-remastered-news-modport-mod-converter/",
+      "summary": "ModPort для Oblivion Remastered – новое название конвертера Elder Scroll, которое ColdTyrant представил 18 декабря 2026 года вместе с обновленным интерфейсом и новым логотипом. Инструмент по-прежнему…",
+      "publishedAt": "2026-12-19T08:47:22.000Z"
     }
   },
   "https://dailix.org/games-like-wordle": {
@@ -3519,7 +3519,7 @@
     "status": "unavailable"
   },
   "https://ejesim.com/blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://ejesim.com/index.xml"
   },
   "https://eklausmeier.goip.de/": {
@@ -7751,7 +7751,7 @@
     }
   },
   "https://netzhi.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-04",
     "feedUrl": "https://netzhi.com/feed/",
     "latestArticle": {
@@ -8762,13 +8762,13 @@
   },
   "https://pohortai.com.ua/": {
     "status": "success",
-    "lastPublished": "2026-12-18",
+    "lastPublished": "2026-12-19",
     "feedUrl": "https://pohortai.com.ua/feed/",
     "latestArticle": {
-      "title": "Вафельна тарталетка розмокає швидко, пісочна довше лишається хрусткою",
-      "url": "https://pohortai.com.ua/statti/vafelyna-tartaletka-rozmokaye-shvydko-pisochna-dovshe-lyshayetysya-hrustkoyu/",
-      "summary": "Вафельні й пісочні тарталетки поводяться по-різному, а начинки – від грибної до креветкової – описано в добірці з 8 рецептів.",
-      "publishedAt": "2026-12-18T23:35:19.000Z"
+      "title": "Морквяні шматочки в оселедцевій намазці нагадують ікринки",
+      "url": "https://pohortai.com.ua/statti/morkvyani-shmatochky-v-oseledtseviy-namaztsi-nahaduyuty-ikrynky/",
+      "summary": "Намазка з оселедця, моркви, масла й плавленого сиру стала вірусною: склад, поживна цінність і кроки приготування за рецептом із TikTok.",
+      "publishedAt": "2026-12-19T08:40:22.000Z"
     }
   },
   "https://pointersandhooksyt.wordpress.com/": {
@@ -8848,7 +8848,7 @@
     }
   },
   "https://pr3p.co.uk/pr3p-blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://pr3p.co.uk/index.xml"
   },
   "https://prashantlal19619.wordpress.com/": {
@@ -9610,9 +9610,9 @@
     "lastPublished": "2026-12-19",
     "feedUrl": "https://rogerwhiteside.com/feed/atom/",
     "latestArticle": {
-      "url": "https://rogerwhiteside.com/2026/12/19/its-literally-my-birthday-happy-bday-me-thank-you-everyone/",
-      "summary": "Thank you for being a part of my journey this and the previous years of this blogs journey. It’s been a long road and I’m starting to make more headway which is really encouraging! Thank you for subs…",
-      "publishedAt": "2026-12-19T08:04:26.000Z"
+      "url": "https://rogerwhiteside.com/2026/12/19/carrying-on-the-birthday-celebrations/",
+      "summary": "Hi again! Seeing as I am a year older and wiser, I’d like to share that I learned it’s nice to give, over the last few years. So, my biggest gift to myself this year is giving to y’all! I have made m…",
+      "publishedAt": "2026-12-19T08:42:00.000Z"
     }
   },
   "https://rolandclarke.com/": {
@@ -10669,7 +10669,7 @@
     }
   },
   "https://startprepping.co.uk/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://startprepping.co.uk/index.xml"
   },
   "https://steffordiii.wordpress.com/": {
@@ -13321,7 +13321,7 @@
     }
   },
   "https://www.cakewrecks.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-18",
     "feedUrl": "https://www.cakewrecks.com/home?format=rss",
     "latestArticle": {
@@ -13692,13 +13692,13 @@
   },
   "https://www.gordonmclean.co.uk/blog/": {
     "status": "success",
-    "lastPublished": "2026-12-18",
+    "lastPublished": "2026-12-19",
     "feedUrl": "https://www.gordonmclean.co.uk/feed/",
     "latestArticle": {
-      "title": "The trouble with all or nothing",
-      "url": "https://www.gordonmclean.co.uk/2026/12/18/the-trouble-with-all-or-nothing/",
-      "summary": "Reading time: 3 mins I made a throwaway comment on Mastodon about the “all or nothing” approach to opposing AI that is outlined in this post. Here is what I posted: Post by @snowgoon@mastodon.social …",
-      "publishedAt": "2026-12-18T21:00:23.000Z"
+      "title": "Dark Was the Night by Blind Willie Johnson",
+      "url": "https://www.gordonmclean.co.uk/2026/12/19/dark-was-the-night-by-blind-willie-johnson/",
+      "summary": "Reading time: < 1 min Post one of your favorite blues songs. Like many of my generation, the Blues was brought to us the likes of Gary Moore. It wasn’t until my later years that I started to expand m…",
+      "publishedAt": "2026-12-19T07:43:28.000Z"
     }
   },
   "https://www.guyhadleigh.com/blog/categories": {
@@ -13836,7 +13836,7 @@
     }
   },
   "https://www.ispreview.co.uk/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-19",
     "feedUrl": "https://www.ispreview.co.uk/index.php/feed",
     "latestArticle": {
@@ -14180,7 +14180,7 @@
     }
   },
   "https://www.notebookstories.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-15",
     "feedUrl": "https://www.notebookstories.com/feed/",
     "latestArticle": {
@@ -14988,10 +14988,10 @@
     "lastPublished": "2026-12-19",
     "feedUrl": "https://www.web-goddess.org/feed",
     "latestArticle": {
-      "title": "Interesting math",
-      "url": "https://www.web-goddess.org/archive/96262",
-      "summary": "From 1 to 10,000,000, are there more numbers with a seven in them or without? (Instagram reel) I felt certain that this is the type of math trivia chestnut that Rodd would know instantly, but he did …",
-      "publishedAt": "2026-12-19T00:33:50.000Z"
+      "title": "Alton Brown’s Spiced Pecans",
+      "url": "https://www.web-goddess.org/archive/96267",
+      "summary": "Earlier this week we watched Alton Brown’s latest YouTube video, and I knew immediately that I needed to make his spiced pecans. We didn’t have any five spice powder in the pantry, but Rodd pointed o…",
+      "publishedAt": "2026-12-19T08:36:58.000Z"
     }
   },
   "https://www.web3isgoinggreat.com/": {

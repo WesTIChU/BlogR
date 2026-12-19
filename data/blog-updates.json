@@ -738,8 +738,8 @@
   },
   "https://chaoslife.findchaos.com/comic": {
     "lastPublished": "2026-10-25",
-    "lastChecked": "2026-12-19T07:44:30.062Z",
-    "status": "success",
+    "lastChecked": "2026-12-19T08:44:36.117Z",
+    "status": "unavailable",
     "feedUrl": "https://chaoslife.findchaos.com/feed",
     "latestArticle": {
       "title": "Partial Parsing",
@@ -950,15 +950,15 @@
     }
   },
   "https://www.gordonmclean.co.uk/blog/": {
-    "lastPublished": "2026-12-18",
-    "lastChecked": "2026-12-18T21:44:35.030Z",
+    "lastPublished": "2026-12-19",
+    "lastChecked": "2026-12-19T08:44:36.117Z",
     "status": "success",
     "feedUrl": "https://www.gordonmclean.co.uk/feed/",
     "latestArticle": {
-      "title": "The trouble with all or nothing",
-      "url": "https://www.gordonmclean.co.uk/2026/12/18/the-trouble-with-all-or-nothing/",
-      "summary": "Reading time: 3 mins I made a throwaway comment on Mastodon about the “all or nothing” approach to opposing AI that is outlined in this post. Here is what I posted: Post by @snowgoon@mastodon.social …",
-      "publishedAt": "2026-12-18T21:00:23.000Z"
+      "title": "Dark Was the Night by Blind Willie Johnson",
+      "url": "https://www.gordonmclean.co.uk/2026/12/19/dark-was-the-night-by-blind-willie-johnson/",
+      "summary": "Reading time: < 1 min Post one of your favorite blues songs. Like many of my generation, the Blues was brought to us the likes of Gary Moore. It wasn’t until my later years that I started to expand m…",
+      "publishedAt": "2026-12-19T07:43:28.000Z"
     }
   },
   "https://uniqueguitar.blogspot.com/": {
@@ -1777,8 +1777,8 @@
   },
   "https://www.ispreview.co.uk/": {
     "lastPublished": "2026-12-19",
-    "lastChecked": "2026-12-19T07:44:30.062Z",
-    "status": "success",
+    "lastChecked": "2026-12-19T08:44:36.117Z",
+    "status": "unavailable",
     "feedUrl": "https://www.ispreview.co.uk/index.php/feed",
     "latestArticle": {
       "title": "Lenders to take control of UK altnet broadband ISP KCOM from Macquarie",
@@ -3832,14 +3832,14 @@
   },
   "https://www.web-goddess.org/": {
     "lastPublished": "2026-12-19",
-    "lastChecked": "2026-12-19T00:44:48.673Z",
+    "lastChecked": "2026-12-19T08:44:36.117Z",
     "status": "success",
     "feedUrl": "https://www.web-goddess.org/feed",
     "latestArticle": {
-      "title": "Interesting math",
-      "url": "https://www.web-goddess.org/archive/96262",
-      "summary": "From 1 to 10,000,000, are there more numbers with a seven in them or without? (Instagram reel) I felt certain that this is the type of math trivia chestnut that Rodd would know instantly, but he did …",
-      "publishedAt": "2026-12-19T00:33:50.000Z"
+      "title": "Alton Brown’s Spiced Pecans",
+      "url": "https://www.web-goddess.org/archive/96267",
+      "summary": "Earlier this week we watched Alton Brown’s latest YouTube video, and I knew immediately that I needed to make his spiced pecans. We didn’t have any five spice powder in the pantry, but Rodd pointed o…",
+      "publishedAt": "2026-12-19T08:36:58.000Z"
     }
   },
   "https://danielbowen.com/": {
@@ -5911,8 +5911,8 @@
   },
   "https://www.cakewrecks.com/": {
     "lastPublished": "2026-12-18",
-    "lastChecked": "2026-12-19T08:31:24.969Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-19T08:44:36.117Z",
+    "status": "success",
     "feedUrl": "https://www.cakewrecks.com/home?format=rss",
     "latestArticle": {
       "title": "Paying With Plastic",
@@ -6260,8 +6260,8 @@
   },
   "https://www.notebookstories.com/": {
     "lastPublished": "2026-12-15",
-    "lastChecked": "2026-12-19T07:44:30.062Z",
-    "status": "success",
+    "lastChecked": "2026-12-19T08:44:36.117Z",
+    "status": "unavailable",
     "feedUrl": "https://www.notebookstories.com/feed/",
     "latestArticle": {
       "title": "Slow Journal Notebook Review",
@@ -7796,8 +7796,8 @@
   },
   "https://ejesim.com/blog/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-19T08:31:24.969Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-19T08:44:36.117Z",
+    "status": "unknown",
     "feedUrl": "https://ejesim.com/index.xml"
   },
   "https://meeow.org/": {
@@ -8579,8 +8579,8 @@
   },
   "https://startprepping.co.uk/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-19T08:31:24.969Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-19T08:44:36.117Z",
+    "status": "unknown",
     "feedUrl": "https://startprepping.co.uk/index.xml"
   },
   "https://www.thebugout.co.uk/blog": {
@@ -8591,8 +8591,8 @@
   },
   "https://pr3p.co.uk/pr3p-blog/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-19T08:31:24.969Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-19T08:44:36.117Z",
+    "status": "unknown",
     "feedUrl": "https://pr3p.co.uk/index.xml"
   },
   "https://preppersonly.co.uk/survival-blog": {
@@ -12267,15 +12267,15 @@
     }
   },
   "https://dafy.site/en/": {
-    "lastPublished": "2026-12-18",
-    "lastChecked": "2026-12-18T16:44:35.390Z",
+    "lastPublished": "2026-12-19",
+    "lastChecked": "2026-12-19T08:44:36.117Z",
     "status": "success",
     "feedUrl": "https://dafy.site/feed/",
     "latestArticle": {
-      "title": "Как установить и настроить Meitou Client для Kenshi",
-      "url": "https://dafy.site/meitou-client-kenshi/",
-      "summary": "Meitou Client для Kenshi привлекает новой графикой, но перед первым запуском возникает вопрос: получится ли перенести привычную сборку модов и сохранить мир долгого прохождения? У лаунчера и самой иг…",
-      "publishedAt": "2026-12-18T12:22:07.000Z"
+      "title": "Вышел ModPort для Oblivion Remastered: конвертер модов из оригинального Oblivion",
+      "url": "https://dafy.site/oblivion-remastered-news-modport-mod-converter/",
+      "summary": "ModPort для Oblivion Remastered – новое название конвертера Elder Scroll, которое ColdTyrant представил 18 декабря 2026 года вместе с обновленным интерфейсом и новым логотипом. Инструмент по-прежнему…",
+      "publishedAt": "2026-12-19T08:47:22.000Z"
     }
   },
   "https://creditguruhq.com/": {
@@ -12291,15 +12291,15 @@
     }
   },
   "https://pohortai.com.ua/": {
-    "lastPublished": "2026-12-18",
-    "lastChecked": "2026-12-18T23:44:33.335Z",
+    "lastPublished": "2026-12-19",
+    "lastChecked": "2026-12-19T08:44:36.117Z",
     "status": "success",
     "feedUrl": "https://pohortai.com.ua/feed/",
     "latestArticle": {
-      "title": "Вафельна тарталетка розмокає швидко, пісочна довше лишається хрусткою",
-      "url": "https://pohortai.com.ua/statti/vafelyna-tartaletka-rozmokaye-shvydko-pisochna-dovshe-lyshayetysya-hrustkoyu/",
-      "summary": "Вафельні й пісочні тарталетки поводяться по-різному, а начинки – від грибної до креветкової – описано в добірці з 8 рецептів.",
-      "publishedAt": "2026-12-18T23:35:19.000Z"
+      "title": "Морквяні шматочки в оселедцевій намазці нагадують ікринки",
+      "url": "https://pohortai.com.ua/statti/morkvyani-shmatochky-v-oseledtseviy-namaztsi-nahaduyuty-ikrynky/",
+      "summary": "Намазка з оселедця, моркви, масла й плавленого сиру стала вірусною: склад, поживна цінність і кроки приготування за рецептом із TikTok.",
+      "publishedAt": "2026-12-19T08:40:22.000Z"
     }
   },
   "https://victormulder.com/": {
@@ -12525,8 +12525,8 @@
   },
   "https://netzhi.com/": {
     "lastPublished": "2026-12-04",
-    "lastChecked": "2026-12-19T08:31:24.969Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-19T08:44:36.117Z",
+    "status": "success",
     "feedUrl": "https://netzhi.com/feed/",
     "latestArticle": {
       "title": "AI 写的 Python 导出 CSV 多空行，先查 newline",
@@ -12877,13 +12877,13 @@
   },
   "https://rogerwhiteside.com/": {
     "lastPublished": "2026-12-19",
-    "lastChecked": "2026-12-19T08:31:24.969Z",
+    "lastChecked": "2026-12-19T08:44:36.117Z",
     "status": "success",
     "feedUrl": "https://rogerwhiteside.com/feed/atom/",
     "latestArticle": {
-      "url": "https://rogerwhiteside.com/2026/12/19/its-literally-my-birthday-happy-bday-me-thank-you-everyone/",
-      "summary": "Thank you for being a part of my journey this and the previous years of this blogs journey. It’s been a long road and I’m starting to make more headway which is really encouraging! Thank you for subs…",
-      "publishedAt": "2026-12-19T08:04:26.000Z"
+      "url": "https://rogerwhiteside.com/2026/12/19/carrying-on-the-birthday-celebrations/",
+      "summary": "Hi again! Seeing as I am a year older and wiser, I’d like to share that I learned it’s nice to give, over the last few years. So, my biggest gift to myself this year is giving to y’all! I have made m…",
+      "publishedAt": "2026-12-19T08:42:00.000Z"
     }
   },
   "https://mysteriesbyrose.wordpress.com/": {

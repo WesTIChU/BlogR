@@ -400,8 +400,8 @@
   },
   "https://davidgerard.co.uk/blockchain/": {
     "lastPublished": "2026-12-16",
-    "lastChecked": "2026-12-20T02:44:32.088Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
+    "status": "success",
     "feedUrl": "https://davidgerard.co.uk/blockchain/feed/",
     "latestArticle": {
       "title": "Why do you want a Digital Euro? Well, the ECB really wants you to want it",
@@ -2960,14 +2960,14 @@
     }
   },
   "https://thebusbybabe.sbnation.com/": {
-    "lastPublished": "2026-12-19",
-    "lastChecked": "2026-12-19T09:44:33.849Z",
+    "lastPublished": "2026-12-18",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "success",
     "feedUrl": "https://thebusbybabe.sbnation.com/rss/index.xml",
     "latestArticle": {
-      "url": "https://thebusbybabe.sbnation.com/general/36727/three-points-arsenal-vs-manchester-united",
-      "summary": "Play the Best Forwards Matheus Cunha, Marcus Rashford, and Bryan Mbeumo are United’s three best forwards. They might not be a perfect match, but their back ups have contributed very little when offer…",
-      "publishedAt": "2026-12-19T09:00:00.000Z"
+      "url": "https://thebusbybabe.sbnation.com/general/36725/it-might-be-as-simple-as-a-better-backline",
+      "summary": "Ayden Heaven didn’t help himself last week, but nor have most of United’s defenders for four seasons now. The problem worsened last season though, and it was evident at the start of the last season b…",
+      "publishedAt": "2026-12-18T18:07:24.000Z"
     }
   },
   "https://www.manunitedblogs.com/": {
@@ -3772,15 +3772,15 @@
     }
   },
   "https://blog.atmtxphoto.com/": {
-    "lastPublished": "2026-12-19",
-    "lastChecked": "2026-12-19T04:44:33.564Z",
+    "lastPublished": "2026-12-20",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "success",
     "feedUrl": "https://blog.atmtxphoto.com/feed/",
     "latestArticle": {
-      "title": "Baggage Claim",
-      "url": "https://blog.atmtxphoto.com/2026/12/18/baggage-claim/",
-      "summary": "Baggage Claim – Jackson Hole, Wyoming As you can imagine, the airport at Jackson Hole isn’t very large. Though it was larger than I had originally guessed. They have 10 gates, none of which have jet …",
-      "publishedAt": "2026-12-19T04:27:19.000Z"
+      "title": "Waiting Room",
+      "url": "https://blog.atmtxphoto.com/2026/12/19/waiting-room/",
+      "summary": "Waiting Room – Jackson Hole, Wyoming When I present a series, it’s roughly chronological, though there may be some exceptions. This post is an exception. While we’re still at the Jackson Hole Airport…",
+      "publishedAt": "2026-12-20T04:14:45.000Z"
     }
   },
   "https://www.thenewestrant.com/": {
@@ -3951,11 +3951,11 @@
   },
   "https://nyanpasu64.gitlab.io/": {
     "lastPublished": "2026-12-18",
-    "lastChecked": "2026-12-18T23:44:33.335Z",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "success",
     "feedUrl": "https://nyanpasu64.gitlab.io/atom.xml",
     "latestArticle": {
-      "title": "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
+      "title": "Off-CPU latency profiling on Linux was* an unsolved problem (by choice)",
       "url": "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/",
       "summary": "CPU usage profiling on Linux is typically performed with perf and the kernel's perf subsystem. This samples call stacks based on CPU execution time, recording how threads spend time on the CPU, and d…",
       "publishedAt": "2026-12-11T03:10:00.000Z"
@@ -4003,15 +4003,15 @@
     }
   },
   "https://laurasmiscmusings.blogspot.com/": {
-    "lastPublished": "2026-12-18",
-    "lastChecked": "2026-12-18T06:44:33.770Z",
+    "lastPublished": "2026-12-20",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "success",
     "feedUrl": "https://laurasmiscmusings.blogspot.com/feeds/posts/default",
     "latestArticle": {
-      "title": "Tonight's Movie: The Belle of New York (1952) - A Warner Archive Blu-ray Review",
-      "url": "https://laurasmiscmusings.blogspot.com/2026/12/tonights-movie-belle-of-new-york-1952.html",
-      "summary": "THE BELLE OF NEW YORK (1952), a lesser-known but quite delightful film starring Fred Astaire and Vera-Ellen, has just been released on Blu-ray by the Warner Archive Collection. It will be no surprise…",
-      "publishedAt": "2026-12-18T06:30:00.000Z"
+      "title": "Around the Blogosphere This Week",
+      "url": "https://laurasmiscmusings.blogspot.com/2026/12/around-blogosphere-this-week_01390977455.html",
+      "summary": "Miscellaneous bits of news and fun stuff from around the Internet... ...The dates have been announced for next year's Noir City Hollywood Fest. It will be held at the Egyptian Theatre from March 19th…",
+      "publishedAt": "2026-12-20T04:30:00.000Z"
     }
   },
   "https://stingysailor.com/": {
@@ -4414,9 +4414,9 @@
   },
   "https://www.snitchseeker.com/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-20T02:44:32.088Z",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "unknown",
-    "feedUrl": "https://www.snitchseeker.com/forum.php"
+    "feedUrl": "https://www.snitchseeker.com/feed/"
   },
   "https://susan-stepney.blogspot.com/": {
     "lastPublished": "2026-11-23",
@@ -4800,15 +4800,15 @@
     }
   },
   "https://www.joeydevilla.com/": {
-    "lastPublished": "2026-12-13",
-    "lastChecked": "2026-12-13T06:44:32.318Z",
+    "lastPublished": "2026-12-20",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "success",
     "feedUrl": "https://www.joeydevilla.com/feed/",
     "latestArticle": {
-      "title": "Sunday picdump for Sunday, December 13",
-      "url": "https://www.joeydevilla.com/2026/12/13/sunday-picdump-for-sunday-december-13/",
+      "title": "Sunday picdump for Sunday, December 20",
+      "url": "https://www.joeydevilla.com/2026/12/20/sunday-picdump-for-sunday-december-20/",
       "summary": "It’s Sunday, and it’s time for another “picdump!” Here are the memes, pictures, and cartoons floating around the internet that I found interesting or relevant this week. Share and enjoy! Screenshot S…",
-      "publishedAt": "2026-12-13T06:32:19.000Z"
+      "publishedAt": "2026-12-20T04:00:32.000Z"
     }
   },
   "https://johnquiggin.com/": {
@@ -5574,8 +5574,8 @@
   },
   "https://historyofparliament.com/": {
     "lastPublished": "2026-12-15",
-    "lastChecked": "2026-12-15T12:44:27.572Z",
-    "status": "success",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
+    "status": "unavailable",
     "feedUrl": "https://historyofparliament.com/feed/",
     "latestArticle": {
       "title": "Panel Event: Devolution in Contemporary British Politics, 20 January, Jubilee Room, Westminster Hall",
@@ -5935,13 +5935,13 @@
   },
   "https://www.manton.org/": {
     "lastPublished": "2026-12-20",
-    "lastChecked": "2026-12-20T02:44:32.088Z",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "success",
     "feedUrl": "https://www.manton.org/feed.xml",
     "latestArticle": {
-      "url": "https://www.manton.org/2026/12/19/currently-reading-my-friends-by.html",
-      "summary": "Currently reading: My Friends by Fredrik Backman. 📚 …in grief we are reminded that we’re human beings. In life we might be enemies, but when faced with death, we see the truth: we are one species, al…",
-      "publishedAt": "2026-12-20T02:24:03.000Z"
+      "url": "https://www.manton.org/2026/12/19/dave-winer-asks-why-the.html",
+      "summary": "Dave Winer asks why the cross-posting in Micro.blog isn’t its own product, for people who don’t need the blog hosting: That’s a service I would pay for. Happily. I don’t need another editor, and I al…",
+      "publishedAt": "2026-12-20T04:02:17.000Z"
     }
   },
   "https://prettyspooky.life/": {
@@ -7696,8 +7696,8 @@
   },
   "https://alishawhittam.com/blog/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-19T22:30:38.855Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
+    "status": "unknown",
     "feedUrl": "https://alishawhittam.com/index.xml"
   },
   "https://thesicktimes.org/": {
@@ -7737,9 +7737,9 @@
   },
   "https://www.neatorama.com/": {
     "lastPublished": "2026-10-25",
-    "lastChecked": "2026-12-20T01:44:33.261Z",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "unknown",
-    "feedUrl": "https://www.neatorama.com/feed.xml",
+    "feedUrl": "https://www.neatorama.com/feed/",
     "latestArticle": {
       "title": "The Other Pictures of Dorothea Lange's Migrant Mother",
       "url": "https://www.neatorama.com/2026/10/25/The-Other-Pictures-of-Dorothea-Langes-Migrant-Mother/",
@@ -7797,8 +7797,8 @@
   },
   "https://ejesim.com/blog/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-19T23:44:32.218Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
+    "status": "unknown",
     "feedUrl": "https://ejesim.com/index.xml"
   },
   "https://meeow.org/": {
@@ -8040,9 +8040,9 @@
   },
   "https://chrislt.nz/": {
     "lastPublished": "2026-12-14",
-    "lastChecked": "2026-12-19T23:44:32.218Z",
-    "status": "success",
-    "feedUrl": "https://chrislt.nz/feed/",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
+    "status": "unknown",
+    "feedUrl": "https://chrislt.nz/myhost-verify?r=%2findex%2exml%3f",
     "latestArticle": {
       "title": "Moving to a private newsletter on 1 January",
       "url": "https://chrislt.nz/private-newsletter/",
@@ -8696,14 +8696,14 @@
     }
   },
   "https://comicsdc.blogspot.com/": {
-    "lastPublished": "2026-12-19",
-    "lastChecked": "2026-12-19T13:44:39.940Z",
+    "lastPublished": "2026-12-20",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "success",
     "feedUrl": "https://comicsdc.blogspot.com/rss.xml",
     "latestArticle": {
-      "title": "Comics Research Bibliography citations update, 12/18/2026",
-      "summary": "Greenberg, Michael, Craig Bier, Ryan Apelskog and John Swist. 2026. Reader Corner: From the Comments Forum [Frank Miller]. New York Times (April 16): A3 Morris, D. 2026. Interview: Ru Xu Gives the Pl…",
-      "publishedAt": "2026-12-19T13:01:26.000Z"
+      "title": "Julian Lytle didn't like Doomsday",
+      "summary": "Avengers: Doomsday Review: They Playing in My Face… julian lytle Dec 16, 2026 https://riot-us.com/2026/12/16/avengers-doomsday-review-they-playing-in-my-face/",
+      "publishedAt": "2026-12-20T03:58:48.000Z"
     }
   },
   "https://www.nationalelfservice.net/": {
@@ -9097,14 +9097,15 @@
     }
   },
   "https://bushboy.blog/": {
-    "lastPublished": "2026-12-19",
-    "lastChecked": "2026-12-19T20:44:33.266Z",
+    "lastPublished": "2026-12-20",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "success",
     "feedUrl": "https://bushboy.blog/feed/",
     "latestArticle": {
-      "title": "Silent Sunday – 20 December 2026",
-      "url": "https://bushboy.blog/2026/12/20/silent-sunday-20-december-2026/",
-      "publishedAt": "2026-12-19T20:00:00.000Z"
+      "title": "The wedding party (on the way)",
+      "url": "https://bushboy.blog/2026/12/20/the-wedding-party-on-the-way/",
+      "summary": "Debbies One Word Sunday: Celebrating",
+      "publishedAt": "2026-12-20T04:24:16.000Z"
     }
   },
   "https://creabealounge.wordpress.com/": {
@@ -9837,15 +9838,15 @@
     }
   },
   "https://adarshg0.wordpress.com/": {
-    "lastPublished": "2026-12-18",
-    "lastChecked": "2026-12-18T18:44:34.124Z",
+    "lastPublished": "2026-12-20",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "success",
     "feedUrl": "https://adarshg0.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Never stop reading",
-      "url": "https://adarshg0.wordpress.com/2026/12/18/never-stop-reading/",
-      "summary": "What’s the most unexpected thing you’ve learned from a book? The most unexpected thing I’ve learned from a book is simply to keep reading. The more you read, the more you learn. While it may not impr…",
-      "publishedAt": "2026-12-18T18:39:23.000Z"
+      "title": "United States",
+      "url": "https://adarshg0.wordpress.com/2026/12/20/united-states/",
+      "summary": "If you had to live in a different country for a year, which would you choose? I would love to live in New York City to experience its lifestyle, luxury, and quality of life. The USA is the perfect co…",
+      "publishedAt": "2026-12-20T04:12:04.000Z"
     }
   },
   "https://theextraaamile.wordpress.com/": {
@@ -10293,14 +10294,14 @@
   },
   "https://blainerestaurantreport.wordpress.com/": {
     "lastPublished": "2026-12-20",
-    "lastChecked": "2026-12-20T03:44:33.922Z",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "success",
     "feedUrl": "https://blainerestaurantreport.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Ji Bei Chuan Rice Noodles & Ramen, Metairie, LA Report #1126",
-      "url": "https://blainerestaurantreport.wordpress.com/2026/12/19/ji-bei-chuan-rice-noodles-ramen-metairie-la-report-1126/",
-      "summary": "I went for a bike ride today along Lake Pontchartrain and guess what. It was cold! 51 degrees Fahrenheit at lunchtime. And don’t say, “Well, it IS December you dummy”. That means nothing in New Orlea…",
-      "publishedAt": "2026-12-20T03:00:01.000Z"
+      "title": "Saint & Rebel, New Orleans, LA Report #1127",
+      "url": "https://blainerestaurantreport.wordpress.com/2026/12/19/saint-rebel-new-orleans-la-report-1127/",
+      "summary": "Since I love to eat so much, I subscribe to emails from the reservation making site OpenTable. I got one, and this restaurant was listed as a new addition to their lineup. I had never heard of it and…",
+      "publishedAt": "2026-12-20T04:18:13.000Z"
     }
   },
   "https://othersideofthemountains.wordpress.com/": {
@@ -10868,15 +10869,15 @@
     }
   },
   "https://peacefulwarrior9.com/": {
-    "lastPublished": "2026-12-19",
-    "lastChecked": "2026-12-19T04:44:33.564Z",
+    "lastPublished": "2026-12-20",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "success",
     "feedUrl": "https://peacefulwarrior9.com/feed/",
     "latestArticle": {
-      "title": "The Hana Chronicles:  Month 11, Day 27",
-      "url": "https://peacefulwarrior9.com/2026/12/18/the-hana-chronicles-month-11-day-27/",
-      "summary": "December 18, 2026- Hana has started expressing joy at things by walking with her hands clasped together and a big smile on her face. She is walking with more confidence, and is learning to not try to…",
-      "publishedAt": "2026-12-19T04:46:02.000Z"
+      "title": "The Hana Chronicles:  Month 11, Day 28",
+      "url": "https://peacefulwarrior9.com/2026/12/19/the-hana-chronicles-month-11-day-28/",
+      "summary": "December 19, 2026- Hana is enjoying watching her father, mother and harabuji do yard work,as she stands at the window. She does try to open the front door, that she may go out and join them, but the …",
+      "publishedAt": "2026-12-20T04:00:26.000Z"
     }
   },
   "https://carriekahn.blog/": {
@@ -12196,15 +12197,15 @@
     }
   },
   "https://kittandditakeonlife.wordpress.com/": {
-    "lastPublished": "2026-12-19",
-    "lastChecked": "2026-12-19T04:44:33.564Z",
+    "lastPublished": "2026-12-20",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "success",
     "feedUrl": "https://kittandditakeonlife.wordpress.com/feed/",
     "latestArticle": {
-      "title": "December 18, 2026 … I need to figure myself out…",
-      "url": "https://kittandditakeonlife.wordpress.com/2026/12/18/december-18-2026-i-need-to-figure-myself-out/",
-      "summary": "I am having a g atd time getting out of the funk I feel I am in. I know a lot of it is money, well lack of money, right now. I haven’t been this bad in almost 15 years. Sadly, I also know this is my …",
-      "publishedAt": "2026-12-19T04:30:02.000Z"
+      "title": "December 19, 2026 … quick and easy…",
+      "url": "https://kittandditakeonlife.wordpress.com/2026/12/19/december-19-2026-quick-and-easy/",
+      "summary": "In case I hadn’t showed the nut crackers yet, here they are. Plus a blowup Grinch… lol Then these are the two new ones for this year… Went shopping and then vegged out reading ans watching I Zombie. …",
+      "publishedAt": "2026-12-20T03:50:43.000Z"
     }
   },
   "https://theancestorwhisperer.com/": {
@@ -12526,8 +12527,8 @@
   },
   "https://netzhi.com/": {
     "lastPublished": "2026-12-04",
-    "lastChecked": "2026-12-19T23:44:32.218Z",
-    "status": "success",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
+    "status": "unavailable",
     "feedUrl": "https://netzhi.com/feed/",
     "latestArticle": {
       "title": "AI 写的 Python 导出 CSV 多空行，先查 newline",
@@ -12579,27 +12580,27 @@
     }
   },
   "https://memoirsofanairwarrior.wordpress.com/": {
-    "lastPublished": "2026-12-18",
-    "lastChecked": "2026-12-18T00:44:27.751Z",
+    "lastPublished": "2026-12-20",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "success",
     "feedUrl": "https://memoirsofanairwarrior.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Good Leaders and Rare Species….",
-      "url": "https://memoirsofanairwarrior.wordpress.com/2026/12/18/good-leaders-and-rare-species/",
-      "summary": "What is a sign of good leadership? REAL LEADERS EARN RESPECT; THEY DO NOT COMMAND IT. It is very easy … More",
-      "publishedAt": "2026-12-18T00:43:36.000Z"
+      "title": "GOD’s OWN COUNTRY 😊",
+      "url": "https://memoirsofanairwarrior.wordpress.com/2026/12/20/gods-own-country-%f0%9f%98%8a/",
+      "summary": "If you had to live in a different country for a year, which would you choose?",
+      "publishedAt": "2026-12-20T04:14:21.000Z"
     }
   },
   "https://zerospace05.wordpress.com/": {
     "lastPublished": "2026-12-20",
-    "lastChecked": "2026-12-20T01:44:33.261Z",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "success",
     "feedUrl": "https://zerospace05.wordpress.com/feed/",
     "latestArticle": {
-      "title": "One down, two to go. But now it’s meal and chores time.",
-      "url": "https://zerospace05.wordpress.com/2026/12/20/one-down-two-to-go-but-now-its-meal-and-chores-time/",
-      "summary": "Maybe I won’t get it all done in one day after all. Even with outside help, cleaning up you tube transcripts takes a surprisingly long amount of time. This is why, if I am going to feature it, that s…",
-      "publishedAt": "2026-12-20T01:39:33.000Z"
+      "title": "Preet Bharara & Heather Cox Richardson – “knowledge is a community effort.”",
+      "url": "https://zerospace05.wordpress.com/2026/12/20/preet-bharara-heather-cox-richardson-knowledge-is-a-community-effort/",
+      "summary": "Transcript: Preet Bharara: Welcome to Stay Tuned. I’m Preet Bharara. My guest this week is Heather Cox Richardson. She’s a historian and expert in 19th-century America. She’s written a lot of books a…",
+      "publishedAt": "2026-12-20T04:45:57.000Z"
     }
   },
   "https://vinodanandparikh.wordpress.com/": {
@@ -13107,15 +13108,15 @@
     }
   },
   "https://www.6wire.ca/": {
-    "lastPublished": "2026-12-19",
-    "lastChecked": "2026-12-19T22:30:38.855Z",
+    "lastPublished": "2026-12-20",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "success",
     "feedUrl": "https://www.6wire.ca/feeds/posts/default",
     "latestArticle": {
-      "title": "Woman, 27, Dies Nearly a Week After Queen Street Crash in Which She Was Standing Through a Sunroof",
-      "url": "https://www.6wire.ca/2026/12/queen-shaw-sunroof-crash-woman-dies.html",
-      "summary": "File photo: Chicken4War / Wikimedia Commons ( CC BY-SA 4.0 ). Queen Street West, cropped and logo added. Toronto police say a 27-year-old woman has lost her life nearly a week after she was hurt in a…",
-      "publishedAt": "2026-12-19T21:59:28.939Z"
+      "title": "Florida Dad Warned of $15,000 Penalty for Shifting Boat So He Can Lift Disabled Daughter Aboard",
+      "url": "https://www.6wire.ca/2026/12/florida-dad-boat-fine-disabled-daughter.html",
+      "summary": "Photo: Jrragan / Wikimedia Commons ( CC BY-SA 4.0 ). Florida canal near Tampa, cropped and logo added. A father in Redington Beach, Florida, is fighting his town over how he gets his disabled daughte…",
+      "publishedAt": "2026-12-20T04:04:35.442Z"
     }
   },
   "https://novoplyn.com.ua/": {
@@ -13275,27 +13276,27 @@
     }
   },
   "https://pausetwoponder.wordpress.com/": {
-    "lastPublished": "2026-12-19",
-    "lastChecked": "2026-12-19T06:44:41.119Z",
+    "lastPublished": "2026-12-20",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "success",
     "feedUrl": "https://pausetwoponder.wordpress.com/feed/",
     "latestArticle": {
-      "title": "THE ENEMY WITHIN",
-      "url": "https://pausetwoponder.wordpress.com/2026/12/19/the-enemy-within/",
-      "summary": "Now the betrayer had arranged a signal with them: “The one I kiss is the man; arrest him.” -Mat 26:48 Sometimes the person you’d take a bullet for ends up being behind the gun -Tupac",
-      "publishedAt": "2026-12-19T06:49:37.000Z"
+      "title": "LIFE IS A MERE BREATH",
+      "url": "https://pausetwoponder.wordpress.com/2026/12/20/life-is-a-mere-breath/",
+      "summary": "You have made my days a mere handbreadth; the span of my years is as nothing before you. Each man’s life is but a breath. Selah -Psa 39:5 Our lives are like the wind… or like sounds. We come into bei…",
+      "publishedAt": "2026-12-20T04:46:52.000Z"
     }
   },
   "https://ceritauntukesok.wordpress.com/": {
-    "lastPublished": "2026-12-19",
-    "lastChecked": "2026-12-19T03:44:33.655Z",
+    "lastPublished": "2026-12-20",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "success",
     "feedUrl": "https://ceritauntukesok.wordpress.com/feed/",
     "latestArticle": {
-      "title": "I LEARNED THAT NOT GIVING A FUCK IS REALLY ABOUT MANAGING MY TIME AND ENERGY",
-      "url": "https://ceritauntukesok.wordpress.com/2026/12/19/i-learned-that-not-giving-a-fuck-is-really-about-managing-my-time-and-energy/",
-      "summary": "What’s the most unexpected thing you’ve learned from a book? When I first came across The Subtle Art of Not Giving a Fuck by Mark Manson, I honestly thought it was some sort of comedy act disguised a…",
-      "publishedAt": "2026-12-19T02:32:12.000Z"
+      "title": "ONE YEAR IN JAPAN? COUNT ME IN!",
+      "url": "https://ceritauntukesok.wordpress.com/2026/12/20/one-year-in-japan-count-me-in/",
+      "summary": "If you had to live in a different country for a year, which would you choose? You can throw any country at me, seriously. Tell me about Switzerland, Italy, New Zealand, Iceland, or wherever the hell …",
+      "publishedAt": "2026-12-20T04:00:23.000Z"
     }
   },
   "https://therestishisstory.com/": {
@@ -14102,15 +14103,15 @@
     }
   },
   "https://skymeetingtheground.wordpress.com/": {
-    "lastPublished": "2026-12-12",
-    "lastChecked": "2026-12-12T06:44:27.107Z",
+    "lastPublished": "2026-12-20",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "success",
     "feedUrl": "https://skymeetingtheground.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Playing with Matches",
-      "url": "https://skymeetingtheground.wordpress.com/2026/12/12/playing-with-matches/",
-      "summary": "(This first part is a fictional future conversation based on science fact from now, 2026. All the details are true) John: Tell me the whole list. Grace: You want me to just like, read the whole thing…",
-      "publishedAt": "2026-12-12T06:23:13.000Z"
+      "title": "A Better World For Who?",
+      "url": "https://skymeetingtheground.wordpress.com/2026/12/20/a-better-world-for-who/",
+      "summary": "No amount of them would be enough. Even though their lifetimes are my worry times, my times of hope and crossed fingers. Late nights of concern. Mostly unfounded ones, at least of a certain kind. The…",
+      "publishedAt": "2026-12-20T03:54:15.000Z"
     }
   },
   "https://starfirelounge.com/": {
@@ -14222,15 +14223,15 @@
     }
   },
   "https://beingkevin.com/": {
-    "lastPublished": "2026-12-19",
-    "lastChecked": "2026-12-19T12:44:36.950Z",
+    "lastPublished": "2026-12-20",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "success",
     "feedUrl": "https://beingkevin.com/feed/",
     "latestArticle": {
-      "title": "Weekly Roundup: Life in Rio, Books, Blogging, Humor & A Few Childhood Memories | BeingKevin",
-      "url": "https://beingkevin.com/2026/12/19/weekly-roundup-december-13-19-2026/",
-      "summary": "Reading Time: 5 minutes A week of opinions, humor, books, history, and everyday observations. Catch up on 14 BeingKevin posts covering retirement, AI, blogging, exercise, and more.",
-      "publishedAt": "2026-12-19T11:11:58.000Z"
+      "title": "Blog of the Week: Discovering Good Writing Across WordPress",
+      "url": "https://beingkevin.com/2026/12/20/blog-of-the-week-december-12-19-2026/",
+      "summary": "Reading Time: 4 minutes This week's Blog of the Week highlights Healing through words and a collection of standout posts from the WordPress community across writing, life, humor, satire, books, and r…",
+      "publishedAt": "2026-12-20T04:30:00.000Z"
     }
   },
   "https://rickollie.com/": {
@@ -14660,14 +14661,14 @@
   },
   "https://jixifox.me/": {
     "lastPublished": "2026-12-20",
-    "lastChecked": "2026-12-20T01:44:33.261Z",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "success",
     "feedUrl": "https://jixifox.me/feed/",
     "latestArticle": {
-      "title": "more quality than quantity",
-      "url": "https://jixifox.me/2026/12/19/more-quality-than-quantity/?utm_source=rss&utm_medium=rss&utm_campaign=more-quality-than-quantity",
-      "summary": "more quality than quantity: a short poem by jixi fox about real friends over big crowds and living with intention instead of noise. The post more quality than quantity first appeared on JixiFox .",
-      "publishedAt": "2026-12-20T01:30:00.000Z"
+      "title": "What’s the most unexpected thing you’ve learned from a book?",
+      "url": "https://jixifox.me/2026/12/19/whats-the-most-unexpected-thing-youve-learned-from-a-book/?utm_source=rss&utm_medium=rss&utm_campaign=whats-the-most-unexpected-thing-youve-learned-from-a-book",
+      "summary": "What’s the most unexpected thing you’ve learned from a book? The most unexpected thing I learned from a book is the love and acceptance of self. I didn’t see this change and wisdom coming to me, and …",
+      "publishedAt": "2026-12-20T04:18:30.000Z"
     }
   },
   "https://minzkhaitan.wordpress.com/": {
@@ -14764,15 +14765,15 @@
     }
   },
   "https://apocalypse2blog.com/": {
-    "lastPublished": "2026-12-19",
-    "lastChecked": "2026-12-19T07:44:30.062Z",
+    "lastPublished": "2026-12-20",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "success",
     "feedUrl": "https://apocalypse2blog.com/feed/",
     "latestArticle": {
-      "title": "a thing you’ve learned from a book",
-      "url": "https://apocalypse2blog.com/2026/12/19/a-thing-youve-learned-from-a-book/",
-      "summary": "A Number – A color was properly translated by all 60 English translations of the Bible. It was the only thing you could trust to connect history and prophecy. The book was the Apocalypse. What’s the …",
-      "publishedAt": "2026-12-19T07:07:24.000Z"
+      "title": "a black horse",
+      "url": "https://apocalypse2blog.com/2026/12/20/a-black-horse-101/",
+      "summary": "A Black Sea – A pair of balances in his hand. The rider is Marx the father of communism that is the second greatest threat to the Church. Communism was also a problem for Islam. The pair of scales re…",
+      "publishedAt": "2026-12-20T04:00:00.000Z"
     }
   },
   "https://thechroniclesofchichay.wordpress.com/": {
@@ -14872,15 +14873,14 @@
     }
   },
   "https://cookwithkathy.wordpress.com/": {
-    "lastPublished": "2026-12-19",
-    "lastChecked": "2026-12-19T01:44:32.846Z",
+    "lastPublished": "2026-12-20",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "success",
     "feedUrl": "https://cookwithkathy.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Chart: Isometric Exercises for Seniors",
-      "url": "https://cookwithkathy.wordpress.com/2026/12/18/chart-isometric-exercises-for-seniors/",
-      "summary": "Enlarge image . . . . .",
-      "publishedAt": "2026-12-19T01:20:55.000Z"
+      "title": "Citrus and Strawberry Afternoon Tea",
+      "url": "https://cookwithkathy.wordpress.com/2026/12/19/citrus-and-strawberry-afternoon-tea/",
+      "publishedAt": "2026-12-20T04:39:43.000Z"
     }
   },
   "https://ccleaks.com/": {
@@ -14962,15 +14962,15 @@
     }
   },
   "https://misslyst.com/": {
-    "lastPublished": "2026-12-19",
-    "lastChecked": "2026-12-19T03:44:33.655Z",
+    "lastPublished": "2026-12-20",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "success",
     "feedUrl": "https://misslyst.com/feed/",
     "latestArticle": {
-      "title": "Try A Little Tenderness",
-      "url": "https://misslyst.com/2026/12/18/try-a-little-tenderness/",
-      "summary": "Someone who is actual invested in their employees and concerned for their welfare. Someone who is sympathetic when they’re dealing with family problems at home. If the leader praise the good work the…",
-      "publishedAt": "2026-12-19T02:41:31.000Z"
+      "title": "Who’s Right Or Wrong?",
+      "url": "https://misslyst.com/2026/12/19/whos-right-or-wrong/",
+      "summary": "Time: 10:31PM Date: December 19, 2026 — Today’s blog post is brought to you by me as I struggle to wrangle my life in order. Years ago, I never would have pat myself on the back for taking out the tr…",
+      "publishedAt": "2026-12-20T03:49:50.000Z"
     }
   },
   "https://fiksify.wordpress.com/": {
@@ -15010,15 +15010,15 @@
     }
   },
   "https://gatombs.wordpress.com/": {
-    "lastPublished": "2026-12-19",
-    "lastChecked": "2026-12-19T03:44:33.655Z",
+    "lastPublished": "2026-12-20",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "success",
     "feedUrl": "https://gatombs.wordpress.com/feed/",
     "latestArticle": {
-      "title": "What you did in the Mooniverse based on your birthday",
-      "url": "https://gatombs.wordpress.com/2026/12/18/what-you-did-in-the-mooniverse-based-on-your-birthday/",
-      "summary": "I can’t believe I’m about to post something like this. I don’t know how many of you are familiar with Sailor Moon, but the Challenger sent me a few similar posts for for another fandom and I couldn’t…",
-      "publishedAt": "2026-12-19T02:48:10.000Z"
+      "title": "Any different country?? Time to infodump!",
+      "url": "https://gatombs.wordpress.com/2026/12/19/any-different-country-time-to-infodump/",
+      "summary": "If you had to live in a different country for a year, which would you choose? View all responses This imagined nation of mine is far from a perfect place, but for me it still surpasses my own society…",
+      "publishedAt": "2026-12-20T03:59:47.000Z"
     }
   },
   "https://melodramaticpumpkin.wordpress.com/": {
@@ -15098,15 +15098,15 @@
     }
   },
   "https://handygor.com/en/": {
-    "lastPublished": "2026-12-10",
-    "lastChecked": "2026-12-14T12:44:30.418Z",
+    "lastPublished": "2026-12-20",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "success",
     "feedUrl": "https://handygor.com/en/feed.xml",
     "latestArticle": {
-      "title": "Firelight at Ten",
-      "url": "https://handygor.com/en/2026/12/10/firelight-at-ten/",
-      "summary": "Ten o'clock sun steps aslant into the lobby, gently kissing the mist between the cups; those who step down from their carriages shake off a slight chill, like migrating birds preening a moment before…",
-      "publishedAt": "2026-12-10T04:00:00.000Z"
+      "title": "A Bowl of Pork Trotter Noodles",
+      "url": "https://handygor.com/en/2026/12/20/a-bowl-of-pork-trotter-noodles/",
+      "summary": "Cold air drifts south from the north, three rivers meet here, and even the city's name holds two handfuls of water. The world is so vast, yet it stoops down willingly to fit inside a warm bowl. A bow…",
+      "publishedAt": "2026-12-20T04:00:00.000Z"
     }
   },
   "https://yinyangyohackers.blogspot.com/": {
@@ -15391,15 +15391,15 @@
     }
   },
   "https://indieblog.page/": {
-    "lastPublished": "2026-12-19",
-    "lastChecked": "2026-12-19T03:44:33.655Z",
+    "lastPublished": "2026-12-20",
+    "lastChecked": "2026-12-20T04:46:40.695Z",
     "status": "success",
     "feedUrl": "https://indieblog.page/dailyfeed",
     "latestArticle": {
-      "title": "🎲 Breaking up (lines) is hard to do",
-      "url": "https://www.b-list.org/weblog/2026/aug/10/newlines/?utm_source=indieblog.page&utm_medium=rss&utm_campaign=indieblog.page",
-      "summary": "Breaking up (lines) is hard to do Originally published: August 10, 2026 Python, Unicode Here’s a seemingly simple question: given a chunk of multi-line text, how do you split it and return an array w…",
-      "publishedAt": "2026-12-19T03:37:00.000Z"
+      "title": "🎲 LLMs are like handwritten notes",
+      "url": "https://dunkirk.sh/blog/llms/?utm_source=indieblog.page&utm_medium=rss&utm_campaign=indieblog.page",
+      "summary": "Published 2026-07-17 AI != LLMs. This is one of my biggest annoyances with the current state of “ai”. Every company wants to add some fancy new ✨ AI ✨ feature into their product and most of the time …",
+      "publishedAt": "2026-12-20T04:37:00.000Z"
     }
   },
   "https://theindex.fyi/": {

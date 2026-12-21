@@ -1,13 +1,13 @@
 ---
 title: India Blogs
-description: 17 blogs listed in India.
+description: 19 blogs listed in India.
 ---
 
 <script setup>
 import CountryDirectoryHeader from '../.vitepress/components/CountryDirectoryHeader.vue'
 </script>
 
-<CountryDirectoryHeader flag="🇮🇳" name="India" :count="17" />
+<CountryDirectoryHeader flag="🇮🇳" name="India" :count="19" />
 
 ## Arts & Entertainment
 
@@ -37,6 +37,10 @@ import CountryDirectoryHeader from '../.vitepress/components/CountryDirectoryHea
 ### Beauty & Skincare
 
 * <span class="blog-entry"><BlogHealthLink name="SDL India Blog" url="https://www.sdlindia.com/blogs" reliable-clicks="0" /> - Shree Dhootapapeshwar’s editorial archive covers Ayurveda, wellness and healthy living, including articles on traditional concepts, food and everyday health practices.</span><span class="blog-last-updated" data-blog-details data-blog-url="https://www.sdlindia.com/blogs" data-blog-name="SDL India Blog"><span class="blog-metadata-icon-group"><span data-blog-feed-slot></span><span class="blog-metadata-icon blog-health-dot-container"><span class="blog-health-dot" style="background-color:#94A3B8;" title="Health status: Unknown or stale. Last checked: not available." aria-label="Health status: Unknown or stale. Last checked: not available." role="img"></span></span></span><span class="blog-metadata-separator" aria-hidden="true">·</span><a class="blog-country" href="/country/india" aria-label="Based in India"><span class="blog-country-flag" aria-hidden="true">🇮🇳</span> India</a><span class="blog-metadata-separator" data-blog-update-separator aria-hidden="true" hidden>·</span><span data-blog-update-slot></span><span class="blog-metadata-separator" data-blog-added-separator aria-hidden="true" hidden>·</span><span class="blog-added-date">Added&nbsp;30 October 2026</span><span class="blog-health-sr-only">Unknown or stale</span></span>
+
+### Health & Wellness
+
+* <span class="blog-entry"><BlogHealthLink name="Replenish Magazine" url="https://replenishmagazine.com/" reliable-clicks="0" /> - Replenish Magazine is an independent digital publication dedicated to women's health, menopause awareness, perimenopause, hormonal health, healthy ageing and midlife wellbeing. It explores often-overlooked health topics through informative articles and educational resources.</span><span class="blog-last-updated" data-blog-details data-blog-url="https://replenishmagazine.com/" data-blog-name="Replenish Magazine"><span class="blog-metadata-icon-group"><span data-blog-feed-slot></span><span class="blog-metadata-icon blog-health-dot-container"><span class="blog-health-dot" style="background-color:#94A3B8;" title="Health status: Unknown or stale. Last checked: not available." aria-label="Health status: Unknown or stale. Last checked: not available." role="img"></span></span></span><span class="blog-metadata-separator" aria-hidden="true">·</span><a class="blog-country" href="/country/india" aria-label="Based in India"><span class="blog-country-flag" aria-hidden="true">🇮🇳</span> India</a><span class="blog-metadata-separator" data-blog-update-separator aria-hidden="true" hidden>·</span><span data-blog-update-slot></span><span class="blog-metadata-separator" data-blog-added-separator aria-hidden="true" hidden>·</span><span class="blog-added-date">Added&nbsp;21 December 2026</span><span class="blog-health-sr-only">Unknown or stale</span></span>
 
 ## Personal Writing
 
@@ -68,6 +72,12 @@ import CountryDirectoryHeader from '../.vitepress/components/CountryDirectoryHea
 ### Spirituality & Faith
 
 * <span class="blog-entry"><BlogHealthLink name="Rise &amp; Inspire" url="https://riseandinspire.co.in/" reliable-clicks="0" /> - Johnbritto Kurusumuthu’s Indian blog connecting faith, personal growth, legal literacy, technology and everyday motivation.</span><span class="blog-last-updated" data-blog-details data-blog-url="https://riseandinspire.co.in/" data-blog-name="Rise &amp; Inspire"><span class="blog-metadata-icon-group"><span data-blog-feed-slot></span><span class="blog-metadata-icon blog-health-dot-container"><span class="blog-health-dot" style="background-color:#94A3B8;" title="Health status: Unknown or stale. Last checked: not available." aria-label="Health status: Unknown or stale. Last checked: not available." role="img"></span></span></span><span class="blog-metadata-separator" aria-hidden="true">·</span><a class="blog-country" href="/country/india" aria-label="Based in India"><span class="blog-country-flag" aria-hidden="true">🇮🇳</span> India</a><span class="blog-metadata-separator" data-blog-update-separator aria-hidden="true" hidden>·</span><span data-blog-update-slot></span><span class="blog-metadata-separator" data-blog-added-separator aria-hidden="true" hidden>·</span><span class="blog-added-date">Added&nbsp;14 December 2026</span><span class="blog-health-sr-only">Unknown or stale</span></span>
+
+## Science & Nature
+
+### Education & Learning
+
+* <span class="blog-entry"><BlogHealthLink name="PadhaiMitra" url="https://padhaimitra.in/" reliable-clicks="0" /> - Independent education blog helping Bihar Board students with exam preparation, practical exams, revision planning and scholarship guidance, written in simple English.</span><span class="blog-last-updated" data-blog-details data-blog-url="https://padhaimitra.in/" data-blog-name="PadhaiMitra"><span class="blog-metadata-icon-group"><span data-blog-feed-slot></span><span class="blog-metadata-icon blog-health-dot-container"><span class="blog-health-dot" style="background-color:#94A3B8;" title="Health status: Unknown or stale. Last checked: not available." aria-label="Health status: Unknown or stale. Last checked: not available." role="img"></span></span></span><span class="blog-metadata-separator" aria-hidden="true">·</span><a class="blog-country" href="/country/india" aria-label="Based in India"><span class="blog-country-flag" aria-hidden="true">🇮🇳</span> India</a><span class="blog-metadata-separator" data-blog-update-separator aria-hidden="true" hidden>·</span><span data-blog-update-slot></span><span class="blog-metadata-separator" data-blog-added-separator aria-hidden="true" hidden>·</span><span class="blog-added-date">Added&nbsp;21 December 2026</span><span class="blog-health-sr-only">Unknown or stale</span></span>
 
 ## Technology
 

@@ -1203,8 +1203,8 @@
   },
   "https://andrewdoran.uk/blog/": {
     "lastPublished": "2026-12-17",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://andrewdoran.uk/blog/feed/",
     "latestArticle": {
       "title": "Weeknotes #407 — Pat and The Butchers",
@@ -1245,8 +1245,8 @@
   },
   "https://drwho.virtadpt.net/": {
     "lastPublished": "2026-11-18",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://drwho.virtadpt.net/rss/feed.xml",
     "latestArticle": {
       "title": "Meandering vaguely toward stability.",
@@ -1394,8 +1394,8 @@
   },
   "https://chaoslife.findchaos.com/comic": {
     "lastPublished": "2026-10-25",
-    "lastChecked": "2026-12-22T00:44:48.307Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://chaoslife.findchaos.com/feed",
     "latestArticle": {
       "title": "Partial Parsing",
@@ -1530,8 +1530,8 @@
   },
   "https://dom.blog/": {
     "lastPublished": "2026-12-19",
-    "lastChecked": "2026-12-22T00:44:48.307Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://dom.blog/feed/",
     "latestArticle": {
       "title": "Very special Hanukkah guests",
@@ -1607,14 +1607,14 @@
   },
   "https://www.gordonmclean.co.uk/blog/": {
     "lastPublished": "2026-12-22",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
     "status": "success",
     "feedUrl": "https://www.gordonmclean.co.uk/feed/",
     "latestArticle": {
-      "title": "Somewhere by Jim Bryant & Marni Nixon",
-      "url": "https://www.gordonmclean.co.uk/2026/12/22/somewhere-by-jim-bryant-marni-nixon/",
-      "summary": "Reading time: < 1 min Post one of your favorite Broadway songs. I have never been to Broadway. I have seen musicals performed in other places though. Mostly on film. Sunday afternoons, being transpor…",
-      "publishedAt": "2026-12-22T06:17:38.000Z"
+      "title": "Learning Hugo",
+      "url": "https://www.gordonmclean.co.uk/2026/12/22/learning-hugo/",
+      "summary": "Reading time: 4 mins Bye bye Wordpress, hello (eventually) Hugo Thanks for reading and keeping RSS alive. Visit my site for more.",
+      "publishedAt": "2026-12-22T07:49:31.000Z"
     }
   },
   "https://uniqueguitar.blogspot.com/": {
@@ -1676,14 +1676,14 @@
     }
   },
   "https://impossiblesongs.blogspot.com/": {
-    "lastPublished": "2026-12-21",
-    "lastChecked": "2026-12-21T08:44:38.263Z",
+    "lastPublished": "2026-12-22",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
     "status": "success",
     "feedUrl": "https://impossiblesongs.blogspot.com/feeds/posts/default?alt=rss",
     "latestArticle": {
-      "title": "A Brief History of Australia",
-      "summary": "A messy entry I know, about a brief history of a small thing. But it's the time of the year when all us drop our standards. Me more than most. These Scottish fishermen* and their families established…",
-      "publishedAt": "2026-12-21T08:31:00.000Z"
+      "title": "Relics & Curios",
+      "summary": "A prawn and great balls of black pudding. Cold leftovers. Still consumed. From the hilt of a sword found at the Culloden Battlefield. \"Prosperity to Scotland and no Union.\" Worn out plectrums. Scatte…",
+      "publishedAt": "2026-12-22T08:23:11.000Z"
     }
   },
   "https://blog.archive.org/": {
@@ -1747,8 +1747,8 @@
   },
   "https://jeffmackinnon.com/": {
     "lastPublished": "2026-10-01",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://jeffmackinnon.com/feeds/all.atom.xml",
     "latestArticle": {
       "title": "Diesel Prices and Inflation",
@@ -1782,8 +1782,8 @@
   },
   "https://kaigulliksen.com/": {
     "lastPublished": "2026-12-09",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://kaigulliksen.com/feed.xml"
   },
   "https://librearts.org/": {
@@ -2090,15 +2090,15 @@
     }
   },
   "https://www.sparklytrainers.com/": {
-    "lastPublished": "2026-12-15",
-    "lastChecked": "2026-12-16T18:44:27.205Z",
+    "lastPublished": "2026-12-22",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
     "status": "success",
     "feedUrl": "https://www.sparklytrainers.com/feed/",
     "latestArticle": {
-      "title": "Herefordshire Week 363: Tuesday 8 – Monday 14 December 2026",
-      "url": "https://www.sparklytrainers.com/blog/2026/12/15/herefordshire-week-363-tuesday-8-monday-14-december-2026/",
-      "summary": "Back from Nepal. Tuesday to Thursday were my final few days, so a partial Week 5, in Nepal. I was due to fly to KTM on Tuesday but cloud / fog kept me in Lukla for an extra day. Thankfully the skies …",
-      "publishedAt": "2026-12-15T08:11:13.000Z"
+      "title": "Herefordshire Week 364: Tuesday 15 – Monday 21 December 2026",
+      "url": "https://www.sparklytrainers.com/blog/2026/12/22/herefordshire-week-364-tuesday-15-monday-21-december-2026/",
+      "summary": "Getting ready for Christmas. GVWC recce and actual. Ladies lunch and two sociable festive feeds here. A first, failed, farewell to the Fiat Panda. More admin on Tuesday, including a catch up with the…",
+      "publishedAt": "2026-12-22T08:39:35.000Z"
     }
   },
   "https://speedbird.wordpress.com/": {
@@ -2139,8 +2139,8 @@
   },
   "https://www.thechaoticscot.com/": {
     "lastPublished": "2026-06-24",
-    "lastChecked": "2026-12-21T19:44:36.328Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://www.thechaoticscot.com/feed/",
     "latestArticle": {
       "title": "Insta360 x4 Air: Quick Review",
@@ -2234,8 +2234,8 @@
   },
   "https://waitbutwhy.com/": {
     "lastPublished": "2025-11-25",
-    "lastChecked": "2026-12-22T07:44:36.143Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "success",
     "feedUrl": "https://waitbutwhy.com/feed",
     "latestArticle": {
       "title": "The sights and sounds of Bhutan",
@@ -2299,8 +2299,8 @@
   },
   "https://brendandawes.com/blog": {
     "lastPublished": "2026-12-13",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "http://brendandawes.com/blog/feed",
     "latestArticle": {
       "title": "That Was The Week That Was — 13th December 2026",
@@ -2311,8 +2311,8 @@
   },
   "https://css-tricks.com/": {
     "lastPublished": "2026-12-16",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://css-tricks.com/feed/",
     "latestArticle": {
       "title": "Remixable Scrollytelling With Animation Timelines",
@@ -2334,8 +2334,8 @@
   },
   "https://davideaversa.it/": {
     "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://davideaversa.it/index.xml",
     "latestArticle": {
       "url": "https://www.davideaversa.it/blog/changelog-november-2026/?utm_source=atom_feed",
@@ -2433,14 +2433,14 @@
   },
   "https://www.ispreview.co.uk/": {
     "lastPublished": "2026-12-22",
-    "lastChecked": "2026-12-22T07:44:36.143Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "success",
     "feedUrl": "https://www.ispreview.co.uk/index.php/feed",
     "latestArticle": {
-      "title": "EE preps free UK mobile broadband data for New Year 2027 celebrations",
-      "url": "https://www.ispreview.co.uk/index.php/2026/12/ee-preps-free-uk-mobile-broadband-data-for-new-year-2027-celebrations.html",
-      "summary": "Customers of mobile operator EE ( BT ) should keep an eye out as our sources inform us that the provider is gearing up to gift 24 hours of free UK mobile data (mobile broadband), albeit only between …",
-      "publishedAt": "2026-12-22T02:46:11.000Z"
+      "title": "Giffgaff UK warns of job losses after Virgin Media O2’s cost cutting",
+      "url": "https://www.ispreview.co.uk/index.php/2026/12/giffgaff-uk-warns-of-job-losses-after-virgin-media-o2s-cost-cutting.html",
+      "summary": "Mobile operator giffgaff, which is owned by Telefónica UK (part of the VMO2 Group) and harnesses O2’s virtual network platform, has notified customers that they’ll be “ sadly saying goodbye ” to a nu…",
+      "publishedAt": "2026-12-22T08:22:32.000Z"
     }
   },
   "https://itsfoss.com/": {
@@ -2782,8 +2782,8 @@
   },
   "https://expertvagabond.com/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-21T19:44:36.328Z",
-    "status": "unknown",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://expertvagabond.com/"
   },
   "https://gnomadhome.com/": {
@@ -2866,8 +2866,8 @@
   },
   "https://www.neverendingfootsteps.com/": {
     "lastPublished": "2026-11-01",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://www.neverendingfootsteps.com/feed/",
     "latestArticle": {
       "title": "My Complete Guide to India’s Kalka-Shimla Toy Train",
@@ -2878,8 +2878,8 @@
   },
   "https://www.nomadicmatt.com/travel-blog/": {
     "lastPublished": "2026-12-18",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://www.nomadicmatt.com/feed/",
     "latestArticle": {
       "title": "SafetyWing Essential Annual Plan Review",
@@ -2938,8 +2938,8 @@
   },
   "https://seat31b.com/": {
     "lastPublished": "2026-12-20",
-    "lastChecked": "2026-12-22T00:44:48.307Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://www.seat31b.com/feed/",
     "latestArticle": {
       "title": "My Marriott Bonvoy Award Estimator And The $28 “Free” Breakfast",
@@ -2980,8 +2980,8 @@
   },
   "https://thebrutallyhonesttraveler.com/": {
     "lastPublished": "2025-10-31",
-    "lastChecked": "2026-12-18T07:44:36.395Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://thebrutallyhonesttraveler.com/feed/",
     "latestArticle": {
       "title": "America’s Best Value Inn – Spirit Mountain Duluth Minnesota Review",
@@ -3028,8 +3028,8 @@
   },
   "https://tomsbiketrip.com/toms-bike-trip-continues-uk-edition/": {
     "lastPublished": "2026-08-05",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://tomsbiketrip.com/feed/",
     "latestArticle": {
       "title": "No Stupid Question: About Those Expedition Bike Upgrades…",
@@ -3207,8 +3207,8 @@
   },
   "https://www.qwantz.com/": {
     "lastPublished": "2026-12-18",
-    "lastChecked": "2026-12-22T00:44:48.307Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://qwantz.com/rssfeed.php",
     "latestArticle": {
       "title": "unsolicited freelance helpers to the rescue, whether you are aware of it or not!",
@@ -3312,8 +3312,8 @@
   },
   "https://stephenbodio.com/": {
     "lastPublished": "2026-12-22",
-    "lastChecked": "2026-12-22T07:44:36.143Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://stephenbodio.com/feed/",
     "latestArticle": {
       "title": "“Four Winter Rooks” and other songbirds.",
@@ -3335,15 +3335,15 @@
     }
   },
   "https://gorillasdontblog.blogspot.com/": {
-    "lastPublished": "2026-12-21",
-    "lastChecked": "2026-12-21T08:44:38.263Z",
+    "lastPublished": "2026-12-22",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
     "status": "success",
     "feedUrl": "https://gorillasdontblog.blogspot.com/feeds/posts/default",
     "latestArticle": {
-      "title": "Christmas In Disneyland",
-      "url": "https://gorillasdontblog.blogspot.com/2026/12/christmas-in-disneyland_0605458197.html",
-      "summary": "It's time to use up more of those \"Christmas in Disneyland\" scans that I've been saving in my cedar chest. They're under grandma's quilt, right next to my diaries. I admit that this first one is not …",
-      "publishedAt": "2026-12-21T08:01:00.000Z"
+      "title": "Big Thunderpalooza",
+      "url": "https://gorillasdontblog.blogspot.com/2026/12/big-thunderpalooza.html",
+      "summary": "The Mysterious Benefactor will be mighty glad that you stopped by today to see more of his vintage scans! You will be unsurprised to learn that we are still looking at a large series of photos of Big…",
+      "publishedAt": "2026-12-22T08:01:00.000Z"
     }
   },
   "https://retiredmartin.com/": {
@@ -3540,26 +3540,26 @@
   },
   "https://readceltic.com/": {
     "lastPublished": "2026-12-22",
-    "lastChecked": "2026-12-22T07:44:36.143Z",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
     "status": "success",
     "feedUrl": "https://readceltic.com/feed/",
     "latestArticle": {
-      "title": "Celtic Defender Carter-Vickers Sets The Record Straight",
-      "url": "https://readceltic.com/2026/12/22/carter-vickers-celtic-oneill-comments-clarified/",
-      "summary": "Cameron Carter-Vickers has addressed speculation surrounding comments he made following Celtic’s derby defeat in September. The American international’s The post Celtic Defender Carter-Vickers Sets T…",
-      "publishedAt": "2026-12-22T07:44:00.000Z"
+      "title": "The Siamese Bhoy Selfie: Celtic Twitter Is Just Priceless At Times",
+      "url": "https://readceltic.com/2026/12/22/siamese-bhoy-selfie-celtic-twitter/",
+      "summary": "Christmas came a wee bit early for those of us who frequent Celtic Twitter. An apparent mishap involving The post The Siamese Bhoy Selfie: Celtic Twitter Is Just Priceless At Times appeared first on …",
+      "publishedAt": "2026-12-22T08:30:00.000Z"
     }
   },
   "https://thecelticstar.com/": {
-    "lastPublished": "2026-12-21",
-    "lastChecked": "2026-12-21T08:44:38.263Z",
+    "lastPublished": "2026-12-22",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
     "status": "success",
     "feedUrl": "https://thecelticstar.com/feed/",
     "latestArticle": {
-      "title": "McGregor knee scan finds no major damage as Celtic eye Boxing Day return",
-      "url": "https://thecelticstar.com/mcgregor-knee-scan-finds-no-major-damage-as-celtic-eye-boxing-day-return/",
-      "summary": "Celtic captain Callum McGregor missed the 3-0 win at Pittodrie with a grade one knee injury, but a scan has eased fears. His fitness is the central squad question before Motherwell, Dundee United and…",
-      "publishedAt": "2026-12-21T07:28:41.000Z"
+      "title": "Motherwell bring ex-Celtic keeper Oluwayemi and a Hodge doubt to sold-out Boxing Day clash",
+      "url": "https://thecelticstar.com/motherwell-bring-ex-celtic-keeper-oluwayemi-and-a-hodge-doubt-to-sold-out-boxing-day-clash/",
+      "summary": "Motherwell beat Dundee 2-0 with a goalkeeper signed just before kick-off, and they now sit one point off the top six. They head to Celtic Park with a former Celtic keeper likely in goal and midfielde…",
+      "publishedAt": "2026-12-22T07:18:41.000Z"
     }
   },
   "https://arseblog.com/": {
@@ -3645,14 +3645,14 @@
     }
   },
   "https://weaintgotnohistory.sbnation.com/": {
-    "lastPublished": "2026-12-21",
-    "lastChecked": "2026-12-22T07:44:36.143Z",
+    "lastPublished": "2026-12-22",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
     "status": "success",
     "feedUrl": "https://weaintgotnohistory.sbnation.com/rss/index.xml",
     "latestArticle": {
-      "url": "https://weaintgotnohistory.sbnation.com/premier-league/175029/chelsea-vs-aston-villa-premier-league-confirmed-lineups-how-to-watch",
-      "summary": "Welcome to Stamford Bridge, for the last time in 2026. Shall we go home happy, or is it going to be a sad, sad, frustrating Christmas? Xabi Alonso has opted to give Danny Welbeck another chance up to…",
-      "publishedAt": "2026-12-21T18:51:45.000Z"
+      "url": "https://weaintgotnohistory.sbnation.com/bobby-ramblings/175036/the-daily-hilario-december-22nd",
+      "summary": "Highest Hmm Me neither",
+      "publishedAt": "2026-12-22T08:12:18.000Z"
     }
   },
   "https://retrogametalk.com/": {
@@ -3675,8 +3675,8 @@
   },
   "https://www.arcadeattack.co.uk/": {
     "lastPublished": "2026-12-15",
-    "lastChecked": "2026-12-21T19:44:36.328Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://www.arcadeattack.co.uk/feed/",
     "latestArticle": {
       "title": "Keith’s gaming mags – Mid-1995 Pt.2 – December (3 of 5) 2026",
@@ -3699,8 +3699,8 @@
   },
   "https://www.mrsmummypenny.co.uk/": {
     "lastPublished": "2026-12-21",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://www.mrsmummypenny.co.uk/feed/",
     "latestArticle": {
       "title": "Do I Really Need Energy Gels? A Budget-Friendly Look at Fuelling Longer Runs and Rides",
@@ -3711,20 +3711,20 @@
   },
   "https://humbledollar.com/": {
     "lastPublished": "2026-12-22",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
     "status": "success",
     "feedUrl": "https://humbledollar.com/feed/",
     "latestArticle": {
-      "title": "Be True to Thyself",
-      "url": "https://humbledollar.com/forum/be-true-to-thyself/",
-      "summary": "Justin Herbert and the NFL’s two and 12 Los Angeles Chargers have had a tough season. One factor among many stands out: a coaching change to start the season. The talented quarterback was having the …",
-      "publishedAt": "2026-12-22T05:53:31.000Z"
+      "title": "Our weekend lesson on how to spend well",
+      "url": "https://humbledollar.com/forum/our-weekend-lesson-on-how-to-spend-well/",
+      "summary": "Switzerland is a long way from Australia. So when a very good friend from university days headed to the home of watches, chocolate and secretive bank accounts, it made it difficult to catch up. So I …",
+      "publishedAt": "2026-12-22T08:20:47.000Z"
     }
   },
   "https://moneywithkatie.com/blog/": {
     "lastPublished": "2026-12-10",
-    "lastChecked": "2026-12-21T19:44:36.328Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://moneywithkatie.com/feed/",
     "latestArticle": {
       "title": "Copilot Money Review: A Budgeting App that Finally Gets it Right? [Updated for 2027]",
@@ -3770,15 +3770,15 @@
     }
   },
   "https://9to5linux.com/": {
-    "lastPublished": "2026-12-21",
-    "lastChecked": "2026-12-21T16:44:32.731Z",
+    "lastPublished": "2026-12-22",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
     "status": "success",
     "feedUrl": "https://9to5linux.com/feed",
     "latestArticle": {
-      "title": "Juno Tab 4 Wi-Fi Linux Tablet Is Now Officially Available for Purchase",
-      "url": "https://9to5linux.com/juno-tab-4-wi-fi-linux-tablet-is-now-officially-available-for-purchase",
-      "summary": "Juno Computers announced that the Juno Tab 4 Wi-Fi Linux-powered tablet is now officially available for purchase with the keyboard and stylus pen included in the box. The post Juno Tab 4 Wi-Fi Linux …",
-      "publishedAt": "2026-12-21T15:50:39.000Z"
+      "title": "Shelly 3.4.4 Graphical Package Manager for Arch Linux Brings a New Look and Feel",
+      "url": "https://9to5linux.com/shelly-3-4-4-graphical-package-manager-for-arch-linux-brings-a-new-look-and-feel",
+      "summary": "Shelly 3.4.4 graphical package manager for Arch Linux distributions is now available for download with a new look, clearer firmware upgrades, and other changes. The post Shelly 3.4.4 Graphical Packag…",
+      "publishedAt": "2026-12-22T07:55:41.000Z"
     }
   },
   "https://lwn.net/": {
@@ -3855,8 +3855,8 @@
   },
   "https://dinotoyblog.com/": {
     "lastPublished": "2026-12-15",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://dinotoyblog.com/feed/",
     "latestArticle": {
       "title": "Giganotosaurus (2023)(PNSO)",
@@ -3867,8 +3867,8 @@
   },
   "https://www.thehistoryblog.com/": {
     "lastPublished": "2026-12-22",
-    "lastChecked": "2026-12-22T05:44:36.334Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://www.thehistoryblog.com/feed",
     "latestArticle": {
       "title": "3rd c. ring with clasped hands discovered in Bulgaria",
@@ -3968,15 +3968,15 @@
     "feedUrl": "https://gardenrant.com/index.xml"
   },
   "https://gardenbetty.com/": {
-    "lastPublished": "2026-12-16",
-    "lastChecked": "2026-12-16T06:44:29.354Z",
+    "lastPublished": "2026-12-22",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
     "status": "success",
     "feedUrl": "https://gardenbetty.com/feed/",
     "latestArticle": {
-      "title": "The 12 Best Seed Catalogs to Request in 2027",
-      "url": "https://gardenbetty.com/best-garden-seed-catalogs/",
-      "summary": "The article The 12 Best Seed Catalogs to Request in 2027 appeared first on Garden Betty . My top 12 seed catalogs for 2027, including garden catalogs you can get free by mail. Find heirloom, organic,…",
-      "publishedAt": "2026-12-16T05:45:00.000Z"
+      "title": "Can the Smell of Rosemary Make You Smarter? What Science Says",
+      "url": "https://gardenbetty.com/boost-your-brain-power-sniffing-rosemary-can-make-you-smarter/",
+      "summary": "The article Can the Smell of Rosemary Make You Smarter? What Science Says appeared first on Garden Betty . Smelling rosemary may give your memory a small, short-term boost. Here's what studies found,…",
+      "publishedAt": "2026-12-22T07:40:00.000Z"
     }
   },
   "https://savvygardening.com/": {
@@ -3999,8 +3999,8 @@
   },
   "https://iamafoodblog.com/": {
     "lastPublished": "2026-12-21",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://iamafoodblog.com/feed/",
     "latestArticle": {
       "title": "Cheddar Bay Biscuit Sausage Balls",
@@ -4047,8 +4047,8 @@
   },
   "https://www.adamynyrardd.cymru/en/blog-en/": {
     "lastPublished": "2025-07-31",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://www.adamynyrardd.cymru/en/feed/",
     "latestArticle": {
       "title": "Competing in the Royal Welsh Show",
@@ -4382,8 +4382,8 @@
   },
   "https://tracydurnell.com/mind-garden/": {
     "lastPublished": "2026-12-20",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://tracydurnell.com/feed/",
     "latestArticle": {
       "title": "What an activist IndieWeb could look like",
@@ -4512,8 +4512,8 @@
   },
   "https://econbrowser.com/": {
     "lastPublished": "2026-12-21",
-    "lastChecked": "2026-12-22T00:44:48.307Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://econbrowser.com/feed",
     "latestArticle": {
       "title": "Australia: GDP Forecasts and Nowcasts",
@@ -4744,8 +4744,8 @@
   },
   "https://www.tabletenniscoaching.com/blog": {
     "lastPublished": "2026-12-21",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://www.tabletenniscoaching.com/rss.xml",
     "latestArticle": {
       "title": "December 21, 2026",
@@ -4827,8 +4827,8 @@
   },
   "https://amadeuspaulussen.com/blog": {
     "lastPublished": "2026-11-01",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://amadeuspaulussen.com//blog.rss",
     "latestArticle": {
       "url": "https://amadeuspaulussen.com/blog/2026/some-thoughts-on-ai",
@@ -5040,8 +5040,8 @@
   },
   "https://heatherburns.tech/blog/": {
     "lastPublished": "2026-12-19",
-    "lastChecked": "2026-12-22T07:44:36.143Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://heatherburns.tech/feed/",
     "latestArticle": {
       "title": "How do you like them apples?",
@@ -5177,8 +5177,8 @@
   },
   "https://www.ianvisits.co.uk/articles/": {
     "lastPublished": "2026-12-22",
-    "lastChecked": "2026-12-22T07:44:36.143Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://www.ianvisits.co.uk/articles/feed/",
     "latestArticle": {
       "title": "TfL to miss end-of-year deadline to complete mobile phone coverage rollout",
@@ -5189,8 +5189,8 @@
   },
   "https://trueadventureseeker.com/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-22T04:44:31.871Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unknown",
     "feedUrl": "https://trueadventureseeker.com/index.xml"
   },
   "https://hometownstohollywood.com/": {
@@ -5387,8 +5387,8 @@
   },
   "https://www.timboucher.ca/": {
     "lastPublished": "2026-12-22",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://www.timboucher.ca/feed/",
     "latestArticle": {
       "title": "Traveler in the flooded train station – (AI video production notes)",
@@ -5423,8 +5423,8 @@
   },
   "https://rarehistoricalphotos.com/": {
     "lastPublished": "2026-10-13",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://rarehistoricalphotos.com/comments/feed/",
     "latestArticle": {
       "title": "Comment on Haunting Photos of the Bison Extermination in 19th Century America by Theo",
@@ -5589,8 +5589,8 @@
   },
   "https://www.thisishorror.co.uk/": {
     "lastPublished": "2026-12-21",
-    "lastChecked": "2026-12-22T00:44:48.307Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://www.thisishorror.co.uk/feed/",
     "latestArticle": {
       "title": "5 Must Read Horror Articles 21 December 2026",
@@ -5601,8 +5601,8 @@
   },
   "https://www.horrorsociety.com/": {
     "lastPublished": "2026-12-21",
-    "lastChecked": "2026-12-22T00:44:48.307Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://www.horrorsociety.com/feed/",
     "latestArticle": {
       "title": "Official Trailer for Focus Feature’s PLAY HOUSE",
@@ -5684,8 +5684,8 @@
   },
   "https://www.wansbroughs-cruise-blog.me.uk/": {
     "lastPublished": "2026-11-25",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://www.wansbroughs-cruise-blog.me.uk/feed/",
     "latestArticle": {
       "title": "Diamond Princess Postcard #19 – Tokyo (Yokohama) & Disembarking",
@@ -5756,8 +5756,8 @@
   },
   "https://bennevis.co.uk/blog/": {
     "lastPublished": "2026-12-21",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://bennevis.co.uk/feed/",
     "latestArticle": {
       "title": "What Britain’s Native Woodlands Can Teach Us About Caring for Garden Trees",
@@ -5780,8 +5780,8 @@
   },
   "https://theautisticadvocate.com/blog/": {
     "lastPublished": "2026-09-15",
-    "lastChecked": "2026-12-21T19:44:36.328Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://theautisticadvocate.com/blog/feed/",
     "latestArticle": {
       "title": "A Personal Announcement",
@@ -5810,8 +5810,8 @@
   },
   "https://www.madornomad.com/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-22T04:44:31.871Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unknown",
     "feedUrl": "https://www.madornomad.com/index.xml"
   },
   "https://flamingpablum.com/": {
@@ -5936,8 +5936,8 @@
   },
   "https://moviesoftheeighties.substack.com/": {
     "lastPublished": "2026-12-21",
-    "lastChecked": "2026-12-22T01:44:32.622Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "success",
     "feedUrl": "https://moviesoftheeighties.substack.com/feed",
     "latestArticle": {
       "url": "https://moviesoftheeighties.substack.com/p/movies-of-the-80s-sidequest-the-time",
@@ -6221,8 +6221,8 @@
   },
   "https://www.labrujulaverde.com/en/": {
     "lastPublished": "2026-12-21",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://www.labrujulaverde.com/en/feed/",
     "latestArticle": {
       "title": "The ‘prince’ of the Bronze Age found in a cave in northern Spain died centuries before someone left a Tartessian-style belt beside him",
@@ -6232,15 +6232,15 @@
     }
   },
   "https://historyofparliament.com/": {
-    "lastPublished": "2026-12-21",
-    "lastChecked": "2026-12-21T15:44:36.206Z",
+    "lastPublished": "2026-12-22",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
     "status": "success",
     "feedUrl": "https://historyofparliament.com/feed/",
     "latestArticle": {
-      "title": "In the Bleak Midwinter: Christmas 1596",
-      "url": "https://historyofparliament.com/2026/12/21/christmas-1596/",
-      "summary": "Dr Ben Coates explores the bleak Christmas of 1596.",
-      "publishedAt": "2026-12-21T15:11:57.000Z"
+      "title": "A Christmas Eve poll: the 1850 St Albans by-election",
+      "url": "https://historyofparliament.com/2026/12/22/a-christmas-eve-poll-the-1850-st-albans-by-election/",
+      "summary": "Dr Kathryn Rix looks at an unusual Christmas Eve activity in St Albans: voting in a by-election.",
+      "publishedAt": "2026-12-22T08:30:00.000Z"
     }
   },
   "https://aeon.co/": {
@@ -6268,8 +6268,8 @@
   },
   "https://paul.totterman.name/": {
     "lastPublished": "2026-10-12",
-    "lastChecked": "2026-12-22T01:44:32.622Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unknown",
     "feedUrl": "https://paul.totterman.name/index.xml",
     "latestArticle": {
       "title": "Generic slog.LogValuer helper",
@@ -6357,8 +6357,8 @@
   },
   "https://jaysbrickblog.com/": {
     "lastPublished": "2026-12-22",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://jaysbrickblog.com/feed/",
     "latestArticle": {
       "title": "LEGO Light Blue Space Babies and Astronauts now available on Pick a Brick in the US",
@@ -6381,8 +6381,8 @@
   },
   "https://blog.firestartoys.com/": {
     "lastPublished": "2026-10-27",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://blog.firestartoys.com/feed/",
     "latestArticle": {
       "title": "🎃 What Kind of Halloween Minifigure Are You?",
@@ -6433,8 +6433,8 @@
   },
   "https://hometechhacker.com/": {
     "lastPublished": "2026-12-17",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://hometechhacker.com/feed/",
     "latestArticle": {
       "title": "The Extension Cord Across the Lawn: How to Plan a Shaded Patio You’ll Actually Use After Dark",
@@ -6547,8 +6547,8 @@
   },
   "https://www.thedarkmagazine.com/": {
     "lastPublished": "2026-12-01",
-    "lastChecked": "2026-12-22T00:44:48.307Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://www.thedarkmagazine.com/feed/",
     "latestArticle": {
       "title": "Warmth",
@@ -6920,8 +6920,8 @@
   },
   "https://www.notebookstories.com/": {
     "lastPublished": "2026-12-15",
-    "lastChecked": "2026-12-22T01:44:32.622Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://www.notebookstories.com/feed/",
     "latestArticle": {
       "title": "Slow Journal Notebook Review",
@@ -6944,8 +6944,8 @@
   },
   "https://apiratelifefor.me/": {
     "lastPublished": "2026-09-05",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://apiratelifefor.me/feed/",
     "latestArticle": {
       "title": "Reclamation at 43",
@@ -7104,8 +7104,8 @@
   },
   "https://addtowantlist.com/": {
     "lastPublished": "2026-12-22",
-    "lastChecked": "2026-12-22T07:44:36.143Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://addtowantlist.com/index.php/feed/",
     "latestArticle": {
       "title": "New album: The Budweisers || The New Sound You’re Looking For A recipe for sugar-coated punk rock",
@@ -7488,8 +7488,8 @@
   },
   "https://hexedhearth.net/": {
     "lastPublished": "2026-11-29",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://hexedhearth.net/feed/",
     "latestArticle": {
       "title": "Knowember 2026",
@@ -7530,8 +7530,8 @@
   },
   "https://www.thefrugalgamer.net/blog/": {
     "lastPublished": "2026-12-08",
-    "lastChecked": "2026-12-22T00:44:48.307Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://www.thefrugalgamer.net/rss.xml",
     "latestArticle": {
       "title": "New page about mending",
@@ -7608,8 +7608,8 @@
   },
   "https://mervi.art/blog": {
     "lastPublished": "2026-09-07",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://mervi.art/feed.xml",
     "latestArticle": {
       "title": "Do not despair",
@@ -7739,8 +7739,8 @@
   },
   "https://galacticjourney.org/": {
     "lastPublished": "2026-12-20",
-    "lastChecked": "2026-12-21T16:44:32.731Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://galacticjourney.org/comments/feed/",
     "latestArticle": {
       "title": "Comment on [November 26, 1971]   What the heck is a \"Hyontyoro\"?? by GalacticJourney",
@@ -7853,8 +7853,8 @@
   },
   "https://karlwilcox.com/": {
     "lastPublished": "2026-12-08",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://karlwilcox.com/feed.xml",
     "latestArticle": {
       "title": "Blade Runner 2099",
@@ -7991,8 +7991,8 @@
   },
   "https://www.designswarm.com/blog/": {
     "lastPublished": "2026-12-17",
-    "lastChecked": "2026-12-22T00:44:48.307Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://www.designswarm.com/blog/feed/",
     "latestArticle": {
       "title": "Weeknote 18: designing for non-player characters",
@@ -8039,8 +8039,8 @@
   },
   "https://www.fluxblog.org/": {
     "lastPublished": "2026-12-10",
-    "lastChecked": "2026-12-22T00:44:48.307Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://www.fluxblog.org/feed/",
     "latestArticle": {
       "title": "Drop Into The Neon Light",
@@ -8153,8 +8153,8 @@
   },
   "https://www.maproomblog.com/": {
     "lastPublished": "2026-12-20",
-    "lastChecked": "2026-12-22T00:44:48.307Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://www.maproomblog.com/feed/",
     "latestArticle": {
       "title": "Upstate New York Governments Sue Trump Administration Over ‘Lake America’",
@@ -8420,8 +8420,8 @@
   },
   "https://stamphacks.com/": {
     "lastPublished": "2026-12-14",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://stamphacks.com/wp/?feed=rss2",
     "latestArticle": {
       "title": "Some Interesting Desktop Publishing Developments",
@@ -8456,8 +8456,8 @@
   },
   "https://ejesim.com/blog/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-22T05:44:36.334Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unknown",
     "feedUrl": "https://ejesim.com/index.xml"
   },
   "https://meeow.org/": {
@@ -8516,8 +8516,8 @@
   },
   "https://colly.com/journal": {
     "lastPublished": "2026-12-20",
-    "lastChecked": "2026-12-22T01:44:32.622Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://colly.com/journal/feed/",
     "latestArticle": {
       "title": "Delia’s tenth",
@@ -8801,8 +8801,8 @@
   },
   "https://jeffmilner.com/": {
     "lastPublished": "2026-12-18",
-    "lastChecked": "2026-12-21T10:44:35.564Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://jeffmilner.com/index.php/feed/",
     "latestArticle": {
       "title": "Moore’s Law Compared with 415 CPU and GPU Transistor Counts 1971–2026",
@@ -8825,8 +8825,8 @@
   },
   "https://musicaltheatrereview.com/": {
     "lastPublished": "2026-12-20",
-    "lastChecked": "2026-12-21T19:44:36.328Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://musicaltheatrereview.com/feed/",
     "latestArticle": {
       "title": "Club NVRLND – The Vaults",
@@ -9029,8 +9029,8 @@
   },
   "https://mtlcityweblog.com/": {
     "lastPublished": "2026-12-22",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://mtlcityweblog.com/feed/",
     "latestArticle": {
       "title": "Four students hit by unconscious driver",
@@ -9040,8 +9040,8 @@
     }
   },
   "https://artlung.com/blog/": {
-    "lastPublished": "2026-12-21",
-    "lastChecked": "2026-12-22T07:44:36.143Z",
+    "lastPublished": "2026-12-22",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
     "status": "success",
     "feedUrl": "https://artlung.com/feed.xml",
     "latestArticle": {
@@ -9214,8 +9214,8 @@
     }
   },
   "http://blueskyscotland.blogspot.com/": {
-    "lastPublished": "2026-12-21",
-    "lastChecked": "2026-12-21T10:44:35.564Z",
+    "lastPublished": "2026-12-22",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
     "status": "success",
     "feedUrl": "https://blueskyscotland.blogspot.com/feeds/posts/default",
     "latestArticle": {
@@ -9227,8 +9227,8 @@
   },
   "https://ukprepperhub.co.uk/": {
     "lastPublished": "2026-12-21",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://ukprepperhub.co.uk/feed/",
     "latestArticle": {
       "title": "Daily UK Prepper News — 21 December 2026",
@@ -9239,8 +9239,8 @@
   },
   "https://startprepping.co.uk/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-22T07:44:36.143Z",
-    "status": "unknown",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://startprepping.co.uk/index.xml"
   },
   "https://www.thebugout.co.uk/blog": {
@@ -9269,8 +9269,8 @@
   },
   "https://theprepperjournal.com/": {
     "lastPublished": "2026-08-09",
-    "lastChecked": "2026-12-21T10:44:35.564Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://theprepperjournal.com/feed/",
     "latestArticle": {
       "title": "Supply Chain Shortages: What Preppers Should Stock Up On Now",
@@ -9515,15 +9515,15 @@
     }
   },
   "https://mrbump.uk/": {
-    "lastPublished": "2026-12-21",
-    "lastChecked": "2026-12-21T09:37:13.242Z",
+    "lastPublished": "2026-12-22",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
     "status": "success",
     "feedUrl": "https://mrbump.uk/feed/",
     "latestArticle": {
-      "title": "I Do",
-      "url": "https://mrbump.uk/2026/12/21/i-do/",
-      "summary": "How do you handle making big life decisions? View all responses Let me tell you about my decision to get married. That’s a life decision, yes? Traditionally, people go through all sorts of doubts. Is…",
-      "publishedAt": "2026-12-21T08:58:34.000Z"
+      "title": "Hidden Disabilities",
+      "url": "https://mrbump.uk/2026/12/22/hidden-disabilities/",
+      "summary": "What’s an old trend or meme that you wish would return? View all responses I heard this slogan when I was first disabled and it was easy enough to find an image of a bumper sticker which carried pret…",
+      "publishedAt": "2026-12-22T08:32:56.000Z"
     }
   },
   "https://mindfulchapters.com/": {
@@ -10043,15 +10043,15 @@
     }
   },
   "https://mymindmappings.com/": {
-    "lastPublished": "2026-12-21",
-    "lastChecked": "2026-12-21T18:44:34.017Z",
+    "lastPublished": "2026-12-22",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
     "status": "success",
     "feedUrl": "https://mymindmappings.com/feed/",
     "latestArticle": {
-      "title": "Share Your World — 12/21/2026",
-      "url": "https://mymindmappings.com/2026/12/21/share-your-world-12-21-2026/",
-      "summary": "Di, at Pensitivity101, is once again our host for Share Your World. Here is what Di wants to know: 1. What would you prefer:a) a long weekend awayb) a night out with good companyc) a quiet night in a…",
-      "publishedAt": "2026-12-21T18:07:00.000Z"
+      "title": "FOWC With Fandango — Speaker",
+      "url": "https://mymindmappings.com/2026/12/22/fowc-with-fandango-speaker/",
+      "summary": "Welcome to Fandango’s One-Word Challenge (aka, FOWC). I will be posting each day’s word just after midnight Pacific Time (U.S.). Today’s word is “speaker.” Write a post using that word. It can be pro…",
+      "publishedAt": "2026-12-22T08:01:00.000Z"
     }
   },
   "https://pvcann.com/": {
@@ -10258,14 +10258,14 @@
   },
   "https://syl65.wordpress.com/": {
     "lastPublished": "2026-12-22",
-    "lastChecked": "2026-12-22T07:44:36.143Z",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
     "status": "success",
     "feedUrl": "https://syl65.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Christmas Memories 2",
-      "url": "https://syl65.wordpress.com/2026/12/22/christmas-memories-2/",
-      "summary": "🎄 The Ssars Christmas catalog A seasonal treasure Hours spent looking at every single page Front and back Cover to cover Imagining having the toys I wanted It was like falling into the rabbit hole th…",
-      "publishedAt": "2026-12-22T07:19:27.000Z"
+      "title": "Music Tuesday  🎧  The Temptations “Silent Night”",
+      "url": "https://syl65.wordpress.com/2026/12/22/music-tuesday-%f0%9f%8e%a7-the-temptations-silent-night/",
+      "summary": "The Temptations are an American vocal group formed in Detroit, Michigan, in 1961 as the Elgins, known for their string of successful singles and albums with Motown from the 1960s to the mid-1970s. Th…",
+      "publishedAt": "2026-12-22T08:36:24.000Z"
     }
   },
   "https://archonsden.wordpress.com/": {
@@ -10654,8 +10654,8 @@
   },
   "https://casdinteret.com/": {
     "lastPublished": "2026-12-19",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://casdinteret.com/comments/feed/",
     "latestArticle": {
       "title": "Comment on ’Tis the Season to Be Scary: Watch Out for Père Fouettard by Infidel753",
@@ -10869,8 +10869,8 @@
   },
   "https://artquiltmaker.com/blog/": {
     "lastPublished": "2026-12-21",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://artquiltmaker.com/blog/feed/",
     "latestArticle": {
       "title": "December UFO Challenge Update",
@@ -11876,15 +11876,15 @@
     }
   },
   "https://robmcminn.uk/": {
-    "lastPublished": "2026-12-21",
-    "lastChecked": "2026-12-21T08:44:38.263Z",
+    "lastPublished": "2026-12-22",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
     "status": "success",
     "feedUrl": "https://robmcminn.uk/feed/",
     "latestArticle": {
-      "title": "The Weighting",
-      "url": "https://robmcminn.uk/2026/12/21/the-weighting/",
-      "summary": "Obviously one has to leave one’s rowing machine at home when one travels for Christmas, so for the next fortnight I have to fall back on mere walking, like an animal. I could go out cycling, but tbh,…",
-      "publishedAt": "2026-12-21T08:45:06.000Z"
+      "title": "France Diary Xmas 2026 edition #2",
+      "url": "https://robmcminn.uk/2026/12/22/france-diary-xmas-2026-edition-2/",
+      "summary": "The border crossing Yesterday was airport run day. Take two airport runs into the shower? Instead of driving there and back again twice, we planned to hang around a bit between landings. In my mind, …",
+      "publishedAt": "2026-12-22T07:55:14.000Z"
     }
   },
   "https://everydayshorts.wordpress.com/": {
@@ -11936,15 +11936,15 @@
     }
   },
   "https://renellsrealtalk.wordpress.com/": {
-    "lastPublished": "2026-12-21",
-    "lastChecked": "2026-12-21T09:37:13.242Z",
+    "lastPublished": "2026-12-22",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
     "status": "success",
     "feedUrl": "https://renellsrealtalk.wordpress.com/feed/",
     "latestArticle": {
-      "title": "BE CAREFUL ABOUT THE MASK-new episode",
-      "url": "https://renellsrealtalk.wordpress.com/2026/12/21/be-careful-about-the-mask-new-episode/",
-      "summary": "https://open.spotify.com/episode/6SW491s8mzKey3Sl3J6LPf?si=6bhiNbJyQT-bNlfUDYaU5Q&utm_source=copy-link https://www.iheart.com/podcast/269-renells-audio-digital-mess-105031381?cmp=ios_share&sc=ios_soc…",
-      "publishedAt": "2026-12-21T08:50:19.000Z"
+      "title": "THE DAY THAT’S NOT JESUS THE CHRIST BIRTHDAY ￼",
+      "url": "https://renellsrealtalk.wordpress.com/2026/12/22/the-day-thats-not-jesus-the-christ-birthday/",
+      "summary": "https://open.spotify.com/episode/3zCpUYhwcocXZFdonaXgqE?si=mMLJL478QiOxHScgYz1QqQ&utm_source=copy-link https://podcasts.apple.com/us/podcast/renells-audio-digital-message/id1466259106?i=1000460035338",
+      "publishedAt": "2026-12-22T08:08:57.000Z"
     }
   },
   "https://thefaithfulsteward.blog/": {
@@ -12224,8 +12224,8 @@
   },
   "https://livenowherenow.com/en": {
     "lastPublished": "2026-11-25",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://livenowherenow.com/?feed=rss2",
     "latestArticle": {
       "title": "メインで使うAIをChatGPTからClaude Codeに切り替えてみて",
@@ -12594,14 +12594,14 @@
   },
   "https://www.themovieboards.net/": {
     "lastPublished": "2026-12-22",
-    "lastChecked": "2026-12-22T04:44:31.871Z",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
     "status": "success",
     "feedUrl": "https://www.themovieboards.net/feed/",
     "latestArticle": {
-      "title": "Naoya “The Monster” Inoue and Bruce “Shu Shu” Carrington from the Tokyo Dome",
-      "url": "https://www.themovieboards.net/2026/12/22/naoya-the-monster-inoue-and-bruce-shu-shu-carrington-from-the-tokyo-dome/",
-      "summary": "JLE Cinema Group and TKO, in association with Ohashi Promotions, have announced that undefeated four-division world champion Naoya “The Monster” Inoue (33-0, 27 KOs) will challenge unbeaten Bruce “Sh…",
-      "publishedAt": "2026-12-22T03:57:24.000Z"
+      "title": "“Tara’s Song (Now It’s Christmas)” available on all major streaming platforms",
+      "url": "https://www.themovieboards.net/2026/12/22/taras-song-now-its-christmas-available-on-all-major-streaming-platforms/",
+      "summary": "Actress Courtney D’Angelo makes her music debut with “Tara’s Song (Now It’s Christmas),” an original song written for The Christmas Heartbeat, in which she portrays Tara. Released on December 18, the…",
+      "publishedAt": "2026-12-22T07:58:35.000Z"
     }
   },
   "https://esotericmeanderingshoutingintothevoid.blog/": {
@@ -12617,15 +12617,15 @@
     }
   },
   "https://shotinthehead.business.blog/": {
-    "lastPublished": "2026-12-21",
-    "lastChecked": "2026-12-21T08:44:38.263Z",
+    "lastPublished": "2026-12-22",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
     "status": "success",
     "feedUrl": "https://shotinthehead.business.blog/feed/",
     "latestArticle": {
-      "title": "Big life decisions",
-      "url": "https://shotinthehead.business.blog/2026/12/21/big-life-decisions/",
-      "summary": "How do you handle making big life decisions?",
-      "publishedAt": "2026-12-21T08:30:11.000Z"
+      "title": "This old trend",
+      "url": "https://shotinthehead.business.blog/2026/12/22/this-old-trend/",
+      "summary": "What’s an old trend or meme that you wish would return?",
+      "publishedAt": "2026-12-22T08:16:38.000Z"
     }
   },
   "https://iamstillborednotes.wordpress.com/": {
@@ -13186,8 +13186,8 @@
   },
   "https://netzhi.com/": {
     "lastPublished": "2026-12-04",
-    "lastChecked": "2026-12-22T07:44:36.143Z",
-    "status": "unavailable",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "success",
     "feedUrl": "https://netzhi.com/feed/",
     "latestArticle": {
       "title": "AI 写的 Python 导出 CSV 多空行，先查 newline",
@@ -13502,14 +13502,14 @@
   },
   "https://marichulambino.com/": {
     "lastPublished": "2026-12-22",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
     "status": "success",
     "feedUrl": "https://marichulambino.com/feed/",
     "latestArticle": {
-      "title": "old trend “at the moment”. atm 1:46pm @GCashofficial undergoing maintenance, says the GCash app (for how long?) . Good news @PNBph app and other apps have been back to real-time via Instapay since last week a few days after the PNB post here",
-      "url": "https://marichulambino.com/2026/12/22/old-trend-at-the-moment-atm-146pm-gcashofficial-undergoing-maintenance-says-the-gcash-app-for-how-long-good-news-pnbph-app-and-other-apps-have-been-back-to-real-time-via-instapay-since-l/",
-      "summary": "Answer to WordPress Prompt: old trend “at the moment”. atm 1:46pm @GCashofficial undergoing maintenance, says the GCash app (for how long?) . Good news @PNBph app and other apps have been back to rea…",
-      "publishedAt": "2026-12-22T05:55:32.000Z"
+      "title": "It’s back! meme. atm 3:55pm @GCashofficial GCash app is back!",
+      "url": "https://marichulambino.com/2026/12/22/its-back-meme-atm-355pm-gcashofficial-gcash-app-is-back/",
+      "summary": "Answer to WordPress Prompt: It’s back! meme. atm 3:55pm @Gcashofficial GCash app is back!",
+      "publishedAt": "2026-12-22T08:09:09.000Z"
     }
   },
   "https://narcissisms.com/": {
@@ -13780,14 +13780,14 @@
   },
   "https://novoplyn.com.ua/": {
     "lastPublished": "2026-12-22",
-    "lastChecked": "2026-12-22T07:44:36.143Z",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
     "status": "success",
     "feedUrl": "https://novoplyn.com.ua/feed/",
     "latestArticle": {
-      "title": "Кіберпроєкти для України на €32 млн залучив Талліннський механізм за 2026 рік",
-      "url": "https://novoplyn.com.ua/novyny/kiberproiekty-dlia-ukrainy-na-%e2%82%ac32-mln-zaluchyv-tallinnskyi-mekhanizm-za-2026-rik/",
-      "summary": "Талліннському механізму три роки: 15 країн-учасниць, понад €32 млн на кіберпроєкти для України у 2026 році та 190 компаній на платформі.",
-      "publishedAt": "2026-12-22T06:55:12.000Z"
+      "title": "Інженер-консультант за 0,3% кошторису: питання громади з будовою на 50 млн",
+      "url": "https://novoplyn.com.ua/novyny/inzhener-konsultant-za-0-3-koshtorysu-pytannia-hromady-z-budovoiu-na-50-mln/",
+      "summary": "Громада з будовою понад 50 мільйонів запитала на вебінарі про інженера-консультанта: у кошторисі на нього закладено 0,3%.",
+      "publishedAt": "2026-12-22T08:15:09.000Z"
     }
   },
   "https://chinaopc.com/en": {
@@ -14476,14 +14476,14 @@
   },
   "https://creepycatalog.com/": {
     "lastPublished": "2026-12-22",
-    "lastChecked": "2026-12-22T07:44:36.143Z",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
     "status": "success",
     "feedUrl": "https://creepycatalog.com/feed/",
     "latestArticle": {
-      "title": "One ‘Alien’ Scene Won Over 2 Skeptical Producers",
-      "url": "https://creepycatalog.com/one-alien-scene-won-over-2-skeptical-producers/",
-      "summary": "In the four-part podcast Inside Alien, the story of the chestburster begins in an emergency room. Screenwriter Dan O’Bannon is there with the chronic stomach pain that inspired the scene in Ridley Sc…",
-      "publishedAt": "2026-12-22T07:45:18.000Z"
+      "title": "Taika Waititi’s ‘Dungeon Crawler Carl’ Movie and Peacock’s Series Will Share a Voice Audiobook Fans Know",
+      "url": "https://creepycatalog.com/taika-waititis-dungeon-crawler-carl-movie-and-peacocks-series-will-share-a-voice-audiobook-fans-know/",
+      "summary": "Taika Waititi will direct and produce a big-screen adaptation of Dungeon Crawler Carl for Universal Pictures, connecting to a previously announced Peacock series. One thing audiobook fans will recogn…",
+      "publishedAt": "2026-12-22T07:56:25.000Z"
     }
   },
   "https://markhstevens.wordpress.com/": {
@@ -14642,15 +14642,15 @@
     }
   },
   "https://historyofconsettsteelworks.wordpress.com/": {
-    "lastPublished": "2026-12-21",
-    "lastChecked": "2026-12-21T07:44:44.459Z",
+    "lastPublished": "2026-12-22",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
     "status": "success",
     "feedUrl": "https://historyofconsettsteelworks.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Advent Calendar 2026: Day 21",
-      "url": "https://historyofconsettsteelworks.wordpress.com/2026/12/21/advent-calendar-2026-day-21/",
-      "summary": "Christmas 1958: A Look Back at Christmas in Consett Image colourised and added to by AI Advent Calendar 2026: Day 21 Christmas 1958: A Look Back at Christmas in Consett Today, 21 December, we open Do…",
-      "publishedAt": "2026-12-21T07:26:01.000Z"
+      "title": "Advent Calendar 2026-Day 22 – Christmas Dinners Through the Years: A Feast of Food, Family and Traditions",
+      "url": "https://historyofconsettsteelworks.wordpress.com/2026/12/22/advent-calendar-2026-day-22-christmas-dinners-through-the-years-a-feast-of-food-family-and-traditions/",
+      "summary": "Image colourised and added to by AI Advent Calendar 2026 Day 22 Christmas Dinners Through the Years: A Feast of Food, Family and Traditions From medieval banquets and Victorian goose to wartime Chris…",
+      "publishedAt": "2026-12-22T08:07:32.000Z"
     }
   },
   "https://thepinkyupdate.wordpress.com/": {
@@ -16043,8 +16043,8 @@
   },
   "https://public-libraries.com/": {
     "lastPublished": "2026-12-05",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://public-libraries.com/feed/",
     "latestArticle": {
       "title": "Library Wi-Fi: Is It Free, Is It Safe, and Can You Use It After Hours?",
@@ -16061,8 +16061,8 @@
   },
   "https://placestoplay.co.uk/": {
     "lastPublished": "2026-12-21",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://placestoplay.co.uk/feed/",
     "latestArticle": {
       "title": "Keeping Kids Active Through the Winter",
@@ -16127,8 +16127,8 @@
   },
   "https://radio-biz.eu/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-21T19:44:36.328Z",
-    "status": "unknown",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://radio-biz.eu/map-assets/favicon.svg"
   },
   "https://sampledexe.com/lab/turing/": {
@@ -16337,8 +16337,8 @@
   },
   "https://www.thefrugalgamer.net/": {
     "lastPublished": "2026-12-08",
-    "lastChecked": "2026-12-22T00:44:48.307Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://www.thefrugalgamer.net/rss.xml",
     "latestArticle": {
       "title": "New page about mending",
@@ -16372,8 +16372,8 @@
     "feedUrl": null
   },
   "https://personalsit.es/": {
-    "lastPublished": "2026-12-21",
-    "lastChecked": "2026-12-21T01:44:35.837Z",
+    "lastPublished": "2026-12-22",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
     "status": "success",
     "feedUrl": "https://personalsit.es/feed/all.xml"
   },
@@ -16451,8 +16451,8 @@
   },
   "https://gifcities.org/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-22T01:44:32.622Z",
-    "status": "unknown",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://gifcities.org/index.xml"
   },
   "http://www.retroarchive.org/": {
@@ -16583,8 +16583,8 @@
   },
   "https://mervi.art/": {
     "lastPublished": "2026-09-07",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://mervi.art/feed",
     "latestArticle": {
       "title": "Do not despair",
@@ -17210,15 +17210,15 @@
   },
   "https://www.appplain.com/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "unknown",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://www.appplain.com/xmlrpc.php?rsd"
   },
   "https://love.you/": {
     "lastPublished": null,
-    "lastChecked": "2026-11-11T09:44:47.089Z",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
     "status": "unknown",
-    "feedUrl": "https://love.you/static/heart.svg?v=1793686623"
+    "feedUrl": "https://love.you/static/heart.svg?v=1797920223"
   },
   "https://timemywords.com/": {
     "lastPublished": null,
@@ -17395,8 +17395,8 @@
   },
   "https://omaralshal.com/": {
     "lastPublished": "2026-12-19",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://omaralshal.com/feed/",
     "latestArticle": {
       "title": "Omar Alshal Academy and AISTLabs Launch Free Arabic AI Workshops",
@@ -17473,8 +17473,8 @@
   },
   "https://ziemie-odzyskane.pl/": {
     "lastPublished": "2026-10-04",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://ziemie-odzyskane.pl/feed/",
     "latestArticle": {
       "title": "Hello world!",
@@ -17545,8 +17545,8 @@
   },
   "https://zatrzymajhazard.pl/": {
     "lastPublished": "2026-09-07",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://zatrzymajhazard.pl/feed/",
     "latestArticle": {
       "title": "Długi hazardzisty: co zrobić w pierwszych 48 godzinach i jak chronić rodzinę",
@@ -17741,8 +17741,8 @@
   },
   "https://yourworknook.com/tools/desk-chair-fit": {
     "lastPublished": "2026-12-19",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://yourworknook.com/feed/",
     "latestArticle": {
       "title": "6 Best Executive Standing Desks for Home Offices",
@@ -17783,14 +17783,14 @@
   },
   "https://zminota.com.ua/": {
     "lastPublished": "2026-12-22",
-    "lastChecked": "2026-12-22T07:44:36.143Z",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
     "status": "success",
     "feedUrl": "https://zminota.com.ua/feed/",
     "latestArticle": {
-      "title": "Хімічна безпека: Мінекономіки та робоча група узгодили план змін на 2027 рік",
-      "url": "https://zminota.com.ua/zminy/khimichna-bezpeka-minekonomiky-ta-robocha-hrupa-uzghodyly-plan-zmin-na-2027-rik/",
-      "summary": "Мінекономіки з бізнесом і експертами напрацювало пропозиції щодо реєстрації хімічних речовин і маркування продукції, план змін узгоджено на 2027 рік.",
-      "publishedAt": "2026-12-22T06:50:13.000Z"
+      "title": "Номінування на USF Awards 2026 триває до 17 січня 2027 року",
+      "url": "https://zminota.com.ua/zminy/nominuvannia-na-usf-awards-2026-tryvaie-do-17-sichnia-2027-roku/",
+      "summary": "Український фонд стартапів приймає номінації на USF Awards 2026 до 17 січня 2027 року; є 7 номінацій і правила допуску.",
+      "publishedAt": "2026-12-22T08:40:17.000Z"
     }
   },
   "https://favicon.now/": {
@@ -17819,8 +17819,8 @@
   },
   "https://hanyarturai.com/": {
     "lastPublished": null,
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "unknown",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://hanyarturai.com/feed/"
   },
   "https://openvary.com/": {
@@ -18063,8 +18063,8 @@
   },
   "https://namegenhub.com/generator/monogram-name-generator/": {
     "lastPublished": "2026-11-05",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://namegenhub.com/feed/",
     "latestArticle": {
       "title": "36 Nerdy Dog Names Inspired by Books, Games, and Movies to Match Your Dog and Everyday Life",
@@ -18075,8 +18075,8 @@
   },
   "https://mollynails.com/": {
     "lastPublished": "2026-12-04",
-    "lastChecked": "2026-12-22T06:44:32.195Z",
-    "status": "success",
+    "lastChecked": "2026-12-22T08:44:50.499Z",
+    "status": "unavailable",
     "feedUrl": "https://mollynails.com/feed/",
     "latestArticle": {
       "title": "How to Choose the Best Mineral Sunscreen for Your Skin",

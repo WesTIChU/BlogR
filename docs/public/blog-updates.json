@@ -2077,7 +2077,7 @@
     }
   },
   "https://bytetrek.me/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2025-11-11",
     "feedUrl": "https://bytetrek.me/feed.xml",
     "latestArticle": {
@@ -2429,9 +2429,9 @@
     }
   },
   "https://chrislt.nz/": {
-    "status": "success",
+    "status": "unknown",
     "lastPublished": "2026-12-14",
-    "feedUrl": "https://chrislt.nz/feed/",
+    "feedUrl": "https://chrislt.nz/myhost-verify?r=%2findex%2exml%3f",
     "latestArticle": {
       "title": "Moving to a private newsletter on 3 January",
       "url": "https://chrislt.nz/private-newsletter/",
@@ -3816,7 +3816,7 @@
     "status": "unavailable"
   },
   "https://ejesim.com/blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://ejesim.com/index.xml"
   },
   "https://eklausmeier.goip.de/": {
@@ -6306,10 +6306,10 @@
     "lastPublished": "2026-12-24",
     "feedUrl": "https://kittandditakeonlife.wordpress.com/feed/",
     "latestArticle": {
-      "title": "December 23, 2026 … my eyes closed…",
-      "url": "https://kittandditakeonlife.wordpress.com/2026/12/23/december-23-2026-my-eyes-closed/",
-      "summary": "Hubby and I were watching the end to a baking competition show and right as they were about to say who won, I fell asleep for a minute. I haven’t done that in forever. Sure, I fall asleep for a few m…",
-      "publishedAt": "2026-12-24T03:45:03.000Z"
+      "title": "Yes and no…",
+      "url": "https://kittandditakeonlife.wordpress.com/2026/12/24/yes-and-no-2/",
+      "summary": "Do you believe people can truly change? Why or why not? Change is hard. Change is scary. Change has to be a want more than a necessity. This is one of the small instances where a want can be more imp…",
+      "publishedAt": "2026-12-24T10:54:35.000Z"
     }
   },
   "https://kmflett.blog/": {
@@ -7132,7 +7132,7 @@
     "feedUrl": "https://marichulambino.com/feed/",
     "latestArticle": {
       "title": "Yes, under the Christmas🎄 window 🎁. At the moment 10am: Merry Christmas, everyone!",
-      "url": "https://marichulambino.com/2026/12/24/yes-under-the-christmas%f0%9f%8e%84-window-%f0%9f%8e%81-at-the-moment-10am-merry-christmas-everyone/",
+      "url": "http://marichulambino.com/2026/12/24/yes-under-the-christmas%f0%9f%8e%84-window-%f0%9f%8e%81-at-the-moment-10am-merry-christmas-everyone/",
       "summary": "Do you believe people can truly change? Why or why not? View all responses Answer: Yes, under the Christmas 🎄 window 🎁 At the moment 10am: Merry Christmas, everyone!",
       "publishedAt": "2026-12-24T02:56:46.000Z"
     }
@@ -7873,13 +7873,13 @@
   },
   "https://mrbump.uk/": {
     "status": "success",
-    "lastPublished": "2026-12-23",
+    "lastPublished": "2026-12-24",
     "feedUrl": "https://mrbump.uk/feed/",
     "latestArticle": {
-      "title": "A Spoonful of Sugar",
-      "url": "https://mrbump.uk/2026/12/23/a-spoonful-of-sugar-281/",
-      "summary": "I know a lot of unemployment jokes… … but none of them work.",
-      "publishedAt": "2026-12-23T12:39:00.000Z"
+      "title": "Changing Times",
+      "url": "https://mrbump.uk/2026/12/24/changing-times/",
+      "summary": "Do you believe people can truly change? Why or why not? View all responses I had a total about-turn, in terms of my politics, how I saw the world, between the ages of about eighteen and my early twen…",
+      "publishedAt": "2026-12-24T10:46:18.000Z"
     }
   },
   "https://mrhelpio.com/": {
@@ -8267,7 +8267,7 @@
     }
   },
   "https://netzhi.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-04",
     "feedUrl": "https://netzhi.com/feed/",
     "latestArticle": {
@@ -9445,7 +9445,7 @@
     }
   },
   "https://pr3p.co.uk/pr3p-blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://pr3p.co.uk/index.xml"
   },
   "https://prashantlal19619.wordpress.com/": {
@@ -11375,7 +11375,7 @@
     }
   },
   "https://startprepping.co.uk/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://startprepping.co.uk/index.xml"
   },
   "https://steffordiii.wordpress.com/": {
@@ -13986,7 +13986,7 @@
     }
   },
   "https://www.architectural-review.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-18",
     "feedUrl": "https://www.architectural-review.com/feed",
     "latestArticle": {
@@ -14912,7 +14912,7 @@
   "https://www.neatorama.com/": {
     "status": "unknown",
     "lastPublished": "2026-10-25",
-    "feedUrl": "https://www.neatorama.com/feed/",
+    "feedUrl": "https://www.neatorama.com/atom.xml",
     "latestArticle": {
       "title": "The Other Pictures of Dorothea Lange's Migrant Mother",
       "url": "https://www.neatorama.com/2026/10/25/The-Other-Pictures-of-Dorothea-Langes-Migrant-Mother/",
@@ -15405,13 +15405,13 @@
   },
   "https://www.stuckinabook.com/": {
     "status": "success",
-    "lastPublished": "2026-12-23",
+    "lastPublished": "2026-12-24",
     "feedUrl": "https://www.stuckinabook.com/comments/feed/",
     "latestArticle": {
-      "title": "Comment on #156: Do We Like Christmas Books? and Longbourn vs Parson Austen’s Daughter by Jane Gordon-Cumming",
-      "url": "https://www.stuckinabook.com/156-do-we-like-christmas-books-and-longbourn-vs-parson-austens-daughter/#comment-174870",
-      "summary": "Very chuffed to get a mention in this esteemed company! Yes, obviously I'm for farce.",
-      "publishedAt": "2026-12-23T19:58:54.000Z"
+      "title": "Comment on #156: Do We Like Christmas Books? and Longbourn vs Parson Austen’s Daughter by Sarah",
+      "url": "https://www.stuckinabook.com/156-do-we-like-christmas-books-and-longbourn-vs-parson-austens-daughter/#comment-174875",
+      "summary": "Happy Christmas to you both! I've moved Small Things Like These to my 'hope to read over the Christmas period' pile; I did not realise it had that seasonal focus. I was not particularly drawn to eith…",
+      "publishedAt": "2026-12-24T10:49:47.000Z"
     }
   },
   "https://www.suppermariobroth.com/": {

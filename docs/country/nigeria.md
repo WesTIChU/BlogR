@@ -1,13 +1,13 @@
 ---
 title: Nigeria Blogs
-description: 5 blogs listed in Nigeria.
+description: 6 blogs listed in Nigeria.
 ---
 
 <script setup>
 import CountryDirectoryHeader from '../.vitepress/components/CountryDirectoryHeader.vue'
 </script>
 
-<CountryDirectoryHeader flag="🇳🇬" name="Nigeria" :count="5" />
+<CountryDirectoryHeader flag="🇳🇬" name="Nigeria" :count="6" />
 
 ## Arts & Entertainment
 
@@ -38,3 +38,4 @@ import CountryDirectoryHeader from '../.vitepress/components/CountryDirectoryHea
 ### Christianity
 
 * <span class="blog-entry"><BlogHealthLink name="Pause to Ponder" url="https://pausetwoponder.wordpress.com/" reliable-clicks="0" /> - Jide Amoo’s Christian writing from Lagos, offering original reflections on Scripture, character, relationships, faith and everyday life.</span><span class="blog-last-updated" data-blog-details data-blog-url="https://pausetwoponder.wordpress.com/" data-blog-name="Pause to Ponder"><span class="blog-metadata-icon-group"><span data-blog-feed-slot><a class="blog-feed-link" href="https://pausetwoponder.wordpress.com/feed/" target="_blank" rel="noopener noreferrer" title="RSS feed for Pause to Ponder" aria-label="RSS feed for Pause to Ponder"><svg class="blog-metadata-visual blog-feed-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"></path><path d="M4 4a16 16 0 0 1 16 16"></path><path d="M4 10a10 10 0 0 1 10 10"></path></svg></a></span><span class="blog-metadata-icon blog-health-dot-container"><span class="blog-health-dot" style="background-color:#94A3B8;" title="Health status: Unknown or stale. Last checked: not available." aria-label="Health status: Unknown or stale. Last checked: not available." role="img"></span></span></span><span class="blog-metadata-separator" aria-hidden="true">·</span><a class="blog-country" href="/country/nigeria" aria-label="Based in Nigeria"><span class="blog-country-flag" aria-hidden="true">🇳🇬</span> Nigeria</a><span class="blog-metadata-separator" data-blog-update-separator aria-hidden="true" hidden>·</span><span data-blog-update-slot></span><span class="blog-metadata-separator" data-blog-added-separator aria-hidden="true" hidden>·</span><span class="blog-added-date">Added&nbsp;4 December 2026</span><span class="blog-health-sr-only">Unknown or stale</span></span>
+* <span class="blog-entry"><BlogHealthLink name="theamenministries5" url="https://theamenministries0.wordpress.com/" reliable-clicks="0" /> - A personal Christian ministry blog sharing reflections on faith, Scripture, church life and the work of an evangelical community.</span><span class="blog-last-updated" data-blog-details data-blog-url="https://theamenministries0.wordpress.com/" data-blog-name="theamenministries5"><span class="blog-metadata-icon-group"><span data-blog-feed-slot></span><span class="blog-metadata-icon blog-health-dot-container"><span class="blog-health-dot" style="background-color:#94A3B8;" title="Health status: Unknown or stale. Last checked: not available." aria-label="Health status: Unknown or stale. Last checked: not available." role="img"></span></span></span><span class="blog-metadata-separator" aria-hidden="true">·</span><a class="blog-country" href="/country/nigeria" aria-label="Based in Nigeria"><span class="blog-country-flag" aria-hidden="true">🇳🇬</span> Nigeria</a><span class="blog-metadata-separator" data-blog-update-separator aria-hidden="true" hidden>·</span><span data-blog-update-slot></span><span class="blog-metadata-separator" data-blog-added-separator aria-hidden="true" hidden>·</span><span class="blog-added-date">Added&nbsp;21 December 2026</span><span class="blog-health-sr-only">Unknown or stale</span></span>

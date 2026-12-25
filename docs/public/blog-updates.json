@@ -260,13 +260,13 @@
   },
   "https://9to5linux.com/": {
     "status": "success",
-    "lastPublished": "2026-12-24",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://9to5linux.com/feed",
     "latestArticle": {
-      "title": "qBittorrent 5.3.2 Open-Source BitTorrent Client Brings Various Bug Fixes",
-      "url": "https://9to5linux.com/qbittorrent-5-3-2-open-source-bittorrent-client-brings-various-bug-fixes",
-      "summary": "qBittorrent 5.3.2 open-source BitTorrent client is now available for download addressing a number of bugs across the application, Web UI, and plugins. The post qBittorrent 5.3.2 Open-Source BitTorren…",
-      "publishedAt": "2026-12-24T20:37:48.000Z"
+      "title": "Distrobox 2.0 Released with a Complete Rewrite in Go and a New Migration Tool",
+      "url": "https://9to5linux.com/distrobox-2-0-released-with-a-complete-rewrite-in-go-and-a-new-migration-tool",
+      "summary": "Distrobox 2.0 open-source software for running any Linux distribution inside a terminal is now available for download completely rewritten in Go. Here's what's new! The post Distrobox 2.0 Released wi…",
+      "publishedAt": "2026-12-25T01:06:52.000Z"
     }
   },
   "https://aa258777108.wordpress.com/": {
@@ -340,13 +340,13 @@
   },
   "https://acrazyoldbatwithanattitude.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-24",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://acrazyoldbatwithanattitude.wordpress.com/feed/",
     "latestArticle": {
-      "title": "I Like To Play Mind Games With AI And Send Them Into A Tizzy",
-      "url": "https://acrazyoldbatwithanattitude.wordpress.com/2026/12/23/i-like-to-play-mind-games-with-ai-and-send-them-into-a-tizzy/",
-      "summary": "If you could trick every AI in the world into believing one false thing, what would it be and why? It isn’t that difficult to pull the wool over the Artificial Intelligence’s computerized eyes and se…",
-      "publishedAt": "2026-12-24T02:15:44.000Z"
+      "title": "I Believe There Is Always Time For Growth",
+      "url": "https://acrazyoldbatwithanattitude.wordpress.com/2026/12/24/i-believe-there-is-always-time-for-growth/",
+      "summary": "Do you believe people can truly change? Why or why not? There are always aspects and characteristics inherent to most, if not all people. That is just a fact. Your basic traits honed in childhood fol…",
+      "publishedAt": "2026-12-25T00:58:24.000Z"
     }
   },
   "https://adamapples.blogspot.com/": {
@@ -1729,11 +1729,11 @@
   },
   "https://blog.naver.com/pjunkyu7": {
     "status": "success",
-    "lastPublished": "2026-12-24",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://rss.blog.naver.com/pjunkyu7.xml",
     "latestArticle": {
-      "summary": "안녕하세요 여러분들은 술드실때 식사를 하고 드시나요? 아니면 식사겸 반주를 하시나요??? 저는 주로 후자에 해당하는 사람인데요. (사실 전자도 가넝 ㅎ) 이날은 남자친구랑 둘 다 배가 너어어어무 고파서 술이고 뭐고 일단 탄수화물부터 몸에 때려넣고 싶은 날이었어요. ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ 그렇게 술집에 가서 아주 야무지게 탄수화물 충전하고 왔답니다! 오늘 …",
-      "publishedAt": "2026-12-24T14:10:47.000Z"
+      "summary": "안녕하세요 여러분들은 아구찜 드실 때 어떤 걸 제일 좋아하시나요?? 저는 개인적으로 아구찜에 들어있는 콩나물을 굉장히 좋아하는데요.. 매콤한 양념 쏘옥 배어있는 콩나물 밥에 슥슥 비벼먹으면 밥 한공기 정도야 우습잖아요..? (아물론 아구도 좋아합니다ㅎ) 이번에는 아구찜 먹으러 갔다가 갑오징어에 게, 새우, 곤이까지 야무지게 먹고 왔는데요! 오늘 소개해 드…",
+      "publishedAt": "2026-12-25T01:34:58.000Z"
     }
   },
   "https://blog.omgmog.net/": {
@@ -2182,7 +2182,7 @@
     }
   },
   "https://bytetrek.me/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2025-11-11",
     "feedUrl": "https://bytetrek.me/feed.xml",
     "latestArticle": {
@@ -2372,7 +2372,7 @@
     "latestArticle": {
       "title": "Christmas 2026: Downsized but Still Hanging In",
       "url": "https://catsworking.wordpress.com/2026/12/20/christmas-2026-downsized-but-still-hanging-in/",
-      "summary": "We downsized the tree this Christmas, but the cat decorations are still every bit as merry and bright. … Continue reading →",
+      "summary": "We downsized the tree this Christmas, but the cat decorations are still every bit as merry and bright.",
       "publishedAt": "2026-12-20T19:34:51.000Z"
     }
   },
@@ -2533,9 +2533,9 @@
     }
   },
   "https://chrislt.nz/": {
-    "status": "unknown",
+    "status": "success",
     "lastPublished": "2026-12-14",
-    "feedUrl": "https://chrislt.nz/myhost-verify?r=%2findex%2exml%3f",
+    "feedUrl": "https://chrislt.nz/feed/",
     "latestArticle": {
       "title": "Moving to a private newsletter on 3 January",
       "url": "https://chrislt.nz/private-newsletter/",
@@ -2869,12 +2869,13 @@
   },
   "https://cookwithkathy.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-24",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://cookwithkathy.wordpress.com/feed/",
     "latestArticle": {
-      "title": "2027 New Year Sweets",
-      "url": "https://cookwithkathy.wordpress.com/2026/12/24/2027-new-year-sweets/",
-      "publishedAt": "2026-12-24T23:35:17.000Z"
+      "title": "Chart: Air Fryer Becomes Fourth Most-Used Kitchen Appliance in the U.S.",
+      "url": "https://cookwithkathy.wordpress.com/2026/12/24/chart-air-fryer-becomes-fourth-most-used-kitchen-appliance-in-the-u-s/",
+      "summary": "Enlarge image . . . . . Source: Statista",
+      "publishedAt": "2026-12-25T00:59:35.000Z"
     }
   },
   "https://corningnyhistory.com/": {
@@ -3097,10 +3098,10 @@
     "lastPublished": "2026-12-25",
     "feedUrl": "https://cryptonews.mobile/feed.xml",
     "latestArticle": {
-      "title": "DTCC tokenization list passes 100 securities, up from 34 at launch",
-      "url": "https://cryptonews.mobile/news/dtcc-tokenization-list-passes-100-securities",
-      "summary": "DTCC said on December 24, 2026, that more than 100 securities are eligible for its tokenization service, roughly triple the 34 at the October 28 launch, without disclosing how many tokens firms have …",
-      "publishedAt": "2026-12-25T00:40:02.000Z"
+      "title": "UK crypto users face December 31 CARF tax declaration deadline",
+      "url": "https://cryptonews.mobile/news/uk-crypto-carf-tax-declaration-deadline",
+      "summary": "UK providers have until December 31, 2026, to collect CARF tax-residency declarations from pre-existing crypto customers. Missing forms could delay trades or withdrawals, with penalties up to £300.",
+      "publishedAt": "2026-12-25T01:40:02.000Z"
     }
   },
   "https://css-tricks.com/": {
@@ -3502,13 +3503,12 @@
   },
   "https://diamondgeezer.blogspot.com/": {
     "status": "success",
-    "lastPublished": "2026-12-24",
+    "lastPublished": "2026-12-25",
     "feedUrl": "http://feeds.feedburner.com/blogspot/HcFb",
     "latestArticle": {
-      "title": "Bob Currie Close",
-      "url": "http://diamondgeezer.blogspot.com/2026/12/bob-currie-close.html",
-      "summary": "You see a lot of this these days. Full names in street names. I'm sure this wasn't always the way. This is Bob Currie Close in South Harrow, a terrace of six brick townhouses crammed onto a brownfiel…",
-      "publishedAt": "2026-12-24T08:00:00.000Z"
+      "title": "Skippy Christmas",
+      "url": "http://diamondgeezer.blogspot.com/2026/12/skippy-christmas.html",
+      "publishedAt": "2026-12-25T00:25:00.000Z"
     }
   },
   "https://diary-of-an-antihero.netlify.app/": {
@@ -3803,13 +3803,13 @@
   },
   "https://drwho.virtadpt.net/": {
     "status": "success",
-    "lastPublished": "2026-11-18",
+    "lastPublished": "2026-12-24",
     "feedUrl": "https://drwho.virtadpt.net/rss/feed.xml",
     "latestArticle": {
-      "title": "Meandering vaguely toward stability.",
-      "url": "https://drwho.virtadpt.net/archive/2026-11-18/meandering-vaguely-toward-stability/",
-      "summary": "As I write this, I'm about two weeks out from starting my new job as a senior security engineer for a company in the Bay Area which means that as you read this it's been about a month and a half. I a…",
-      "publishedAt": "2026-11-18T08:00:00.000Z"
+      "title": "Well, it was 2026.",
+      "url": "https://drwho.virtadpt.net/archive/2026-12-24/well-it-was-2026/",
+      "summary": "First, before I forget again I wrote a thing which might be of interest to some folks out there because it's relevant to a certain television series coming in January of 2027.ev. Spoilers abound for …",
+      "publishedAt": "2026-12-24T08:00:00.000Z"
     }
   },
   "https://dtoceanplus.eu/": {
@@ -4568,13 +4568,13 @@
   },
   "https://galacticjourney.org/": {
     "status": "success",
-    "lastPublished": "2026-12-23",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://galacticjourney.org/comments/feed/",
     "latestArticle": {
-      "title": "Comment on The Pretty State of Manhood [December 22, 1971] by GalacticJourney",
-      "url": "https://galacticjourney.org/the-pretty-state-of-manhood-december-22-1971/#comment-279735",
-      "summary": "In reply to Anthony Murfet . It truly is! Thank you for dropping by.",
-      "publishedAt": "2026-12-23T04:37:16.000Z"
+      "title": "Comment on [December 24, 1971]  A New Crop of Stars (Galactic Stars: 1971) by TPS",
+      "url": "https://galacticjourney.org/december-24-1971-a-new-crop-of-stars-galactic-stars-1971/#comment-279748",
+      "summary": "Please forgive the typo in my first comment.",
+      "publishedAt": "2026-12-25T01:10:49.000Z"
     }
   },
   "https://gallistead.com/": {
@@ -5657,7 +5657,7 @@
     "latestArticle": {
       "title": "Feeling All of Life",
       "url": "https://incommonlight.com/2026/12/24/feeling-and-knowing-life/",
-      "summary": "Why is it that when the music in our car is blasting, and we do not hear ourselves harmonizing to the song, we still know that we are harmonizing to the song? In a “correct” or “aligned” way — we kno…",
+      "summary": "Why is it that when the music in our car is blasting, and we do not hear ourselves harmonizing to the song, we still know that we are harmonizing to the song? We know that we hit the harmony, even if…",
       "publishedAt": "2026-12-24T22:20:35.000Z"
     }
   },
@@ -6127,13 +6127,13 @@
   },
   "https://jindgi4.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-24",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://jindgi4.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Yes, i believe…",
-      "url": "https://jindgi4.wordpress.com/2026/12/24/yes-i-believe-3/",
-      "summary": "Do you believe people can truly change? Why or why not? Merry Christmas to all of you, dear readers and my sweet friends.​ Yes, a person can truly change—if they themselves want to change. ​If someon…",
-      "publishedAt": "2026-12-24T02:58:26.000Z"
+      "title": "Making words felt in hearts",
+      "url": "https://jindgi4.wordpress.com/2026/12/25/making-words-felt-in-hearts/",
+      "summary": "What’s a weird or unexpected talent you have? Good morning, friends. Warmest wishes to you on Christmas. 😊🎄 May this day and this year be filled with joy, and may your life keep overflowing with love…",
+      "publishedAt": "2026-12-25T01:18:10.000Z"
     }
   },
   "https://jingxuan-fuye.pages.dev/tools/sidehustle-check": {
@@ -6149,13 +6149,13 @@
   },
   "https://jixifox.me/": {
     "status": "success",
-    "lastPublished": "2026-12-24",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://jixifox.me/feed/",
     "latestArticle": {
-      "title": "If you could trick every AI in the world into believing one false thing, what would it be and why?",
-      "url": "https://jixifox.me/2026/12/23/if-you-could-trick-every-ai-in-the-world-into-believing-one-false-thing-what-would-it-be-and-why/?utm_source=rss&utm_medium=rss&utm_campaign=if-you-could-trick-every-ai-in-the-world-into-believing-one-false-thing-what-would-it-be-and-why",
-      "summary": "If you could trick every AI in the world into believing one false thing, what would it be and why? Hmmm that’s a such a dangerous premise. I can’t really come up with anything solid for this. I can’t…",
-      "publishedAt": "2026-12-24T04:48:29.000Z"
+      "title": "are your feelings a casualty?",
+      "url": "https://jixifox.me/2026/12/24/are-your-feelings-a-casualty/?utm_source=rss&utm_medium=rss&utm_campaign=are-your-feelings-a-casualty",
+      "summary": "are your feelings a casualty? a short poem by jixi fox about fighting for someone who won't fight for you and the scars we call lessons. The post are your feelings a casualty? first appeared on JixiF…",
+      "publishedAt": "2026-12-25T01:30:00.000Z"
     }
   },
   "https://jlopes.eu/": {
@@ -6197,13 +6197,13 @@
   },
   "https://john3265.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-19",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://john3265.wordpress.com/feed/",
     "latestArticle": {
-      "title": "A New Kid Coming Down the Pike",
-      "url": "https://john3265.wordpress.com/2026/12/19/a-new-kid-coming-down-the-pike/",
-      "summary": "Coming Down the Pike. There’s always something coming down the pike. It’s usually to do with Trump, Putin or those ‘mad’ mullahs in Iran. Or a disease like Covid or that blood loss disease from that …",
-      "publishedAt": "2026-12-19T23:26:21.000Z"
+      "title": "One from the Xmas Panda",
+      "url": "https://john3265.wordpress.com/2026/12/25/one-from-the-xmas-panda/",
+      "summary": "Woke up feeling dizzy that vertigo again had a shot of last night’s GSM to steady me —- if you can’t be naughty on Xmas Day ……. the a shot of Maccona Hazelnut to gee me up & now I’m on the starting b…",
+      "publishedAt": "2026-12-25T01:03:04.000Z"
     }
   },
   "https://johnclare.blogspot.com/": {
@@ -6359,13 +6359,13 @@
   },
   "https://joyinordinary.blog/": {
     "status": "success",
-    "lastPublished": "2026-12-24",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://joyinordinary.blog/feed/",
     "latestArticle": {
-      "title": "Amuck..amuck amuck amuck",
-      "url": "https://joyinordinary.blog/2026/12/23/amuck-amuck-amuck-amuck/",
-      "summary": "If you could trick every AI in the world into believing one false thing, what would it be and why? If anyone can tell me what movie the title is from, we should be friends. I would try to give it a r…",
-      "publishedAt": "2026-12-24T01:58:49.000Z"
+      "title": "Changing",
+      "url": "https://joyinordinary.blog/2026/12/24/changing/",
+      "summary": "Do you believe people can truly change? Why or why not? People change all the time…if they want to be better than they were the previous day. I know I’m changing my perspective, my values, my standar…",
+      "publishedAt": "2026-12-25T01:32:09.000Z"
     }
   },
   "https://jpopfactory.wordpress.com/": {
@@ -6848,13 +6848,13 @@
   },
   "https://laurasmiscmusings.blogspot.com/": {
     "status": "success",
-    "lastPublished": "2026-12-24",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://laurasmiscmusings.blogspot.com/feeds/posts/default",
     "latestArticle": {
-      "title": "Tonight's Movie: Desk Set (1957)",
-      "url": "https://laurasmiscmusings.blogspot.com/2026/12/tonights-movie-desk-set-1957.html",
-      "summary": "I'm on Christmas vacation, and the best way to start my time off was, of course, a movie. I chose the Christmas-inflected DESK SET (1957) to kick off my vacation viewing. DESK SET was on TV frequentl…",
-      "publishedAt": "2026-12-24T00:00:00.000Z"
+      "title": "Merry Christmas!",
+      "url": "https://laurasmiscmusings.blogspot.com/2026/12/merry-christmas.html",
+      "summary": "Best wishes to all for a very merry Christmas! Post",
+      "publishedAt": "2026-12-25T01:00:00.000Z"
     }
   },
   "https://lawakhigbe.com/": {
@@ -7565,13 +7565,13 @@
   },
   "https://markpastor.blog/": {
     "status": "success",
-    "lastPublished": "2026-12-24",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://markpastor.blog/feed/",
     "latestArticle": {
-      "title": "Daily Prompt",
-      "url": "https://markpastor.blog/2026/12/24/daily-prompt-3/",
-      "summary": "Wow – what a question! I needed to ponder this one, and discuss with others before attempting an answer. But after careful deliberation, I believe I have the absolute clear answer, and here it is…. I…",
-      "publishedAt": "2026-12-24T14:09:47.000Z"
+      "title": "Supermoon",
+      "url": "https://markpastor.blog/2026/12/24/supermoon/",
+      "summary": "Last night’s “Cold Moon” was the biggest supermoon of the year, and the closest full moon to Earth since January 2018. In December, when winter starts in the Northern Hemisphere, the Full Moon is cal…",
+      "publishedAt": "2026-12-25T01:24:00.000Z"
     }
   },
   "https://marksardella.net/": {
@@ -8078,13 +8078,13 @@
   },
   "https://mojobob.blogspot.com/": {
     "status": "success",
-    "lastPublished": "2026-12-24",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://mojobob.blogspot.com/feeds/posts/default",
     "latestArticle": {
-      "title": "Aviatik (Berg) D-1 (1:144)",
-      "url": "https://mojobob.blogspot.com/2026/12/aviatik-berg-d-1-1144.html",
-      "summary": "The Aviatik D-1, sometimes known as the \"Berg fighter\" because it was designed by Dipl. Ing. Julius von Berg, was a pretty decent fighter of the 1917-18 period. It had some teething problems that did…",
-      "publishedAt": "2026-12-24T06:50:09.889Z"
+      "title": "Merry Festive Ansaldo SVA-5",
+      "url": "https://mojobob.blogspot.com/2026/12/merry-festive-ansaldo-sva-5.html",
+      "summary": "It's Xmas Day here, and so I built this 1:144 scale Ansaldo SVA-5, an Italian aeroplane of WW1. Wikipedia: \" Originally conceived as a fighter , the SVA was found inadequate for that role. Its impres…",
+      "publishedAt": "2026-12-25T01:13:33.569Z"
     }
   },
   "https://mollynails.com/": {
@@ -8325,13 +8325,13 @@
   },
   "https://mrinalini5.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-23",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://mrinalini5.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Yes, I have changed. And first of all, “Merry Christmas”🎄 to everyone.🧑‍🎄 Gifts for all of you.",
-      "url": "https://mrinalini5.wordpress.com/2026/12/24/yes-i-changed-christmas-thank-you-subscribers/",
-      "summary": "Do you believe people can truly change? Why or why not? A big Yesss… I have changed. Hello, Namaste 🙏 And first of all, Merry Christmas to everyone.❤️🎄 I don’t have a grand theory—only my own quiet t…",
-      "publishedAt": "2026-12-23T19:55:04.000Z"
+      "title": "Yes! I remember-everything-unexpected-talent or something else?",
+      "url": "https://mrinalini5.wordpress.com/2026/12/25/i-remember-everything-unexpected-talent/",
+      "summary": "What’s a weird or unexpected talent you have? I remember everything. Hello Namaste! 🙏 A very festive morning to all of you. Yes! It sounds great on paper. People say, ‘I wish I remembered things like…",
+      "publishedAt": "2026-12-25T01:31:13.000Z"
     }
   },
   "https://msamba.blog/": {
@@ -9059,13 +9059,13 @@
   },
   "https://occupy25.com/": {
     "status": "success",
-    "lastPublished": "2026-12-23",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://occupy25.com/feed/",
     "latestArticle": {
-      "title": "The Christmas Suicide Myth: Holiday Blues Are Real, but the Statistics Tell a Different Story",
-      "url": "https://occupy25.com/2026/12/23/the-christmas-suicide-myth-holiday-blues/",
-      "summary": "Contrary to decades of popular belief, December typically records fewer daily suicide deaths than other months in the United States. The holiday blues remain real, but suicide prevention must be guid…",
-      "publishedAt": "2026-12-23T13:05:00.000Z"
+      "title": "Mexico: The Families Caught Between Two Nations",
+      "url": "https://occupy25.com/2026/12/24/mexico-the-families-caught-between-two-nations/",
+      "summary": "From Reagan to Trump's second administration, both Republican and Democratic presidents have enforced immigration policies that uprooted Mexican families. Occupy 2.5 examines decades of deportations,…",
+      "publishedAt": "2026-12-25T01:05:00.000Z"
     }
   },
   "https://ofcoffeethoughts.com/": {
@@ -9437,13 +9437,13 @@
   },
   "https://pausetwoponder.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-24",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://pausetwoponder.wordpress.com/feed/",
     "latestArticle": {
-      "title": "LOOKING FOR FOR A LONG CHRISTMAS?",
-      "url": "https://pausetwoponder.wordpress.com/2026/12/24/looking-for-for-a-long-christmas/",
-      "summary": "The Spirit of the Lord GOD is upon me; because the LORD … hath sent me to bind up the brokenhearted, to proclaim liberty to the captives, and the opening of the prison to them that are bound -Isa 61:…",
-      "publishedAt": "2026-12-24T02:57:14.000Z"
+      "title": "WHO DO YOU SAY JESUS IS?",
+      "url": "https://pausetwoponder.wordpress.com/2026/12/25/who-do-you-say-jesus-is/",
+      "summary": "“…when Jesus was praying … with his disciples nearby, he … asked, “Who do people think I am?” They answered, “Some are convinced you’re … perhaps one of the Jewish prophets …“But who do you believe t…",
+      "publishedAt": "2026-12-25T01:30:18.000Z"
     }
   },
   "https://paxton-road.blogspot.com/": {
@@ -9839,13 +9839,13 @@
   },
   "https://pohortai.com.ua/": {
     "status": "success",
-    "lastPublished": "2026-12-23",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://pohortai.com.ua/feed/",
     "latestArticle": {
-      "title": "Гриб із вуглекислого газу, ікра без ікри й гончар-чемпіон: сім запитань про найдивніше за тиждень",
-      "url": "https://pohortai.com.ua/statti/hryb-iz-vuhlekysloho-hazu-ikra-bez-ikry-y-honchar-chempion-sim-zapytan-pro-naidyvnishe-za-tyzhden/",
-      "summary": "Сім фактів із матеріалів «Погортаю» за останній тиждень: наука, книжки, кактус, ялинка, кухня, мед і глина. Після кожної відповіді є цитата й посилання на статтю.",
-      "publishedAt": "2026-12-23T20:15:45.000Z"
+      "title": "Нацвідбір на «Євробачення 2027»: melos восьмий у фіналі, пісні покажуть 21 січня",
+      "url": "https://pohortai.com.ua/statti/vosymoho-finalista-natsvidboru-obraly-holosuvannyam-u-diyi/",
+      "summary": "Гурт melos переміг в онлайн-голосуванні в «Дії» й став восьмим фіналістом нацвідбору на «Євробачення 2027».",
+      "publishedAt": "2026-12-25T00:50:03.000Z"
     }
   },
   "https://pointersandhooksyt.wordpress.com/": {
@@ -10709,13 +10709,13 @@
   },
   "https://robertjames1971.blog/": {
     "status": "success",
-    "lastPublished": "2026-12-24",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://robertjames1971.blog/feed/",
     "latestArticle": {
-      "title": "Better Today than Tomorrow",
-      "url": "https://robertjames1971.blog/2026/12/23/better-today-than-tomorrow/",
-      "summary": "It hit me at just about 4:30pm. First time in a long time. So much so that I didn’t recognize the telltale sympton when it started. I thought I was feeling weird because my blood sugar was low. I ate…",
-      "publishedAt": "2026-12-24T02:26:04.000Z"
+      "title": "A Holiday Swim",
+      "url": "https://robertjames1971.blog/2026/12/24/a-holiday-swim/",
+      "summary": "Its xmas eve. Are we all having a good night? I think I finished all of my xmas prep work today. I guess we’ll find out for sure tomorrow, but I think I am all set. We just got home from the annual x…",
+      "publishedAt": "2026-12-25T01:18:46.000Z"
     }
   },
   "https://robertsons.report/": {
@@ -11257,13 +11257,13 @@
   },
   "https://sedge808.com/": {
     "status": "success",
-    "lastPublished": "2026-12-22",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://sedge808.com/feed/",
     "latestArticle": {
-      "title": "17 years of Noir",
-      "url": "https://sedge808.com/2026/12/22/17-years-of-noir/",
-      "summary": "Thanks to all. Gavin",
-      "publishedAt": "2026-12-22T05:24:48.000Z"
+      "title": "Happy Christmas 2026",
+      "url": "https://sedge808.com/2026/12/25/happy-christmas-2026/",
+      "summary": "I don’t celebrate Christmas because I don’t have contact with my family, but I’m here to wish you a fantastic Christmas. G",
+      "publishedAt": "2026-12-25T01:36:05.000Z"
     }
   },
   "https://seirdy.one/": {
@@ -12418,13 +12418,13 @@
   },
   "https://tellyspotting.kera.org/": {
     "status": "success",
-    "lastPublished": "2026-12-20",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://tellyspotting.kera.org/feed/",
     "latestArticle": {
-      "title": "BBC told to vacate London as part of proposed new long-term universal funding model",
-      "url": "https://tellyspotting.kera.org/2026/12/20/bbc-told-to-vacate-london-as-part-of-proposed-new-long-term-universal-funding-model/",
-      "summary": "Even though the BBC has been headquartered in London for more than 100 years, the move out of London within the next 10 years is a part of the government’s new plan for the BBC which also includes a …",
-      "publishedAt": "2026-12-20T10:00:00.000Z"
+      "title": "‘Twas the Night Before Christmas — ‘Red Dwarf’-style",
+      "url": "https://tellyspotting.kera.org/2026/12/24/twas-the-night-before-christmas-red-dwarf-style-3/",
+      "summary": "Ran across a brilliant piece which combines one of my favorite series with one of my favorite times of the year. Searching half the night trying to find the appropriate person to attribute this to an…",
+      "publishedAt": "2026-12-25T00:56:28.000Z"
     }
   },
   "https://tenebraelux.site/": {
@@ -12723,13 +12723,13 @@
   },
   "https://thediaryofdad.com/": {
     "status": "success",
-    "lastPublished": "2026-12-22",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://thediaryofdad.com/feed/",
     "latestArticle": {
-      "title": "50 Funny Would You Rather Questions for Kids (Free Printable)",
-      "url": "https://thediaryofdad.com/would-you-rather-questions-for-kids/",
-      "summary": "50 silly, funny and gross would you rather questions for kids, with a free set of printable question cards for car journeys, family game nights and classrooms.",
-      "publishedAt": "2026-12-22T21:15:06.000Z"
+      "title": "Free Printable Transport Colouring Pages for Kids (12 Sheets)",
+      "url": "https://thediaryofdad.com/transport-colouring-pages/",
+      "summary": "Download 12 free printable transport colouring pages for kids, including cars, trains, buses, diggers and emergency vehicles. Individual A4 PDFs or a full pack.",
+      "publishedAt": "2026-12-25T01:02:25.000Z"
     }
   },
   "https://thedirtbagdao.com/": {
@@ -13084,13 +13084,13 @@
   },
   "https://thepoeticlift.com/": {
     "status": "success",
-    "lastPublished": "2026-12-24",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://thepoeticlift.com/feed/",
     "latestArticle": {
-      "title": "Merry Christmas",
-      "url": "https://thepoeticlift.com/2026/12/24/merry-christmas/",
-      "summary": "Author: Kamika Manning Merry Christmas! ❤️🎄 Today is a reminder to pause, reflect and give thanks. Grateful for the gift of life, the blessings we sometimes overlook, the lessons that have shaped us,…",
-      "publishedAt": "2026-12-24T20:41:38.000Z"
+      "title": "Warrior Cry",
+      "url": "https://thepoeticlift.com/2026/12/25/warrior-cry/",
+      "summary": "What’s a weird or unexpected talent you have? View all responses Author: Kamika Manning I can do the warrior cry! 😂 It usually comes out when I hear a really good tune or when my little one is on sta…",
+      "publishedAt": "2026-12-25T01:01:15.000Z"
     }
   },
   "https://theprepperjournal.com/": {
@@ -13497,7 +13497,7 @@
     }
   },
   "https://thoughts.uncountable.uk/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://thoughts.uncountable.uk/index.xml"
   },
   "https://thoughtsthroughprose.wordpress.com/": {
@@ -13580,13 +13580,13 @@
   },
   "https://tiramisu.bearblog.dev/blog/": {
     "status": "success",
-    "lastPublished": "2026-12-20",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://tiramisu.bearblog.dev/feed/",
     "latestArticle": {
-      "title": "from special it's not very far to Alone",
-      "url": "https://tiramisu.bearblog.dev/blind-date/",
-      "summary": "Oh dear, I've really fallen off the regular journaling train, haven't I? So much has happened. Let me try to catch up. Today is Saturday. I did nothing except putter around the apartment and play soc…",
-      "publishedAt": "2026-12-20T13:39:22.138Z"
+      "title": "the only living boy in new york",
+      "url": "https://tiramisu.bearblog.dev/xmas-eve-2026/",
+      "summary": "Two bombshells hit the group chat this week. The first was a clip from the evening news, security footage from a high-end boutique store. I clicked play and watched two women try on merchandise. Wait…",
+      "publishedAt": "2026-12-25T01:19:34.109Z"
     }
   },
   "https://titanschreyer.wordpress.com/": {
@@ -14966,13 +14966,13 @@
   },
   "https://www.dailycartoonist.com/": {
     "status": "success",
-    "lastPublished": "2026-12-24",
+    "lastPublished": "2026-12-25",
     "feedUrl": "http://feeds.feedburner.com/TheDailyCartoonist",
     "latestArticle": {
-      "title": "CSotD: On the Eve",
-      "url": "https://www.dailycartoonist.com/index.php/2026/12/24/csotd-on-the-eve-9/",
-      "summary": "I’ve just re-read Turgenev’s On the Eve for the first time in a couple of decades, not in Russian, though I love this poster from the 1959 Russian movie version. And it’s not about Christmas Eve but,…",
-      "publishedAt": "2026-12-24T12:30:38.000Z"
+      "title": "Bunny Matthews vs. David Duke",
+      "url": "https://www.dailycartoonist.com/index.php/2026/12/24/bunny-matthews-vs-david-duke/",
+      "summary": "Thomas Nast and Boss Tweed. Herblock and McCarthyism. Bunny Matthews and David Duke. Cartoon history is made out of such matches. From the authors introduction to Bunny Matthews: His Life, Art, and O…",
+      "publishedAt": "2026-12-25T00:20:36.000Z"
     }
   },
   "https://www.danflyingsolo.com/": {
@@ -15537,7 +15537,7 @@
     "status": "unavailable"
   },
   "https://www.madornomad.com/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://www.madornomad.com/index.xml"
   },
   "https://www.manton.org/": {
@@ -15758,13 +15758,13 @@
   },
   "https://www.oneletterwords.com/weblog/": {
     "status": "success",
-    "lastPublished": "2026-12-24",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://feeds.feedburner.com/oneletterwords/abecedarian",
     "latestArticle": {
       "title": "Restoring the Lost Sense",
-      "url": "https://www.oneletterwords.com/weblog/?id=118203",
+      "url": "https://www.oneletterwords.com/weblog/?id=118204",
       "summary": "Via UpNorthMemories.",
-      "publishedAt": "2026-12-24T00:00:00.000Z"
+      "publishedAt": "2026-12-25T00:00:00.000Z"
     }
   },
   "https://www.onstageblog.com/onscreenblog": {
@@ -16350,10 +16350,10 @@
     "lastPublished": "2026-12-24",
     "feedUrl": "https://www.themovieblog.com/feed/",
     "latestArticle": {
-      "title": "Star Wars Ahsoka Season 2 Introduces Deadly New Lightsaber Design",
-      "url": "https://www.themovieblog.com/2026/12/star-wars-ahsoka-season-2-introduces-deadly-new-lightsaber-design/",
-      "summary": "A new, lethal lightsaber design is coming to the Star Wars universe in the upcoming second season of the hit series Ahsoka. The post Star Wars Ahsoka Season 2 Introduces Deadly New Lightsaber Design …",
-      "publishedAt": "2026-12-24T16:33:44.000Z"
+      "title": "Tom Holland Reveals Spider-Man: Brand New Day Went Through 12 Edits",
+      "url": "https://www.themovieblog.com/2026/12/tom-holland-reveals-spider-man-brand-new-day-went-through-12-edits/",
+      "summary": "Tom Holland shares that Spider-Man: Brand New Day underwent over a dozen edits after a test screening process that the actor initially found frustrating. The post Tom Holland Reveals Spider-Man: Bran…",
+      "publishedAt": "2026-12-24T15:09:40.000Z"
     }
   },
   "https://www.themovieboards.net/": {
@@ -16587,13 +16587,13 @@
   },
   "https://www.worldofreel.com/": {
     "status": "success",
-    "lastPublished": "2026-12-24",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://www.worldofreel.com/blog?format=rss",
     "latestArticle": {
-      "title": "Christopher Nolan Says ‘Die Hard' Is a Christmas Movie. Of Course It Is.",
-      "url": "https://www.worldofreel.com/blog/2026/12/24/christopher-nolan-says-die-hard-is-a-christmas-movie-of-course-it-is",
-      "summary": "Nolan didn't hesitate, calling John McTiernan's 1988 action classic \"a terrific Christmas movie.\" It's the one he likes to revisit this time of year, alongside \"It's a Wonderful Life\" and, yes, \"Love…",
-      "publishedAt": "2026-12-24T21:08:11.000Z"
+      "title": "Brian De Palma's Reappraisal Is Real, Letterboxd Ratings Keep Surging",
+      "url": "https://www.worldofreel.com/blog/2026/12/24/brian-de-palmas-reappraisal-is-real-and-blow-out-is-no-longer-on-top",
+      "summary": "A chart tracking the average user ratings of 17 Brian De Palma films from 2016 to 2026 is going viral, and it only really goes one way: up. Fifteen of the 17 are rated higher now than they were a dec…",
+      "publishedAt": "2026-12-25T01:22:01.000Z"
     }
   },
   "https://www.yppchecker.com/": {
@@ -16703,13 +16703,13 @@
   },
   "https://yallcomesitaspell.com/": {
     "status": "success",
-    "lastPublished": "2026-12-24",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://yallcomesitaspell.com/feed/",
     "latestArticle": {
-      "title": "The North Pole Papers: An Inquiry into the Alleged Misclassification of Gnomish Labor",
-      "url": "https://yallcomesitaspell.com/2026/12/24/the-north-pole-papers-an-inquiry-into-the-alleged-misclassification-of-gnomish-labor/",
-      "summary": "Y’all come on up on the porch, we have things to talk about. There comes a time in every woman’s life when she must ask the difficult questions. Questions that challenge established institutions, thr…",
-      "publishedAt": "2026-12-24T17:00:00.000Z"
+      "title": "Why Does Santa Live at the North Pole?",
+      "url": "https://yallcomesitaspell.com/2026/12/24/why-does-santa-live-at-the-north-pole/",
+      "summary": "Hey, y’all! Welcome to the porch here at Sunstone Grove. It’s Christmas Eve, and we’re nearing the end of our journey through 31 Days of Holiday Lore and Tradition. We’ve wandered across continents, …",
+      "publishedAt": "2026-12-25T01:00:00.000Z"
     }
   },
   "https://yinyangyohackers.blogspot.com/": {
@@ -16859,13 +16859,13 @@
   },
   "https://zminota.com.ua/": {
     "status": "success",
-    "lastPublished": "2026-12-24",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://zminota.com.ua/feed/",
     "latestArticle": {
-      "title": "E-Wallet у Дії: цифрові документи за стандартами ЄС та хто може підключити",
-      "url": "https://zminota.com.ua/zminy/e-wallet-u-dii-tsyfrovi-dokumenty-za-standartamy-yes-ta-khto-mozhe-pidkliuchyty/",
-      "summary": "У застосунку Дія працює цифровий гаманець e-Wallet: хто може ним скористатися, які документи додати та які вимоги до смартфона.",
-      "publishedAt": "2026-12-24T19:55:09.000Z"
+      "title": "Рахунок арештували за борг: скільки можна витрачати у 2027 році і як отримати доступ",
+      "url": "https://zminota.com.ua/areshtovanyi-rakhunok-2027-skilky-mozhna-vytrachaty-yak-otrymaty-dostup/",
+      "summary": "З арештованого рахунку у 2027 році можна витрачати до 19 092 грн на місяць. Яку заяву подати виконавцю, що з пенсією та зарплатою і куди скаржитися.",
+      "publishedAt": "2026-12-25T01:47:06.000Z"
     }
   },
   "https://zomzam.com/": {

@@ -67,12 +67,11 @@
   "http://www.cherryandspoon.com/": {
     "status": "success",
     "lastPublished": "2026-12-23",
-    "feedUrl": "http://www.cherryandspoon.com/feeds/posts/default",
+    "feedUrl": "http://www.cherryandspoon.com/rss.xml",
     "latestArticle": {
       "title": "\"And Then There Were None\" at the Guthrie Theater",
-      "url": "http://www.cherryandspoon.com/2026/12/and-then-there-were-none-at-guthrie.html",
       "summary": "In a bit of counter-programming this holiday season, Guthrie Theater has opened a delicious production of Agatha Christie's most popular novel-turned-play, And Then There Were None . Even though we j…",
-      "publishedAt": "2026-12-23T23:41:31.707Z"
+      "publishedAt": "2026-12-23T23:41:31.000Z"
     }
   },
   "http://www.galactichunter.com/GH/": {
@@ -239,13 +238,13 @@
   },
   "https://70sscifiart.tumblr.com/": {
     "status": "success",
-    "lastPublished": "2026-12-24",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://70sscifiart.tumblr.com/rss",
     "latestArticle": {
-      "title": "Bruce Pennington&rsquo;s 1974 paperback cover to Flashing Swords, by Lin Carter",
-      "url": "https://70sscifiart.tumblr.com/post/836913107504906240",
-      "summary": "ALT Bruce Pennington’s 1974 paperback cover to Flashing Swords , by Lin Carter",
-      "publishedAt": "2026-12-24T20:02:15.000Z"
+      "title": "Santa in Peril!",
+      "url": "https://70sscifiart.tumblr.com/post/836993263880830976",
+      "summary": "thatsgoodweb : Santa in Peril! Les Edwards Christmas Cards, 2005-2020 Santa in Space, 2005 Christmas with Cthulhu, 2007 Santa Claws, 2010 Surf Santa, 2011 Tyrannosauraclaus, 2016 Santa’s Selfie, 2020…",
+      "publishedAt": "2026-12-25T17:16:18.000Z"
     }
   },
   "https://7deadlysinstest.com/": {
@@ -393,7 +392,7 @@
     }
   },
   "https://addtowantlist.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-24",
     "feedUrl": "https://addtowantlist.com/index.php/feed/",
     "latestArticle": {
@@ -469,7 +468,7 @@
     "feedUrl": "https://aiauraflex.com/ewl5/icon.9aee41797d.svg"
   },
   "https://aimarketingtested.com/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://aimarketingtested.com/favicon.svg"
   },
   "https://aisvggifgenerator.com/svg-to-png": {
@@ -477,7 +476,7 @@
     "feedUrl": "https://aisvggifgenerator.com/favicon.svg"
   },
   "https://aitoolspolice.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-25",
     "feedUrl": "https://aitoolspolice.com/feed.xml",
     "latestArticle": {
@@ -644,7 +643,7 @@
     }
   },
   "https://amadeuspaulussen.com/blog": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-01",
     "feedUrl": "https://amadeuspaulussen.com//blog.rss",
     "latestArticle": {
@@ -731,7 +730,7 @@
     }
   },
   "https://andrewdoran.uk/blog/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-23",
     "feedUrl": "https://andrewdoran.uk/blog/feed/",
     "latestArticle": {
@@ -878,7 +877,7 @@
     }
   },
   "https://apiratelifefor.me/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-09-05",
     "feedUrl": "https://apiratelifefor.me/feed/",
     "latestArticle": {
@@ -914,7 +913,7 @@
     }
   },
   "https://arduinoexpert.com/blog/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-16",
     "feedUrl": "https://arduinoexpert.com/feed/",
     "latestArticle": {
@@ -986,7 +985,7 @@
     }
   },
   "https://artquiltmaker.com/blog/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-25",
     "feedUrl": "https://artquiltmaker.com/blog/feed/",
     "latestArticle": {
@@ -1392,7 +1391,7 @@
     }
   },
   "https://bennevis.co.uk/blog/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-24",
     "feedUrl": "https://bennevis.co.uk/feed/",
     "latestArticle": {
@@ -1662,7 +1661,7 @@
     }
   },
   "https://blog.firestartoys.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-10-27",
     "feedUrl": "https://blog.firestartoys.com/feed/",
     "latestArticle": {
@@ -1972,7 +1971,7 @@
     }
   },
   "https://brendandawes.com/blog": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-13",
     "feedUrl": "http://brendandawes.com/blog/feed",
     "latestArticle": {
@@ -2182,7 +2181,7 @@
     }
   },
   "https://bytetrek.me/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2025-11-11",
     "feedUrl": "https://bytetrek.me/feed.xml",
     "latestArticle": {
@@ -2747,7 +2746,7 @@
     }
   },
   "https://colly.com/journal": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-24",
     "feedUrl": "https://colly.com/journal/feed/",
     "latestArticle": {
@@ -3105,7 +3104,7 @@
     }
   },
   "https://css-tricks.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-22",
     "feedUrl": "https://css-tricks.com/feed/",
     "latestArticle": {
@@ -3281,7 +3280,7 @@
     "status": "unavailable"
   },
   "https://davideaversa.it/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-01",
     "feedUrl": "https://davideaversa.it/index.xml",
     "latestArticle": {
@@ -3378,14 +3377,14 @@
     }
   },
   "https://debugpoint.com/": {
-    "status": "unavailable",
-    "lastPublished": "2026-12-23",
+    "status": "success",
+    "lastPublished": "2026-12-25",
     "feedUrl": "https://www.debugpoint.com/feed/",
     "latestArticle": {
-      "title": "Ultramarine Linux 45 Review: Transition to KDE Plasma",
-      "url": "https://www.debugpoint.com/ultramarine-linux-45-review/",
-      "summary": "Ultramarine Linux 45 “Cyberdyne” brings a bold shift to KDE Plasma 6.8 as its flagship desktop, introduces the new niri Shade, and drops Budgie. Ultramarine Linux 45, codenamed “Cyberdyne,” is now av…",
-      "publishedAt": "2026-12-23T16:10:14.000Z"
+      "title": "Distrobox 2.0 Released with a Complete Rewrite in Go and Better GPU Support",
+      "url": "https://www.debugpoint.com/distrobox-2-0/",
+      "summary": "Distrobox 2.0 is now available as a single Go binary, bringing better GPU integration, new subcommands, and smooth v1 compatibility. Distrobox 2.0 is now available. This is a solid update to the popu…",
+      "publishedAt": "2026-12-25T17:37:11.000Z"
     }
   },
   "https://deepcuts.blog/posts/": {
@@ -3587,7 +3586,7 @@
     }
   },
   "https://dinotoyblog.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-25",
     "feedUrl": "https://dinotoyblog.com/feed/",
     "latestArticle": {
@@ -3802,7 +3801,7 @@
     }
   },
   "https://drwho.virtadpt.net/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-24",
     "feedUrl": "https://drwho.virtadpt.net/rss/feed.xml",
     "latestArticle": {
@@ -4150,7 +4149,7 @@
     }
   },
   "https://expertvagabond.com/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://expertvagabond.com/"
   },
   "https://explorenewness.com/": {
@@ -4566,7 +4565,7 @@
     "status": "unavailable"
   },
   "https://galacticjourney.org/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-25",
     "feedUrl": "https://galacticjourney.org/comments/feed/",
     "latestArticle": {
@@ -4618,7 +4617,7 @@
     }
   },
   "https://gardenrant.com/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://gardenrant.com/index.xml"
   },
   "https://gardenstaterockhound.wordpress.com/": {
@@ -4719,7 +4718,7 @@
     "feedUrl": "https://gesturesynthonline.com/icon.svg?icon.215x5gi80xw4r.svg"
   },
   "https://gifcities.org/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://gifcities.org/index.xml"
   },
   "https://gigicatchesair.com/": {
@@ -4906,7 +4905,7 @@
     }
   },
   "https://greatawakeningreport.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-07",
     "feedUrl": "https://greatawakeningreport.com/comments/feed/",
     "latestArticle": {
@@ -5088,7 +5087,7 @@
     }
   },
   "https://gyaru.online/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-22",
     "feedUrl": "https://gyaru.online/feed/",
     "latestArticle": {
@@ -5186,7 +5185,7 @@
     }
   },
   "https://hanyarturai.com/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://hanyarturai.com/feed/"
   },
   "https://happyacres.blog/": {
@@ -5255,7 +5254,7 @@
     }
   },
   "https://heatherburns.tech/blog/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-19",
     "feedUrl": "https://heatherburns.tech/feed/",
     "latestArticle": {
@@ -5339,7 +5338,7 @@
     }
   },
   "https://hexedhearth.net/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-29",
     "feedUrl": "https://hexedhearth.net/feed/",
     "latestArticle": {
@@ -5427,7 +5426,7 @@
     }
   },
   "https://hometechhacker.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-23",
     "feedUrl": "https://hometechhacker.com/feed/",
     "latestArticle": {
@@ -5576,7 +5575,7 @@
     }
   },
   "https://iamafoodblog.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-25",
     "feedUrl": "https://iamafoodblog.com/feed/",
     "latestArticle": {
@@ -5864,7 +5863,7 @@
     "feedUrl": "https://it-tools.tech/index.xml"
   },
   "https://itabag.wiki/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-24",
     "feedUrl": "https://itabag.wiki/feed/",
     "latestArticle": {
@@ -6015,7 +6014,7 @@
     }
   },
   "https://jaysbrickblog.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-25",
     "feedUrl": "https://jaysbrickblog.com/feed/",
     "latestArticle": {
@@ -6048,7 +6047,7 @@
     }
   },
   "https://jeffmackinnon.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-10-01",
     "feedUrl": "https://jeffmackinnon.com/feeds/all.atom.xml",
     "latestArticle": {
@@ -6169,7 +6168,7 @@
     }
   },
   "https://jobinterviewat.com/overtime-calculator/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-25",
     "feedUrl": "https://jobinterviewat.com/feed/",
     "latestArticle": {
@@ -6180,7 +6179,7 @@
     }
   },
   "https://joegardener.com/blog/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://joegardener.com/index.xml"
   },
   "https://joelchrono.xyz/": {
@@ -6444,7 +6443,7 @@
     }
   },
   "https://justrojie.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-25",
     "feedUrl": "https://justrojie.com/feed/",
     "latestArticle": {
@@ -6466,7 +6465,7 @@
     }
   },
   "https://kaigulliksen.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-23",
     "feedUrl": "https://kaigulliksen.com/feed.xml"
   },
@@ -6485,7 +6484,7 @@
     }
   },
   "https://karlwilcox.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-20",
     "feedUrl": "https://karlwilcox.com/feed.xml",
     "latestArticle": {
@@ -6653,7 +6652,7 @@
     }
   },
   "https://kinogrid.com/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://kinogrid.com/assets/img/favicon.svg?v=1795819531"
   },
   "https://kittandditakeonlife.wordpress.com/": {
@@ -7171,7 +7170,7 @@
     "feedUrl": "https://livelaugh.blog/rss.xml"
   },
   "https://livenowherenow.com/en": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-25",
     "feedUrl": "https://livenowherenow.com/?feed=rss2",
     "latestArticle": {
@@ -7248,7 +7247,7 @@
     }
   },
   "https://londonreconnections.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-24",
     "feedUrl": "https://londonreconnections.com/rss/",
     "latestArticle": {
@@ -7339,7 +7338,7 @@
     }
   },
   "https://lowlightleaf.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-10-04",
     "feedUrl": "https://lowlightleaf.com/comments/feed/",
     "latestArticle": {
@@ -7785,7 +7784,7 @@
     }
   },
   "https://mervi.art/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-09-07",
     "feedUrl": "https://mervi.art/feed",
     "latestArticle": {
@@ -7796,7 +7795,7 @@
     }
   },
   "https://mervi.art/blog": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-09-07",
     "feedUrl": "https://mervi.art/feed.xml",
     "latestArticle": {
@@ -8088,7 +8087,7 @@
     }
   },
   "https://mollynails.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-04",
     "feedUrl": "https://mollynails.com/feed/",
     "latestArticle": {
@@ -8132,7 +8131,7 @@
     }
   },
   "https://moneypulsar.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-23",
     "feedUrl": "https://moneypulsar.com/feed/",
     "latestArticle": {
@@ -8143,7 +8142,7 @@
     }
   },
   "https://moneywithkatie.com/blog/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-10",
     "feedUrl": "https://moneywithkatie.com/feed/",
     "latestArticle": {
@@ -8255,7 +8254,7 @@
     }
   },
   "https://moviesoftheeighties.substack.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-25",
     "feedUrl": "https://moviesoftheeighties.substack.com/feed",
     "latestArticle": {
@@ -8276,7 +8275,7 @@
     }
   },
   "https://moxiemoshpit.com/blog/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-10-19",
     "feedUrl": "https://moxiemoshpit.com/feed/",
     "latestArticle": {
@@ -8313,7 +8312,7 @@
     }
   },
   "https://mrhelpio.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-25",
     "feedUrl": "https://mrhelpio.com/feed/",
     "latestArticle": {
@@ -8339,13 +8338,13 @@
     "lastPublished": "2026-12-25",
     "feedUrl": "https://msamba.blog/feed/",
     "latestArticle": {
-      "title": "Cirque du Soleil’s Bateau team during practice",
-      "url": "https://msamba.blog/2026/12/25/cirque-du-soleils-bateau-team-during-practice/",
-      "publishedAt": "2026-12-25T17:35:01.000Z"
+      "title": "Luca (@lucagalletti.bsky.social) | Street theater performers Le Parédolïa Duo",
+      "url": "https://msamba.blog/2026/12/25/luca-lucagalletti-bsky-social-street-theater-performers-le-paredolia-duo/",
+      "publishedAt": "2026-12-25T17:58:10.000Z"
     }
   },
   "https://mtlcityweblog.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-25",
     "feedUrl": "https://mtlcityweblog.com/feed/",
     "latestArticle": {
@@ -8541,7 +8540,7 @@
     }
   },
   "https://mysteryfile.com/blog/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-24",
     "feedUrl": "https://mysteryfile.com/blog/?feed=rss2",
     "latestArticle": {
@@ -8610,7 +8609,7 @@
     "status": "unavailable"
   },
   "https://namegenhub.com/generator/monogram-name-generator/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-05",
     "feedUrl": "https://namegenhub.com/feed/",
     "latestArticle": {
@@ -8788,10 +8787,10 @@
     "lastPublished": "2026-12-25",
     "feedUrl": "https://news.jamaica-homes.com/feed/",
     "latestArticle": {
-      "title": "Daily Design: The Neighbour Wall Homes",
-      "url": "https://news.jamaica-homes.com/2026/12/25/daily-design-the-neighbour-wall-homes/",
-      "summary": "Two independent compact Jamaican homes share a central wall while retaining separate entrances, private outdoor space and a distinct street presence.",
-      "publishedAt": "2026-12-25T17:00:00.000Z"
+      "title": "Daily Featured Design: Rain Barrel Pavilion, Water as a Measure of Home",
+      "url": "https://news.jamaica-homes.com/2026/12/25/daily-featured-design-rain-barrel-pavilion-jamaica/",
+      "summary": "An unbuilt Blue Mountains coffee-grove pavilion pairs terracotta and concrete with sheltered family dining and considered rainwater infrastructure.",
+      "publishedAt": "2026-12-25T18:00:00.000Z"
     }
   },
   "https://newyearplan.com/": {
@@ -9136,7 +9135,7 @@
     }
   },
   "https://omaralshal.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-22",
     "feedUrl": "https://omaralshal.com/feed/",
     "latestArticle": {
@@ -9285,7 +9284,7 @@
     "feedUrl": "https://overreacted.io/atom.xml"
   },
   "https://padhaimitra.in/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-13",
     "feedUrl": "https://padhaimitra.in/feed/",
     "latestArticle": {
@@ -9409,7 +9408,7 @@
     }
   },
   "https://paul.totterman.name/": {
-    "status": "unknown",
+    "status": "success",
     "lastPublished": "2026-10-12",
     "feedUrl": "https://paul.totterman.name/index.xml",
     "latestArticle": {
@@ -9765,7 +9764,7 @@
     "status": "unavailable"
   },
   "https://placestoplay.co.uk/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-25",
     "feedUrl": "https://placestoplay.co.uk/feed/",
     "latestArticle": {
@@ -9939,7 +9938,7 @@
     }
   },
   "https://preppersonly.co.uk/survival-blog": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-10-31",
     "feedUrl": "https://preppersonly.co.uk/feed",
     "latestArticle": {
@@ -10016,7 +10015,7 @@
     }
   },
   "https://public-libraries.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-05",
     "feedUrl": "https://public-libraries.com/feed/",
     "latestArticle": {
@@ -10132,7 +10131,7 @@
     }
   },
   "https://rachelsvintageretro.co.uk/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-10-30",
     "feedUrl": "https://rachelsvintageretro.co.uk/feed/",
     "latestArticle": {
@@ -10211,7 +10210,7 @@
     }
   },
   "https://rarehistoricalphotos.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-10-13",
     "feedUrl": "https://rarehistoricalphotos.com/comments/feed/",
     "latestArticle": {
@@ -10442,7 +10441,7 @@
     }
   },
   "https://repairmeyourself.com/appliance-age-calculator/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-25",
     "feedUrl": "https://repairmeyourself.com/feed/",
     "latestArticle": {
@@ -11523,7 +11522,7 @@
     }
   },
   "https://shouldibuythiscrap.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-23",
     "feedUrl": "https://shouldibuythiscrap.com/feed/",
     "latestArticle": {
@@ -11840,7 +11839,7 @@
     }
   },
   "https://somaryrose.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-28",
     "feedUrl": "https://somaryrose.com/feed/",
     "latestArticle": {
@@ -11928,7 +11927,7 @@
     }
   },
   "https://stamphacks.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-14",
     "feedUrl": "https://stamphacks.com/wp/?feed=rss2",
     "latestArticle": {
@@ -11983,7 +11982,7 @@
     }
   },
   "https://stephenbodio.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-25",
     "feedUrl": "https://stephenbodio.com/feed/",
     "latestArticle": {
@@ -12880,7 +12879,7 @@
     }
   },
   "https://thehighburylibrary.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2016-11-27",
     "feedUrl": "https://thehighburylibrary.com/feed/",
     "latestArticle": {
@@ -13095,7 +13094,7 @@
     }
   },
   "https://theprepperjournal.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-08-09",
     "feedUrl": "https://theprepperjournal.com/feed/",
     "latestArticle": {
@@ -13466,7 +13465,7 @@
     "status": "unavailable"
   },
   "https://thisisnthappiness.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-24",
     "feedUrl": "https://thisisnthappiness.com/rss",
     "latestArticle": {
@@ -13621,7 +13620,7 @@
     "status": "unavailable"
   },
   "https://tomsbiketrip.com/toms-bike-trip-continues-uk-edition/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-08-05",
     "feedUrl": "https://tomsbiketrip.com/feed/",
     "latestArticle": {
@@ -13702,7 +13701,7 @@
     }
   },
   "https://tracydurnell.com/mind-garden/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-20",
     "feedUrl": "https://tracydurnell.com/feed/",
     "latestArticle": {
@@ -13833,7 +13832,7 @@
     }
   },
   "https://trueadventureseeker.com/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://trueadventureseeker.com/index.xml"
   },
   "https://tssecretcorner.blogspot.com/": {
@@ -13883,7 +13882,7 @@
     "status": "unavailable"
   },
   "https://ukprepperhub.co.uk/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-25",
     "feedUrl": "https://ukprepperhub.co.uk/feed/",
     "latestArticle": {
@@ -14571,7 +14570,7 @@
     }
   },
   "https://www.adamynyrardd.cymru/en/blog-en/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2025-07-31",
     "feedUrl": "https://www.adamynyrardd.cymru/en/blog-en/feed/",
     "latestArticle": {
@@ -14683,7 +14682,7 @@
     "status": "unavailable"
   },
   "https://www.appplain.com/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://www.appplain.com/xmlrpc.php?rsd"
   },
   "https://www.appuntidizelda.it/": {
@@ -14698,7 +14697,7 @@
     }
   },
   "https://www.arcadeattack.co.uk/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-22",
     "feedUrl": "https://www.arcadeattack.co.uk/feed/",
     "latestArticle": {
@@ -14709,7 +14708,7 @@
     }
   },
   "https://www.architectural-review.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-18",
     "feedUrl": "https://www.architectural-review.com/feed",
     "latestArticle": {
@@ -15165,12 +15164,12 @@
   },
   "https://www.freecodecamp.org/news/": {
     "status": "success",
-    "lastPublished": "2026-12-23",
+    "lastPublished": "2026-12-24",
     "feedUrl": "https://www.freecodecamp.org/news/rss/",
     "latestArticle": {
-      "url": "https://www.freecodecamp.org/news/how-to-build-a-cheap-personal-vpn-on-aws-lightsail-or-ec2-with-wireguard/",
-      "summary": "Public Wi-Fi is convenient, but it can be a little risky, too. Hotels, airports, and cafés share the same problem: you don't know who's on the network or who runs it. A virtual private network (VPN) h",
-      "publishedAt": "2026-12-23T23:59:35.000Z"
+      "url": "https://www.freecodecamp.org/news/freecodecamp-s-top-open-source-contributors-of-2026/",
+      "summary": "2026 has been a super productive year for the global freeCodeCamp community. As we enter our 13th year as a community, we’re firing on all cylinders. We're getting more done than ever so we can help e",
+      "publishedAt": "2026-12-24T18:57:26.000Z"
     }
   },
   "https://www.fromjason.xyz/": {
@@ -15326,7 +15325,7 @@
     }
   },
   "https://www.ianvisits.co.uk/articles/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-24",
     "feedUrl": "https://www.ianvisits.co.uk/articles/feed/",
     "latestArticle": {
@@ -15372,7 +15371,7 @@
     }
   },
   "https://www.ispreview.co.uk/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-23",
     "feedUrl": "https://www.ispreview.co.uk/index.php/feed",
     "latestArticle": {
@@ -15463,7 +15462,7 @@
     }
   },
   "https://www.labrujulaverde.com/en/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-24",
     "feedUrl": "https://www.labrujulaverde.com/en/feed/",
     "latestArticle": {
@@ -15611,7 +15610,7 @@
     }
   },
   "https://www.mrsmummypenny.co.uk/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-23",
     "feedUrl": "https://www.mrsmummypenny.co.uk/feed/",
     "latestArticle": {
@@ -15635,7 +15634,7 @@
   "https://www.neatorama.com/": {
     "status": "unknown",
     "lastPublished": "2026-10-25",
-    "feedUrl": "https://www.neatorama.com/feed/",
+    "feedUrl": "https://www.neatorama.com/index.xml",
     "latestArticle": {
       "title": "The Other Pictures of Dorothea Lange's Migrant Mother",
       "url": "https://www.neatorama.com/2026/10/25/The-Other-Pictures-of-Dorothea-Langes-Migrant-Mother/",
@@ -15654,7 +15653,7 @@
     }
   },
   "https://www.neverendingfootsteps.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-01",
     "feedUrl": "https://www.neverendingfootsteps.com/feed/",
     "latestArticle": {
@@ -15705,7 +15704,7 @@
     }
   },
   "https://www.nomadicmatt.com/travel-blog/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-18",
     "feedUrl": "https://www.nomadicmatt.com/feed/",
     "latestArticle": {
@@ -15923,7 +15922,7 @@
     "status": "unavailable"
   },
   "https://www.retrogarden.co.uk/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2025-09-04",
     "feedUrl": "https://www.retrogarden.co.uk/feed/",
     "latestArticle": {
@@ -16017,10 +16016,10 @@
     "lastPublished": "2026-12-25",
     "feedUrl": "https://www.savingadvice.com/feed/",
     "latestArticle": {
-      "title": "Can Someone Inherit Your Money Without Ever Knowing You Left It to Them?",
-      "url": "https://www.savingadvice.com/articles/2026/12/25/10776621_can-someone-inherit-your-money-without-ever-knowing-you-left-it-to-them.html",
-      "summary": "Quick Read Someone can leave you money without ever telling you. Wills, life insurance policies, retirement accounts, and trusts can all name beneficiaries who have no idea they're included. Missing …",
-      "publishedAt": "2026-12-25T13:40:01.000Z"
+      "title": "What Happens When Someone Uses Your Name to Open a Utility Account?",
+      "url": "https://www.savingadvice.com/articles/2026/12/25/10776645_utility-account-identity-theft.html",
+      "summary": "You receive a collection notice for an electricity account at an address where you’ve never lived. The bill is in your name, and the company...",
+      "publishedAt": "2026-12-25T17:49:47.000Z"
     }
   },
   "https://www.scottishstoater.com/": {
@@ -16160,7 +16159,7 @@
     }
   },
   "https://www.tabletenniscoaching.com/blog": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-21",
     "feedUrl": "https://www.tabletenniscoaching.com/rss.xml",
     "latestArticle": {
@@ -16424,7 +16423,7 @@
     }
   },
   "https://www.timboucher.ca/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-22",
     "feedUrl": "https://www.timboucher.ca/feed/",
     "latestArticle": {
@@ -16528,7 +16527,7 @@
     }
   },
   "https://www.wansbroughs-cruise-blog.me.uk/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-25",
     "feedUrl": "https://www.wansbroughs-cruise-blog.me.uk/feed/",
     "latestArticle": {
@@ -16747,7 +16746,7 @@
     }
   },
   "https://yourworknook.com/tools/desk-chair-fit": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-19",
     "feedUrl": "https://yourworknook.com/feed/",
     "latestArticle": {
@@ -16802,7 +16801,7 @@
     }
   },
   "https://zatrzymajhazard.pl/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-09-07",
     "feedUrl": "https://zatrzymajhazard.pl/feed/",
     "latestArticle": {
@@ -16846,7 +16845,7 @@
     }
   },
   "https://ziemie-odzyskane.pl/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-10-04",
     "feedUrl": "https://ziemie-odzyskane.pl/feed/",
     "latestArticle": {

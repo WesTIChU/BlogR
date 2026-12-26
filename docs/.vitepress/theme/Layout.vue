@@ -5,6 +5,7 @@ import DefaultTheme from 'vitepress/theme'
 import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import Announcement from './components/Announcement.vue'
 import Sidebar from './components/SidebarCard.vue'
+import WebringWidget from './components/WebringWidget.vue'
 import { useSearchFromQuery } from './composables/searchFromQuery'
 
 useSearchFromQuery()
@@ -261,6 +262,9 @@ onUnmounted(() => {
     </template>
     <template #home-features-before>
       <p class="text-center text-lg text-text-2 mb-2"></p>
+    </template>
+    <template #home-features-after>
+      <WebringWidget />
     </template>
     <Content />
   </Layout>

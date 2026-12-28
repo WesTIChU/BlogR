@@ -83,6 +83,8 @@ We appreciate every suggestion, but duplicate submissions won't be considered.
 
 The resulting GitHub issue is public and contains only the information above. It will not include a contact email.
 
+If you have trouble with Cloudflare’s spam protection, please turn off your VPN or exit node and try again. If you are still unable to submit your website, please email your submission instead.
+
 <hr class="blogr-intro-divider" aria-hidden="true" />
 
 ## Submit via GitHub

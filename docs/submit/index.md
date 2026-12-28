@@ -9,11 +9,30 @@ description: Suggest an independent blog, website or online community for BlogR.
 
 ## 🛡️ Important: Please read before submitting
 
-Every website submitted to BlogR is **manually reviewed and moderated** before being added to the directory. **Submission does not guarantee inclusion.**
+Every website submitted to BlogR is manually reviewed and moderated before it can be added to the directory. Submission does not guarantee inclusion.
 
-**AI-assisted website design, coding and structure are absolutely welcome.** However, articles, stories and other main editorial content should be **original and human-written**, not filled with mass-produced AI-generated content.
+Due to the number of submissions we receive, please allow a few weeks for your website to be reviewed.
 
-We want to showcase **genuine voices, creativity and the independent web**.
+AI-assisted website design, coding and structure are welcome. However, articles, stories and other main editorial content should be original and human-written, not mass-produced by AI.
+
+Please do not waste your time submitting a website if you know that it is fully AI-generated, mass-produced or created mainly to attract search traffic, advertising revenue or commissions.
+
+I am currently taking a particularly strict approach to websites that appear to be AI-generated, mass-produced or lacking genuine human input. If a website looks like it has been created mainly by AI, it is likely to be rejected.
+
+BlogR is intended for genuine blogs, personal websites, creative projects, communities and independent web services. We generally do not accept websites that are primarily:
+
+- Affiliate links, referral schemes or sponsored promotions
+- Token sales, cryptocurrency promotions or investment schemes
+- Product sales or commercial lead-generation pages
+- Mass-produced AI tools or AI-generated content farms
+- Roblox code, Robux, game-pass or automatically generated gaming-guide sites
+- Thin websites made mainly to attract search traffic, advertising revenue or commissions
+
+Affiliate links or advertising may appear on a genuine website, but they must not be the site’s main purpose.
+
+Genuine personal gaming blogs, Roblox projects and AI-related websites may still be considered where they demonstrate original human writing, clear ownership, meaningful value and genuine independent involvement.
+
+We want to showcase real voices, creativity and the independent web. We are not looking for websites created mainly for passive income, promotion or automated traffic.
 
 </div>
 

@@ -1,13 +1,19 @@
 ---
 title: Portugal Blogs
-description: 3 blogs listed in Portugal.
+description: 4 blogs listed in Portugal.
 ---
 
 <script setup>
 import CountryDirectoryHeader from '../.vitepress/components/CountryDirectoryHeader.vue'
 </script>
 
-<CountryDirectoryHeader flag="🇵🇹" name="Portugal" :count="3" />
+<CountryDirectoryHeader flag="🇵🇹" name="Portugal" :count="4" />
+
+## Books & Writing
+
+### Literature
+
+* <span class="blog-entry"><BlogHealthLink name="The Thinking Silence" url="https://saradaencarnacao.substack.com/" /> - An independent literary publication by Sara da Encarnação featuring essays, philosophy, history, mythology, fiction, poetry and folklore.</span><span class="blog-last-updated" data-blog-details data-blog-url="https://saradaencarnacao.substack.com/" data-blog-name="The Thinking Silence"><span class="blog-metadata-icon-group"><span data-blog-feed-slot></span><span class="blog-metadata-icon blog-health-dot-container"><span class="blog-health-dot" style="background-color:#94A3B8;" title="Health status: Unknown or stale. Last checked: not available." aria-label="Health status: Unknown or stale. Last checked: not available." role="img"></span></span></span><span class="blog-metadata-separator" aria-hidden="true">·</span><a class="blog-country" href="/country/portugal" aria-label="Based in Portugal"><span class="blog-country-flag" aria-hidden="true">🇵🇹</span> Portugal</a><span class="blog-metadata-separator" data-blog-update-separator aria-hidden="true" hidden>·</span><span data-blog-update-slot></span><span class="blog-metadata-separator" data-blog-added-separator aria-hidden="true" hidden>·</span><span class="blog-added-date">Added&nbsp;28 December 2026</span><span class="blog-health-sr-only">Unknown or stale</span></span>
 
 ## Technology
 

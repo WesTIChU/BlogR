@@ -194,8 +194,3 @@ The badge is hosted by BlogR, so there's no need to download or upload the image
   }
 }
 </style>
-```
-
-**One implementation detail:** Because your page contains a fenced HTML example, ensure the outer Markdown code fence is longer than the inner one when copying the complete page.
-
-The notice will have a subtle amber background, an orange left border and the same compact layout as the rest of BlogR.

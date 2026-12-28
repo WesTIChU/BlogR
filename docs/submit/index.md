@@ -139,7 +139,7 @@ Copy the code below and paste it into your website wherever you'd like the badge
 ```html
 <a href="https://blogr.directory" target="_blank" rel="noopener noreferrer">
   <img
-    src="https://blogr.directory/share-blogr-image.png"
+    src="https://blogr.directory/images/share-blogr-image.png"
     alt="Listed on BlogR Directory"
     width="250"
     style="max-width: 100%; height: auto;"

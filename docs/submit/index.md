@@ -9,6 +9,8 @@ description: Suggest an independent blog, website or online community for BlogR.
 
 ## 🛡️ Important: Please read before submitting
 
+**Updated: 28 December 2026**
+
 Every website submitted to BlogR is manually reviewed and moderated before it can be added to the directory. Submission does not guarantee inclusion.
 
 Due to the number of submissions we receive, please allow a few weeks for your website to be reviewed.
@@ -17,7 +19,7 @@ AI-assisted website design, coding and structure are welcome. However, articles,
 
 Please do not waste your time submitting a website if you know that it is fully AI-generated, mass-produced or created mainly to attract search traffic, advertising revenue or commissions.
 
-I am currently taking a particularly strict approach to websites that appear to be AI-generated, mass-produced or lacking genuine human input. If a website looks like it has been created mainly by AI, it is likely to be rejected.
+Due to the increasing amount of low-quality, AI-generated rubbish being submitted, I am currently taking a particularly strict approach to websites that appear mass-produced, generic or lacking genuine human input. Websites with little original content, no clear human voice or no meaningful independent value are likely to be rejected.
 
 BlogR is intended for genuine blogs, personal websites, creative projects, communities and independent web services. We generally do not accept websites that are primarily:
 

@@ -1,13 +1,13 @@
 ---
 title: Canada Blogs
-description: 35 blogs listed in Canada.
+description: 36 blogs listed in Canada.
 ---
 
 <script setup>
 import CountryDirectoryHeader from '../.vitepress/components/CountryDirectoryHeader.vue'
 </script>
 
-<CountryDirectoryHeader flag="🇨🇦" name="Canada" :count="35" />
+<CountryDirectoryHeader flag="🇨🇦" name="Canada" :count="36" />
 
 ## Arts & Entertainment
 
@@ -104,6 +104,10 @@ import CountryDirectoryHeader from '../.vitepress/components/CountryDirectoryHea
 ### Christianity
 
 * <span class="blog-entry"><BlogHealthLink name="Faithful Advantage" url="https://faithfuladvantage.ca/" reliable-clicks="0" /> - Jade Weedmark’s Christian blog of biblical encouragement, devotionals, personal testimony and reflections on faith, family, chronic illness, resilience and hope.</span><span class="blog-last-updated" data-blog-details data-blog-url="https://faithfuladvantage.ca/" data-blog-name="Faithful Advantage"><span class="blog-metadata-icon-group"><span data-blog-feed-slot><a class="blog-feed-link" href="https://faithfuladvantage.ca/feed/" target="_blank" rel="noopener noreferrer" title="RSS feed for Faithful Advantage" aria-label="RSS feed for Faithful Advantage"><svg class="blog-metadata-visual blog-feed-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"></path><path d="M4 4a16 16 0 0 1 16 16"></path><path d="M4 10a10 10 0 0 1 10 10"></path></svg></a></span><span class="blog-metadata-icon blog-health-dot-container"><span class="blog-health-dot" style="background-color:#94A3B8;" title="Health status: Unknown or stale. Last checked: not available." aria-label="Health status: Unknown or stale. Last checked: not available." role="img"></span></span></span><span class="blog-metadata-separator" aria-hidden="true">·</span><a class="blog-country" href="/country/canada" aria-label="Based in Canada"><span class="blog-country-flag" aria-hidden="true">🇨🇦</span> Canada</a><span class="blog-metadata-separator" data-blog-update-separator aria-hidden="true" hidden>·</span><span data-blog-update-slot></span><span class="blog-metadata-separator" data-blog-added-separator aria-hidden="true" hidden>·</span><span class="blog-added-date">Added&nbsp;26 November 2026</span><span class="blog-health-sr-only">Unknown or stale</span></span>
+
+### Spirituality & Faith
+
+* <span class="blog-entry"><BlogHealthLink name="Suzette B’s Blog" url="https://suzetteb.home.blog/" /> - Suzette’s personal writing about spirituality, poetry, photography, daily prompts and the quiet details of life in Edmonton.</span><span class="blog-last-updated" data-blog-details data-blog-url="https://suzetteb.home.blog/" data-blog-name="Suzette B’s Blog"><span class="blog-metadata-icon-group"><span data-blog-feed-slot><a class="blog-feed-link" href="https://suzetteb.home.blog/feed/" target="_blank" rel="noopener noreferrer" title="RSS feed for Suzette B’s Blog" aria-label="RSS feed for Suzette B’s Blog"><svg class="blog-metadata-visual blog-feed-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"></path><path d="M4 4a16 16 0 0 1 16 16"></path><path d="M4 10a10 10 0 0 1 10 10"></path></svg></a></span><span class="blog-metadata-icon blog-health-dot-container"><span class="blog-health-dot" style="background-color:#94A3B8;" title="Health status: Unknown or stale. Last checked: not available." aria-label="Health status: Unknown or stale. Last checked: not available." role="img"></span></span></span><span class="blog-metadata-separator" aria-hidden="true">·</span><a class="blog-country" href="/country/canada" aria-label="Based in Canada"><span class="blog-country-flag" aria-hidden="true">🇨🇦</span> Canada</a><span class="blog-metadata-separator" data-blog-update-separator aria-hidden="true" hidden>·</span><span data-blog-update-slot></span><span class="blog-metadata-separator" data-blog-added-separator aria-hidden="true" hidden>·</span><span class="blog-added-date">Added&nbsp;29 December 2026</span><span class="blog-health-sr-only">Unknown or stale</span></span>
 
 ## Science & Nature
 

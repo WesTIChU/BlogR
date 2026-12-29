@@ -1,13 +1,13 @@
 ---
 title: Netherlands Blogs
-description: 4 blogs listed in Netherlands.
+description: 5 blogs listed in Netherlands.
 ---
 
 <script setup>
 import CountryDirectoryHeader from '../.vitepress/components/CountryDirectoryHeader.vue'
 </script>
 
-<CountryDirectoryHeader flag="🇳🇱" name="Netherlands" :count="4" />
+<CountryDirectoryHeader flag="🇳🇱" name="Netherlands" :count="5" />
 
 ## Books & Writing
 
@@ -22,6 +22,10 @@ import CountryDirectoryHeader from '../.vitepress/components/CountryDirectoryHea
 * <span class="blog-entry"><BlogHealthLink name="Dutch Genealogy" url="https://www.dutchgenealogy.nl/blog/" reliable-clicks="0" /> - Yvette Hoitink's genealogy blog featuring Dutch family history research, historical records, archives and advice for tracing Dutch ancestors.</span><span class="blog-last-updated" data-blog-details data-blog-url="https://www.dutchgenealogy.nl/blog/" data-blog-name="Dutch Genealogy"><span class="blog-metadata-icon-group"><span data-blog-feed-slot><a class="blog-feed-link" href="http://feeds.feedburner.com/DutchGenealogy" target="_blank" rel="noopener noreferrer" title="RSS feed for Dutch Genealogy" aria-label="RSS feed for Dutch Genealogy"><svg class="blog-metadata-visual blog-feed-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"></path><path d="M4 4a16 16 0 0 1 16 16"></path><path d="M4 10a10 10 0 0 1 10 10"></path></svg></a></span><span class="blog-metadata-icon blog-health-dot-container"><span class="blog-health-dot" style="background-color:#94A3B8;" title="Health status: Unknown or stale. Last checked: not available." aria-label="Health status: Unknown or stale. Last checked: not available." role="img"></span></span></span><span class="blog-metadata-separator" aria-hidden="true">·</span><a class="blog-country" href="/country/netherlands" aria-label="Based in Netherlands"><span class="blog-country-flag" aria-hidden="true">🇳🇱</span> Netherlands</a><span class="blog-metadata-separator" data-blog-update-separator aria-hidden="true" hidden>·</span><span data-blog-update-slot></span><span class="blog-metadata-separator" data-blog-added-separator aria-hidden="true" hidden>·</span><span class="blog-added-date">Added&nbsp;11 October 2026</span><span class="blog-health-sr-only">Unknown or stale</span></span>
 
 ## Technology
+
+### Internet & Web Technology
+
+* <span class="blog-entry"><BlogHealthLink name="Nizzlay" url="https://nizzlay.com/" /> - Niels Gouman’s personal site of opinionated writing about efficiency, technology, productivity, automation and the friction of everyday life in the Netherlands.</span><span class="blog-last-updated" data-blog-details data-blog-url="https://nizzlay.com/" data-blog-name="Nizzlay"><span class="blog-metadata-icon-group"><span data-blog-feed-slot><a class="blog-feed-link" href="https://nizzlay.com/atom.xml" target="_blank" rel="noopener noreferrer" title="RSS feed for Nizzlay" aria-label="RSS feed for Nizzlay"><svg class="blog-metadata-visual blog-feed-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"></path><path d="M4 4a16 16 0 0 1 16 16"></path><path d="M4 10a10 10 0 0 1 10 10"></path></svg></a></span><span class="blog-metadata-icon blog-health-dot-container"><span class="blog-health-dot" style="background-color:#94A3B8;" title="Health status: Unknown or stale. Last checked: not available." aria-label="Health status: Unknown or stale. Last checked: not available." role="img"></span></span></span><span class="blog-metadata-separator" aria-hidden="true">·</span><a class="blog-country" href="/country/netherlands" aria-label="Based in Netherlands"><span class="blog-country-flag" aria-hidden="true">🇳🇱</span> Netherlands</a><span class="blog-metadata-separator" data-blog-update-separator aria-hidden="true" hidden>·</span><span data-blog-update-slot></span><span class="blog-metadata-separator" data-blog-added-separator aria-hidden="true" hidden>·</span><span class="blog-added-date">Added&nbsp;29 December 2026</span><span class="blog-health-sr-only">Unknown or stale</span></span>
 
 ### Programming & Development
 

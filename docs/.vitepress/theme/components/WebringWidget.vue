@@ -5,7 +5,7 @@ const widget = ref<HTMLElement>()
 
 onMounted(() => {
   const script = document.createElement('script')
-  script.src = 'https://webring.beyond88.net/widget.js?style=delorean'
+  script.src = 'https://webring.beyond88.net/widget.js?style=timeTravel'
   script.dataset.beyond88PreviewOrigin = 'https://blogr.directory'
   widget.value?.appendChild(script)
 })

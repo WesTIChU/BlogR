@@ -1,24 +1,24 @@
 [
   {
     "url": "https://www.ispreview.co.uk/talk/",
-    "status": "online",
-    "checkedAt": "2026-12-30T07:36:58.262Z",
-    "httpStatus": 200,
+    "status": "warning",
+    "checkedAt": "2026-12-30T13:12:04.889Z",
+    "httpStatus": 403,
     "finalUrl": "https://www.ispreview.co.uk/talk/",
     "consecutiveFailures": 0
   },
   {
     "url": "https://forums.overclockers.co.uk/",
-    "status": "online",
-    "checkedAt": "2026-12-30T07:36:58.266Z",
-    "httpStatus": 200,
+    "status": "warning",
+    "checkedAt": "2026-12-30T13:12:04.894Z",
+    "httpStatus": 403,
     "finalUrl": "https://forums.overclockers.co.uk/",
     "consecutiveFailures": 0
   },
   {
     "url": "https://www.avforums.com/forums/",
     "status": "warning",
-    "checkedAt": "2026-12-30T07:36:58.266Z",
+    "checkedAt": "2026-12-30T13:12:04.894Z",
     "httpStatus": 403,
     "finalUrl": "https://www.avforums.com/forums/",
     "consecutiveFailures": 0
@@ -26,7 +26,7 @@
   {
     "url": "https://forums.moneysavingexpert.com/",
     "status": "warning",
-    "checkedAt": "2026-12-30T07:36:58.342Z",
+    "checkedAt": "2026-12-30T13:12:05.026Z",
     "httpStatus": 403,
     "finalUrl": "https://forums.moneysavingexpert.com/",
     "consecutiveFailures": 0
@@ -34,7 +34,7 @@
   {
     "url": "https://arstechnica.com/civis/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:36:58.445Z",
+    "checkedAt": "2026-12-30T13:12:05.143Z",
     "httpStatus": 200,
     "finalUrl": "https://arstechnica.com/civis/",
     "consecutiveFailures": 0
@@ -42,7 +42,7 @@
   {
     "url": "https://lobste.rs/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:36:58.568Z",
+    "checkedAt": "2026-12-30T13:12:05.147Z",
     "httpStatus": 200,
     "finalUrl": "https://lobste.rs/",
     "consecutiveFailures": 0
@@ -50,7 +50,7 @@
   {
     "url": "https://news.ycombinator.com/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:36:58.653Z",
+    "checkedAt": "2026-12-30T13:12:05.563Z",
     "httpStatus": 200,
     "finalUrl": "https://news.ycombinator.com/",
     "consecutiveFailures": 0
@@ -58,7 +58,7 @@
   {
     "url": "https://forum.level1techs.com/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:36:58.778Z",
+    "checkedAt": "2026-12-30T13:12:05.644Z",
     "httpStatus": 200,
     "finalUrl": "https://forum.level1techs.com/",
     "consecutiveFailures": 0
@@ -66,7 +66,7 @@
   {
     "url": "https://www.rllmukforum.com/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:36:58.786Z",
+    "checkedAt": "2026-12-30T13:12:05.903Z",
     "httpStatus": 200,
     "finalUrl": "https://www.rllmukforum.com/",
     "consecutiveFailures": 0
@@ -74,7 +74,7 @@
   {
     "url": "https://resetera.com/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:36:58.909Z",
+    "checkedAt": "2026-12-30T13:12:05.917Z",
     "httpStatus": 200,
     "finalUrl": "https://www.resetera.com/",
     "consecutiveFailures": 0
@@ -82,7 +82,7 @@
   {
     "url": "https://forums.somethingawful.com/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:36:59.019Z",
+    "checkedAt": "2026-12-30T13:12:06.215Z",
     "httpStatus": 200,
     "finalUrl": "https://forums.somethingawful.com/",
     "consecutiveFailures": 0
@@ -90,7 +90,7 @@
   {
     "url": "https://boards.straightdope.com/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:36:59.177Z",
+    "checkedAt": "2026-12-30T13:12:06.341Z",
     "httpStatus": 200,
     "finalUrl": "https://boards.straightdope.com/",
     "consecutiveFailures": 0
@@ -98,7 +98,7 @@
   {
     "url": "https://forum.mrmoneymustache.com/",
     "status": "warning",
-    "checkedAt": "2026-12-30T07:36:59.188Z",
+    "checkedAt": "2026-12-30T13:12:06.431Z",
     "httpStatus": 403,
     "finalUrl": "https://forum.mrmoneymustache.com/",
     "consecutiveFailures": 0
@@ -106,7 +106,7 @@
   {
     "url": "https://www.city-data.com/forum/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:36:59.285Z",
+    "checkedAt": "2026-12-30T13:12:06.506Z",
     "httpStatus": 200,
     "finalUrl": "https://www.city-data.com/forum/",
     "consecutiveFailures": 0
@@ -114,7 +114,7 @@
   {
     "url": "https://forum.indieweb.org/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:36:59.570Z",
+    "checkedAt": "2026-12-30T13:12:06.606Z",
     "httpStatus": 200,
     "finalUrl": "https://indieweb.org/",
     "consecutiveFailures": 0
@@ -122,7 +122,7 @@
   {
     "url": "https://discuss.privacyguides.net/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:36:59.587Z",
+    "checkedAt": "2026-12-30T13:12:06.838Z",
     "httpStatus": 200,
     "finalUrl": "https://discuss.privacyguides.net/",
     "consecutiveFailures": 0
@@ -130,7 +130,7 @@
   {
     "url": "https://community.nodebb.org/",
     "status": "warning",
-    "checkedAt": "2026-12-30T07:36:59.771Z",
+    "checkedAt": "2026-12-30T13:12:06.943Z",
     "httpStatus": 403,
     "finalUrl": "https://community.nodebb.org/",
     "consecutiveFailures": 0
@@ -138,7 +138,7 @@
   {
     "url": "https://www.ravelry.com/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:36:59.890Z",
+    "checkedAt": "2026-12-30T13:12:07.022Z",
     "httpStatus": 200,
     "finalUrl": "https://www.ravelry.com/account/login",
     "consecutiveFailures": 0
@@ -146,7 +146,7 @@
   {
     "url": "https://www.ultimate-guitar.com/forum/",
     "status": "warning",
-    "checkedAt": "2026-12-30T07:36:59.911Z",
+    "checkedAt": "2026-12-30T13:12:07.311Z",
     "httpStatus": 403,
     "finalUrl": "https://www.ultimate-guitar.com/forum/",
     "consecutiveFailures": 0
@@ -154,7 +154,7 @@
   {
     "url": "https://gearspace.com/board/",
     "status": "warning",
-    "checkedAt": "2026-12-30T07:36:59.961Z",
+    "checkedAt": "2026-12-30T13:12:07.446Z",
     "httpStatus": 403,
     "finalUrl": "https://gearspace.com/board/",
     "consecutiveFailures": 0
@@ -162,7 +162,7 @@
   {
     "url": "https://www.gaiaonline.com/forum/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:37:00.024Z",
+    "checkedAt": "2026-12-30T13:12:07.452Z",
     "httpStatus": 202,
     "finalUrl": "https://www.gaiaonline.com/forum/",
     "consecutiveFailures": 0
@@ -170,7 +170,7 @@
   {
     "url": "https://www.neogaf.com/",
     "status": "warning",
-    "checkedAt": "2026-12-30T07:37:00.073Z",
+    "checkedAt": "2026-12-30T13:12:07.556Z",
     "httpStatus": 403,
     "finalUrl": "https://www.neogaf.com/",
     "consecutiveFailures": 0
@@ -178,7 +178,7 @@
   {
     "url": "https://forum.freecodecamp.org/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:37:00.147Z",
+    "checkedAt": "2026-12-30T13:12:07.667Z",
     "httpStatus": 200,
     "finalUrl": "https://forum.freecodecamp.org/",
     "consecutiveFailures": 0
@@ -186,7 +186,7 @@
   {
     "url": "https://discuss.python.org/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:37:00.166Z",
+    "checkedAt": "2026-12-30T13:12:07.701Z",
     "httpStatus": 200,
     "finalUrl": "https://discuss.python.org/",
     "consecutiveFailures": 0
@@ -194,7 +194,7 @@
   {
     "url": "https://forum.arduino.cc/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:37:00.302Z",
+    "checkedAt": "2026-12-30T13:12:07.705Z",
     "httpStatus": 200,
     "finalUrl": "https://forum.arduino.cc/",
     "consecutiveFailures": 0
@@ -202,7 +202,7 @@
   {
     "url": "https://permies.com/forums",
     "status": "online",
-    "checkedAt": "2026-12-30T07:37:00.479Z",
+    "checkedAt": "2026-12-30T13:12:07.899Z",
     "httpStatus": 200,
     "finalUrl": "https://permies.com/forums",
     "consecutiveFailures": 0
@@ -210,7 +210,7 @@
   {
     "url": "https://www.birdforum.net/",
     "status": "warning",
-    "checkedAt": "2026-12-30T07:37:00.554Z",
+    "checkedAt": "2026-12-30T13:12:08.013Z",
     "httpStatus": 403,
     "finalUrl": "https://www.birdforum.net/",
     "consecutiveFailures": 0
@@ -218,7 +218,7 @@
   {
     "url": "https://kerrydalestreet.co.uk/celtic-football-club-discussion-forum-f5/",
     "status": "warning",
-    "checkedAt": "2026-12-30T07:37:00.656Z",
+    "checkedAt": "2026-12-30T13:12:08.124Z",
     "httpStatus": 403,
     "finalUrl": "https://kerrydalestreet.co.uk/celtic-football-club-discussion-forum-f5/",
     "consecutiveFailures": 0
@@ -226,7 +226,7 @@
   {
     "url": "https://www.talkceltic.net/forums/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:37:00.664Z",
+    "checkedAt": "2026-12-30T13:12:08.201Z",
     "httpStatus": 200,
     "finalUrl": "https://www.talkceltic.net/forums/",
     "consecutiveFailures": 0
@@ -234,7 +234,7 @@
   {
     "url": "https://celticnoise.com/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:37:00.724Z",
+    "checkedAt": "2026-12-30T13:12:08.260Z",
     "httpStatus": 200,
     "finalUrl": "https://celticnoise.com/",
     "consecutiveFailures": 0
@@ -242,7 +242,7 @@
   {
     "url": "https://forum.67hailhail.com/",
     "status": "warning",
-    "checkedAt": "2026-12-30T07:37:00.863Z",
+    "checkedAt": "2026-12-30T13:12:08.297Z",
     "httpStatus": 403,
     "finalUrl": "https://www.67hailhail.com/talkingpoints/",
     "consecutiveFailures": 0
@@ -250,7 +250,7 @@
   {
     "url": "https://celticfcbars.com/community/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:37:01.112Z",
+    "checkedAt": "2026-12-30T13:12:08.535Z",
     "httpStatus": 200,
     "finalUrl": "https://celticfcbars.com/community/",
     "consecutiveFailures": 0
@@ -258,7 +258,7 @@
   {
     "url": "https://www.followfollow.com/forum/forums/the-bear-pit/",
     "status": "warning",
-    "checkedAt": "2026-12-30T07:37:01.250Z",
+    "checkedAt": "2026-12-30T13:12:09.001Z",
     "httpStatus": 403,
     "finalUrl": "https://www.followfollow.com/forum/forums/the-bear-pit/",
     "consecutiveFailures": 0
@@ -266,7 +266,7 @@
   {
     "url": "https://rangersmedia.uk/",
     "status": "warning",
-    "checkedAt": "2026-12-30T07:37:01.421Z",
+    "checkedAt": "2026-12-30T13:12:09.068Z",
     "httpStatus": 403,
     "finalUrl": "https://rangersmedia.uk/",
     "consecutiveFailures": 0
@@ -274,7 +274,7 @@
   {
     "url": "https://theblueseaofibrox.boards.net/",
     "status": "warning",
-    "checkedAt": "2026-12-30T07:37:01.661Z",
+    "checkedAt": "2026-12-30T13:12:09.240Z",
     "httpStatus": null,
     "finalUrl": "https://theblueseaofibrox.boards.net/",
     "consecutiveFailures": 0
@@ -282,7 +282,7 @@
   {
     "url": "https://arsenal-mania.com/forum/",
     "status": "warning",
-    "checkedAt": "2026-12-30T07:37:01.913Z",
+    "checkedAt": "2026-12-30T13:12:09.495Z",
     "httpStatus": 403,
     "finalUrl": "https://arsenal-mania.com/forum/",
     "consecutiveFailures": 0
@@ -290,7 +290,7 @@
   {
     "url": "https://www.theshedend.com/",
     "status": "warning",
-    "checkedAt": "2026-12-30T07:37:02.062Z",
+    "checkedAt": "2026-12-30T13:12:09.671Z",
     "httpStatus": 403,
     "finalUrl": "https://www.theshedend.com/",
     "consecutiveFailures": 0
@@ -298,7 +298,7 @@
   {
     "url": "https://mymerrychristmas.com/forum/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:37:02.157Z",
+    "checkedAt": "2026-12-30T13:12:09.776Z",
     "httpStatus": 200,
     "finalUrl": "https://mymerrychristmas.com/forum/",
     "consecutiveFailures": 0
@@ -306,31 +306,31 @@
   {
     "url": "https://www.disboards.com/",
     "status": "warning",
-    "checkedAt": "2026-12-30T07:37:02.571Z",
+    "checkedAt": "2026-12-30T13:12:09.900Z",
     "httpStatus": 200,
-    "finalUrl": "https://www.disboards.com/.stile/challenge?rung=nojs&band=watch&return=%2F&sig=05eef339379114dcbcfd806b030685b4b2e574b3672e574491ca27b59da89fc2&aud=www.disboards.com&aid=1e5c422e4905dba9e215a70521f0153c",
+    "finalUrl": "https://www.disboards.com/.stile/challenge?rung=nojs&band=watch&return=%2F&sig=afb74a05d4d69c6c97d4ffdd96bcbc30e6fa6b55d4d1b598f7f995fa6f5c59d4&aud=www.disboards.com&aid=9f40c99a77b8f88630e299ba5fbee486",
     "consecutiveFailures": 0
   },
   {
     "url": "https://forums.wdwmagic.com/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:37:02.824Z",
+    "checkedAt": "2026-12-30T13:12:10.198Z",
     "httpStatus": 202,
     "finalUrl": "https://forums.wdwmagic.com/",
     "consecutiveFailures": 0
   },
   {
     "url": "https://www.snitchseeker.com/forum.php",
-    "status": "warning",
-    "checkedAt": "2026-12-30T07:37:02.907Z",
-    "httpStatus": null,
+    "status": "online",
+    "checkedAt": "2026-12-30T13:12:10.279Z",
+    "httpStatus": 200,
     "finalUrl": "https://www.snitchseeker.com/forum.php",
     "consecutiveFailures": 0
   },
   {
     "url": "https://www.28dayslater.co.uk/",
     "status": "warning",
-    "checkedAt": "2026-12-30T07:37:03.006Z",
+    "checkedAt": "2026-12-30T13:12:10.299Z",
     "httpStatus": 403,
     "finalUrl": "https://www.28dayslater.co.uk/",
     "consecutiveFailures": 0
@@ -338,7 +338,7 @@
   {
     "url": "https://www.derelictplaces.co.uk/",
     "status": "warning",
-    "checkedAt": "2026-12-30T07:37:03.100Z",
+    "checkedAt": "2026-12-30T13:12:10.395Z",
     "httpStatus": 403,
     "finalUrl": "https://www.derelictplaces.co.uk/",
     "consecutiveFailures": 0
@@ -346,7 +346,7 @@
   {
     "url": "https://collectorfreaks.com/",
     "status": "warning",
-    "checkedAt": "2026-12-30T07:37:03.175Z",
+    "checkedAt": "2026-12-30T13:12:10.494Z",
     "httpStatus": 403,
     "finalUrl": "https://collectorfreaks.com/",
     "consecutiveFailures": 0
@@ -354,7 +354,7 @@
   {
     "url": "https://avftt.co.uk/index.php?forums/avftt-forum.2/",
     "status": "warning",
-    "checkedAt": "2026-12-30T07:37:03.288Z",
+    "checkedAt": "2026-12-30T13:12:10.592Z",
     "httpStatus": 403,
     "finalUrl": "https://avftt.co.uk/index.php?forums/avftt-forum.2/",
     "consecutiveFailures": 0
@@ -362,7 +362,7 @@
   {
     "url": "https://mriya.ink/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:37:03.360Z",
+    "checkedAt": "2026-12-30T13:12:10.677Z",
     "httpStatus": 200,
     "finalUrl": "https://mriya.ink/",
     "consecutiveFailures": 0
@@ -370,7 +370,7 @@
   {
     "url": "https://www.uk-preppers.co.uk/forum/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:37:04.447Z",
+    "checkedAt": "2026-12-30T13:12:10.959Z",
     "httpStatus": 200,
     "finalUrl": "https://uk-preppers.co.uk/forum/",
     "consecutiveFailures": 0
@@ -378,7 +378,7 @@
   {
     "url": "https://valuemd.com/forums/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:37:06.430Z",
+    "checkedAt": "2026-12-30T13:12:11.820Z",
     "httpStatus": 200,
     "finalUrl": "https://valuemd.com/forums/",
     "consecutiveFailures": 0
@@ -386,7 +386,7 @@
   {
     "url": "https://inthemansion.com/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:37:06.960Z",
+    "checkedAt": "2026-12-30T13:12:13.081Z",
     "httpStatus": 200,
     "finalUrl": "https://inthemansion.com/",
     "consecutiveFailures": 0
@@ -394,7 +394,7 @@
   {
     "url": "https://badmintonsoldiers.club/th/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:37:07.593Z",
+    "checkedAt": "2026-12-30T13:12:13.099Z",
     "httpStatus": 200,
     "finalUrl": "https://badmintonsoldiers.club/th/",
     "consecutiveFailures": 0
@@ -402,7 +402,7 @@
   {
     "url": "https://novelstella.com/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:37:07.802Z",
+    "checkedAt": "2026-12-30T13:12:13.528Z",
     "httpStatus": 200,
     "finalUrl": "https://novelstella.com/",
     "consecutiveFailures": 0
@@ -410,7 +410,7 @@
   {
     "url": "https://affmashup.com/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:37:08.546Z",
+    "checkedAt": "2026-12-30T13:12:13.768Z",
     "httpStatus": 200,
     "finalUrl": "https://affmashup.com/",
     "consecutiveFailures": 0
@@ -418,7 +418,7 @@
   {
     "url": "https://qovottawa.wordpress.com/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:37:08.804Z",
+    "checkedAt": "2026-12-30T13:12:14.179Z",
     "httpStatus": 200,
     "finalUrl": "https://qovottawa.wordpress.com/",
     "consecutiveFailures": 0
@@ -426,7 +426,7 @@
   {
     "url": "https://youtoorecords.com/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:37:08.939Z",
+    "checkedAt": "2026-12-30T13:12:14.271Z",
     "httpStatus": 200,
     "finalUrl": "https://youtoorecords.com/",
     "consecutiveFailures": 0
@@ -434,7 +434,7 @@
   {
     "url": "https://lostsouls.talk/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:37:10.651Z",
+    "checkedAt": "2026-12-30T13:12:14.316Z",
     "httpStatus": 200,
     "finalUrl": "https://lostsouls.talk/",
     "consecutiveFailures": 0
@@ -442,7 +442,7 @@
   {
     "url": "https://forums.longhaircommunity.com/",
     "status": "warning",
-    "checkedAt": "2026-12-30T07:37:11.749Z",
+    "checkedAt": "2026-12-30T13:12:15.432Z",
     "httpStatus": 403,
     "finalUrl": "https://forums.longhaircommunity.com/",
     "consecutiveFailures": 0
@@ -450,7 +450,7 @@
   {
     "url": "https://retrogametalk.com/",
     "status": "online",
-    "checkedAt": "2026-12-30T07:37:11.832Z",
+    "checkedAt": "2026-12-30T13:12:15.525Z",
     "httpStatus": 200,
     "finalUrl": "https://retrogametalk.com/",
     "consecutiveFailures": 0

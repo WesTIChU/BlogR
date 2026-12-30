@@ -18,7 +18,7 @@ const groups = computed(() =>
   getRecentlyAddedGroups(
     [...blogs, ...websites, ...communities],
     currentTime.value
-  )
+  ).filter(({ key }) => key !== 'older-additions')
 )
 
 // VitePress's native outline scans the page when the Markdown content mounts.

@@ -266,6 +266,6 @@ test('Recently Added includes websites and communities while Recently Updated us
     join(DIST, 'recently-added.html'),
     'utf8'
   )
-  assert.match(recentlyAdded, /https:\/\/www\.thefrugalgamer\.net\/blog\//)
-  assert.match(recentlyAdded, /https:\/\/pettradecalc\.com\//)
+  assert.match(recentlyAdded, /https:\/\/sidetracked2017blog\.wordpress\.com\//)
+  assert.match(recentlyAdded, /https:\/\/www\.seconds\.one\//)
 })

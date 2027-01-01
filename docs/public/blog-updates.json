@@ -55,13 +55,13 @@
   },
   "http://www.16bit.com/": {
     "status": "success",
-    "lastPublished": "2026-12-31",
+    "lastPublished": "2027-01-01",
     "feedUrl": "http://www.16bit.com/rss.xml",
     "latestArticle": {
-      "title": "16bit.com Update Summary: December 31, 2026",
-      "url": "http://16bit.com/n2612.shtml#1231",
-      "summary": "Review: Mattel Jurassic World Survival Strike Attack Dunkleosteus Action Figure. See you next mission!",
-      "publishedAt": "2026-12-31T12:00:00.000Z"
+      "title": "16bit.com Update Summary: January 01, 2027",
+      "url": "http://16bit.com/n2701.shtml#0101",
+      "summary": "Star Wars Review: M5-BZ and Meebur Gascon (Droid Factory). Review: Blokees Transformers Defender Version 08 Battle Stars Windblade Action Figure.",
+      "publishedAt": "2027-01-01T12:00:00.000Z"
     }
   },
   "http://www.cherryandspoon.com/": {
@@ -361,13 +361,13 @@
   },
   "https://accidentalwoodworker.blogspot.com/": {
     "status": "success",
-    "lastPublished": "2026-12-31",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://accidentalwoodworker.blogspot.com/feeds/posts/default",
     "latestArticle": {
-      "title": "flag box pr XVI..........",
-      "url": "https://accidentalwoodworker.blogspot.com/2026/12/flag-box-pr-xvi.html",
-      "summary": "Things here about ain't exactly been wintery for the month of December. Today there was a dusting of the white stuff, it looked a powdery sugar coating on a cake. Temperatures have been on the high s…",
-      "publishedAt": "2026-12-31T12:58:24.124Z"
+      "title": "flag box part XVII.........",
+      "url": "https://accidentalwoodworker.blogspot.com/2027/01/flag-box-part-xvii.html",
+      "summary": "In november of last year I found out I had lung cancer. In June of 2026 I had a stage 3 tumor removed from my left lung. I also found out then that I also have Interstital Lung Disease which has a li…",
+      "publishedAt": "2027-01-01T12:33:14.762Z"
     }
   },
   "https://achieve.stalinkay.com/": {
@@ -451,7 +451,7 @@
     }
   },
   "https://addtowantlist.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2027-01-01",
     "feedUrl": "https://addtowantlist.com/index.php/feed/",
     "latestArticle": {
@@ -538,7 +538,7 @@
     "feedUrl": "https://aiauraflex.com/ewl5/icon.9aee41797d.svg"
   },
   "https://aimarketingtested.com/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://aimarketingtested.com/favicon.svg"
   },
   "https://aisvggifgenerator.com/svg-to-png": {
@@ -546,14 +546,14 @@
     "feedUrl": "https://aisvggifgenerator.com/favicon.svg"
   },
   "https://aitoolspolice.com/": {
-    "status": "unavailable",
-    "lastPublished": "2026-12-31",
+    "status": "success",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://aitoolspolice.com/feed.xml",
     "latestArticle": {
-      "title": "Was AI Used in HBO's Harry Potter Series? What \"Not One Gigabyte\" Leaves Out",
-      "url": "https://aitoolspolice.com/analysis/was-ai-used-in-hbo-harry-potter-series/",
-      "summary": "The lead director of HBO's Harry Potter says no AI was used, and we found no evidence against him. What the claim covers is less clear.",
-      "publishedAt": "2026-12-31T12:00:00.000Z"
+      "title": "California now gives customers a right to reach a human instead of an AI chatbot, but the law has gaps",
+      "url": "https://aitoolspolice.com/news/california-right-to-human-customer-service-ai-chatbots/",
+      "summary": "From 1 January 2027, companies with more than $500 million in yearly revenue must give California customers a simple way to ask for a human agent. The target is 15 minutes, or an appointment within o…",
+      "publishedAt": "2027-01-01T12:00:00.000Z"
     }
   },
   "https://alabamayesterdays.blogspot.com/": {
@@ -610,7 +610,7 @@
     }
   },
   "https://alexandrawolfe.ca/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-31",
     "feedUrl": "https://alexandrawolfe.ca/feed/",
     "latestArticle": {
@@ -706,7 +706,7 @@
     }
   },
   "https://alishawhittam.com/blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://alishawhittam.com/index.xml"
   },
   "https://alisonwilder.com/blog/": {
@@ -779,7 +779,7 @@
     }
   },
   "https://amadeuspaulussen.com/blog": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-11-01",
     "feedUrl": "https://amadeuspaulussen.com//blog.rss",
     "latestArticle": {
@@ -866,7 +866,7 @@
     }
   },
   "https://andrewdoran.uk/blog/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-30",
     "feedUrl": "https://andrewdoran.uk/blog/feed/",
     "latestArticle": {
@@ -1045,7 +1045,7 @@
     }
   },
   "https://apiratelifefor.me/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-31",
     "feedUrl": "https://apiratelifefor.me/feed/",
     "latestArticle": {
@@ -1081,7 +1081,7 @@
     }
   },
   "https://arduinoexpert.com/blog/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-27",
     "feedUrl": "https://arduinoexpert.com/feed/",
     "latestArticle": {
@@ -1106,9 +1106,9 @@
     "status": "unavailable"
   },
   "https://armchairarcade.com/perspectives/": {
-    "status": "success",
+    "status": "unknown",
     "lastPublished": "2026-12-28",
-    "feedUrl": "https://armchairarcade.com/perspectives/feed/",
+    "feedUrl": "https://armchairarcade.com/index.xml",
     "latestArticle": {
       "title": "89 Million More Jobs by 2032. Why Is 1 in 7 Left Behind? (Video)",
       "url": "https://armchairarcade.com/perspectives/2026/12/28/89-million-more-jobs-2032-1-in-7-left-behind-video/",
@@ -1175,7 +1175,7 @@
     }
   },
   "https://artquiltmaker.com/blog/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-31",
     "feedUrl": "https://artquiltmaker.com/blog/feed/",
     "latestArticle": {
@@ -1668,7 +1668,7 @@
     "latestArticle": {
       "title": "Today in Time: January 1, 2027 | History, News & Culture",
       "url": "https://beingkevin.com/2027/01/01/today-in-time-january-1-2027/",
-      "summary": "Reading Time: 4 minutes Welcome to 2027! Discover what happened on January [dd] throughout history, including remarkable events, music, television, sports, famous birthdays, unusual discoveries, and …",
+      "summary": "Reading Time: 4 minutes Welcome to 2027! Discover what happened in January each day throughout history, including remarkable events, music, television, sports, famous birthdays, unusual discoveries, …",
       "publishedAt": "2027-01-01T11:30:00.000Z"
     }
   },
@@ -1720,7 +1720,7 @@
     }
   },
   "https://bennevis.co.uk/blog/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-30",
     "feedUrl": "https://bennevis.co.uk/feed/",
     "latestArticle": {
@@ -1905,13 +1905,13 @@
   },
   "https://birdsoutsidemywindow.org/": {
     "status": "success",
-    "lastPublished": "2026-12-31",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://www.birdsoutsidemywindow.org/feed/",
     "latestArticle": {
-      "title": "On The Blog: This Year’s Greatest Hits",
-      "url": "https://www.birdsoutsidemywindow.org/2026/12/31/on-the-blog-this-years-greatest-hits/",
-      "summary": "31 December 2026 The last day of the year is a good time to look back at 2026 and see what was popular on the blog. I pulled stats from Google Analytics for the most sessions (viewers) and the most s…",
-      "publishedAt": "2026-12-31T12:30:00.000Z"
+      "title": "Happy New Year",
+      "url": "https://www.birdsoutsidemywindow.org/2027/01/01/happy-new-year-6/",
+      "summary": "1 January 2027 I can’t believe it’s 2027. Happy New Year!",
+      "publishedAt": "2027-01-01T12:30:00.000Z"
     }
   },
   "https://birthdaywithfriends.app/": {
@@ -1996,10 +1996,10 @@
     "lastPublished": "2027-01-01",
     "feedUrl": "https://blog.autoset.org/ko/rss.xml",
     "latestArticle": {
-      "title": "새해 첫날부터 AI 디톡스에 실패했다",
-      "url": "https://blog.autoset.org/ko/my-new-year-ai-detox/",
-      "summary": "장인어른의 성함이 생일 축하 노래에 흘러나오자 가족들이 웃었다. 새해 연휴만큼은 AI와 거리를 두겠다던 내 계획은 그렇게 끝났다.",
-      "publishedAt": "2027-01-01T07:18:08.000Z"
+      "title": "딸에게 태블릿 하나 사주려다가 거실에 키오스크가 생겼습니다",
+      "url": "https://blog.autoset.org/ko/a-kiosk-in-our-living-room/",
+      "summary": "24인치 터치스크린에 AutoSet Labs를 띄워 딸과 놀았습니다. 코드는 한 줄도 바꾸지 않았는데, 쓰는 경험이 달라졌습니다.",
+      "publishedAt": "2027-01-01T12:05:03.000Z"
     }
   },
   "https://blog.avas.space/": {
@@ -2039,7 +2039,7 @@
     }
   },
   "https://blog.firestartoys.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-10-27",
     "feedUrl": "https://blog.firestartoys.com/feed/",
     "latestArticle": {
@@ -2414,7 +2414,7 @@
     }
   },
   "https://brendandawes.com/blog": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-13",
     "feedUrl": "http://brendandawes.com/blog/feed",
     "latestArticle": {
@@ -2528,7 +2528,7 @@
     "latestArticle": {
       "title": "born again senses",
       "url": "https://brokenbatsbaseball.wordpress.com/2027/01/01/born-again-senses/",
-      "summary": "i was walking along with a gait as slow as a turtle thinking what if i could see the squirrels racing paranoid across the telephone wire and hear a cardinal’s chirp welcoming me home and smell pine n…",
+      "summary": "i was walking along as slow as a turtle thinking what if i could see the squirrels racing paranoid across the telephone wire and hear a cardinal’s chirp welcoming me home and smell pine needles and t…",
       "publishedAt": "2027-01-01T11:17:09.000Z"
     }
   },
@@ -2646,7 +2646,7 @@
     }
   },
   "https://busblog.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-15",
     "feedUrl": "https://busblog.com/feed",
     "latestArticle": {
@@ -2784,13 +2784,13 @@
   },
   "https://capnpen.com/": {
     "status": "success",
-    "lastPublished": "2026-12-31",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://capnpen.com/feed/",
     "latestArticle": {
-      "title": "Southern Sports Stillhouse: Three Bowls, Three States, Three Pours",
-      "url": "https://capnpen.com/2026/12/31/southern-sports-stillhouse-three-bowls-three-states-three-pours/",
-      "summary": "The calendar is changing, the College Football Playoff is heating up, and the whiskey cabinet is getting a workout. Scott and I settle in for another round of bowl predictions, friendly competition a…",
-      "publishedAt": "2026-12-31T20:30:54.000Z"
+      "title": "Quick Thought – Friday, January 1, 2027 (New Year’s Day): Starting Over",
+      "url": "https://capnpen.com/2027/01/01/quick-thought-friday-january-1-2027-new-years-day-starting-over/",
+      "summary": "The only person qualified to throw a stone was the very One who offered her mercy. As we begin a new year, perhaps we need fewer resolutions and a greater willingness to accept the grace of Jesus Chr…",
+      "publishedAt": "2027-01-01T12:00:43.000Z"
     }
   },
   "https://captious.wordpress.com/": {
@@ -2889,7 +2889,7 @@
     }
   },
   "https://casdinteret.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-19",
     "feedUrl": "https://casdinteret.com/comments/feed/",
     "latestArticle": {
@@ -3294,9 +3294,9 @@
     "lastPublished": "2027-01-01",
     "feedUrl": "https://cityxtra.co.uk/rss/CITYXTRA/full",
     "latestArticle": {
-      "url": "https://cityxtra.co.uk/CITYXTRA/match-coverage/manchester-city-vs-tottenham-premier-league-match-preview-team-news-stats-head-to-head-how-to-watch",
-      "summary": "The Etihad Stadium hosts its first match of 2027 on Sunday as Manchester City take on Roberto De Zerbi's struggling Tottenham.",
-      "publishedAt": "2027-01-01T10:00:04.000Z"
+      "url": "https://cityxtra.co.uk/CITYXTRA/news/enzo-maresca-issues-update-on-which-man-city-goalkeeper-will-start-against-tottenham",
+      "summary": "Manchester City manager Enzo Maresca has revealed that he remains undecided about whether he will give Gerónimo Rulli back-to-back starts ahead of the club's first game of 2027, against Tottenham at …",
+      "publishedAt": "2027-01-01T11:57:57.000Z"
     }
   },
   "https://civitanofamilyblog.wordpress.com/": {
@@ -3694,10 +3694,10 @@
     "lastPublished": "2027-01-01",
     "feedUrl": "https://crayy.co/feed/",
     "latestArticle": {
-      "title": "Unsplash Reshare 0157 Free Stock Photo",
-      "url": "https://crayy.co/2026/12/31/unsplash-reshare-0157-free-stock-photo/",
-      "summary": "Get this free stock photo for your inventory for use in your projects. A free Unsplash photo is useful as an illustration for blog posts, articles, websites, social media posts, presentations, and si…",
-      "publishedAt": "2027-01-01T05:14:15.000Z"
+      "title": "Discussion And Likes Removed",
+      "url": "https://crayy.co/2027/01/01/discussion-and-likes-removed/",
+      "summary": "How will you change or improve your blog this year? It’s a fitting question regarding my blog at the start of this new year in 2027. Starting this morning I have turned off the ability to leave comme…",
+      "publishedAt": "2027-01-01T12:14:11.000Z"
     }
   },
   "https://crazy4comiccon.wordpress.com/": {
@@ -3752,10 +3752,10 @@
     "lastPublished": "2027-01-01",
     "feedUrl": "https://creepycatalog.com/feed/",
     "latestArticle": {
-      "title": "Hans Gruber Poses as a Hostage in ‘Die Hard.’ A Deleted Scene Explained How McClane Saw Through Him",
-      "url": "https://creepycatalog.com/hans-gruber-poses-as-a-hostage-in-die-hard-a-deleted-scene-explained-how-mcclane-saw-through-him/",
-      "summary": "In Die Hard, Hans Gruber pulls the trigger on the pistol John McClane just handed him. Click. How did McClane know the nervous hostage who called himself Bill Clay was really Hans? The scene that wou…",
-      "publishedAt": "2027-01-01T09:56:49.000Z"
+      "title": "44 Horror Movies Coming to Tubi in January 2027, from ‘Dracula’ to ‘Shovelface’",
+      "url": "https://creepycatalog.com/44-horror-movies-coming-to-tubi-in-january-2027-from-dracula-to-shovelface/",
+      "summary": "Tubi’s “Coming Soon” list has 44 horror movies scheduled to arrive in January 2027, running from the 1931 Dracula to the 2026 release Shovelface. Horror guide Chris Catt pulled the titles from Tubi’s…",
+      "publishedAt": "2027-01-01T12:42:59.000Z"
     }
   },
   "https://cri.cl/": {
@@ -3894,7 +3894,7 @@
     }
   },
   "https://css-tricks.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-22",
     "feedUrl": "https://css-tricks.com/feed/",
     "latestArticle": {
@@ -3987,13 +3987,13 @@
   },
   "https://dafy.site/en/": {
     "status": "success",
-    "lastPublished": "2026-12-28",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://dafy.site/feed/",
     "latestArticle": {
-      "title": "Dosy разрабатывает экшен-рогалик Deadlike о побеге из лаборатории",
-      "url": "https://dafy.site/deadlike-news-roguelike-laboratory/",
-      "summary": "Над Deadlike работает Dosy, команда из трех друзей. В этом одиночном экшен-рогалике от третьего лица ты играешь за бессмертного подопытного, который пытается сбежать из лаборатории корпорации TMC. По…",
-      "publishedAt": "2026-12-28T15:20:55.000Z"
+      "title": "Фанатский клиент NoXCore — Nox с кооперативом и новой графикой",
+      "url": "https://dafy.site/nox-news-noxcore-client/",
+      "summary": "NoXCore уже доступен для скачивания: фанатский клиент позволяет пройти знакомую кампанию Nox с друзьями. Версия 1.0 вышла 17 декабря 2026 года, и с тех пор клиент продолжает получать обновления. Камп…",
+      "publishedAt": "2027-01-01T12:26:31.000Z"
     }
   },
   "https://dailix.org/games-like-wordle": {
@@ -4135,7 +4135,7 @@
     "status": "unavailable"
   },
   "https://davideaversa.it/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2027-01-01",
     "feedUrl": "https://davideaversa.it/index.xml",
     "latestArticle": {
@@ -4255,7 +4255,7 @@
     }
   },
   "https://debugpoint.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-30",
     "feedUrl": "https://www.debugpoint.com/feed/",
     "latestArticle": {
@@ -4377,13 +4377,13 @@
   },
   "https://determinendah.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-30",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://determinendah.wordpress.com/feed/",
     "latestArticle": {
-      "title": "You",
-      "url": "https://determinendah.wordpress.com/2026/12/30/you/",
-      "summary": "Actually I’m flattered. Aku lihat kesibukanmu tak berkurang meski tugas sebagai pejabat publik selesai. To be honest, semakin bertambah usia, kamu masih memesona. You’ve got charisma somewhere in you…",
-      "publishedAt": "2026-12-30T14:41:30.000Z"
+      "title": "Don’t Be Too Impressed! There Is Something More Amazing Beyond Human Creativity",
+      "url": "https://determinendah.wordpress.com/2027/01/01/dont-be-too-impressed-there-is-something-more-amazing-beyond-human-creativity/",
+      "summary": "Kemahakuasaan Allah sebagai Sang Maha Pencipta jauh lebih memukau daripada segala sesuatu yang mampu diciptakan manusia. Justru, kekaguman terhadap kreativitas manusia seharusnya membawa kita pada ke…",
+      "publishedAt": "2027-01-01T12:45:58.000Z"
     }
   },
   "https://dev101.io/": {
@@ -4444,13 +4444,13 @@
   },
   "https://diaryofamillennialgoth.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-31",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://diaryofamillennialgoth.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Nostalgia Is a Wonderful Place to Visit",
-      "url": "https://diaryofamillennialgoth.wordpress.com/2026/12/31/nostalgia-is-a-wonderful-place-to-visit/",
-      "summary": "What makes you feel nostalgic? In the past, I’ve written a few posts about nostalgia. Usually, I bring up how it makes us see things through rose-colored glasses and forget that things weren’t always…",
-      "publishedAt": "2026-12-31T13:04:04.000Z"
+      "title": "New Year, Same Weirdo",
+      "url": "https://diaryofamillennialgoth.wordpress.com/2027/01/01/new-year-same-weirdo/",
+      "summary": "How will you change or improve your blog this year? There’s one thing I’ve never really understood, and that’s New Year’s resolutions. For some reason, people think that when the clock strikes midnig…",
+      "publishedAt": "2027-01-01T12:17:19.000Z"
     }
   },
   "https://diaryofamoments.wordpress.com/": {
@@ -4480,9 +4480,9 @@
     "lastPublished": "2027-01-01",
     "feedUrl": "https://digidai.github.io/atom.xml",
     "latestArticle": {
-      "title": "Sakana and NII Plan a 2027 Fugu Trial for Researchers",
-      "url": "https://digidai.github.io/2027/01/01/sakana-fugu-llm-jp-research-trial/",
-      "summary": "Japan's National Institute of Informatics and Sakana AI plan to put open LLM-jp models inside Fugu. The research trial will test where work goes, who verifies it and what it costs.",
+      "title": "James Peng Extends Pony.ai's Robotaxi Partnership to Berlin",
+      "url": "https://digidai.github.io/2027/01/01/james-peng-ponyai-berlin-robotaxi-test/",
+      "summary": "James Peng is taking Pony.ai's robotaxi partnership to Berlin. Zagreb's paid rides and driverless trials show what Verne and Uber still have to prove.",
       "publishedAt": "2027-01-01T00:00:00.000Z"
     }
   },
@@ -4509,7 +4509,7 @@
     }
   },
   "https://dinotoyblog.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2027-01-01",
     "feedUrl": "https://dinotoyblog.com/feed/",
     "latestArticle": {
@@ -4774,7 +4774,7 @@
     }
   },
   "https://drwho.virtadpt.net/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-24",
     "feedUrl": "https://drwho.virtadpt.net/atom/feed.atom",
     "latestArticle": {
@@ -4988,13 +4988,13 @@
   },
   "https://eejoseph.com/": {
     "status": "success",
-    "lastPublished": "2026-12-31",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://eejoseph.com/feed/",
     "latestArticle": {
-      "title": "No room for a prophet and infanticide follows",
-      "url": "https://eejoseph.com/2026/12/31/no-room-for-a-prophet-and-infanticide-follows/",
-      "summary": "Nativity Lecture 2026 3 Infanticide; no room for a prophet One would expect a prophecy about a child closely associated with eternity to be front burner material. The scribes – who else? – pulled up …",
-      "publishedAt": "2026-12-31T13:58:00.000Z"
+      "title": "More specific armour focus",
+      "url": "https://eejoseph.com/2027/01/01/more-specific-armour-focus/",
+      "summary": "How will you change or improve your blog this year? My life’s work has been about liberation. It is almost instinctive that my blog follows the function of a soldier’s basic equipment: helmet, shield…",
+      "publishedAt": "2027-01-01T12:30:44.000Z"
     }
   },
   "https://eieio.games/": {
@@ -5006,7 +5006,7 @@
     "status": "unavailable"
   },
   "https://ejesim.com/blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://ejesim.com/index.xml"
   },
   "https://eklausmeier.goip.de/": {
@@ -5345,7 +5345,7 @@
     }
   },
   "https://fifteensquared.net/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2027-01-01",
     "feedUrl": "https://fifteensquared.net/feed/",
     "latestArticle": {
@@ -5452,13 +5452,13 @@
   },
   "https://fitrecovery.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-31",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://fitrecovery.wordpress.com/feed/",
     "latestArticle": {
-      "title": "This Whole Sleep Score Thing has got Me Very Frustrated…",
-      "url": "https://fitrecovery.wordpress.com/2026/12/31/this-whole-sleep-score-thing-has-got-me-very-frustrated/",
-      "summary": "When I started recording my sleep score on my Apple Watch, I was lucky to get five hours of sleep. I’ve been listening to a couple of people online, mostly Mike Israetel, who consistently beat the “s…",
-      "publishedAt": "2026-12-31T12:36:00.000Z"
+      "title": "Happy New Year!  Ushering Out ’26 the Fit Recovery Way – Happy, Sober, and with an Odd Triathlon",
+      "url": "https://fitrecovery.wordpress.com/2027/01/01/happy-new-year-ushering-out-26-the-fit-recovery-way-happy-sober-and-with-an-odd-triathlon/",
+      "summary": "First of all, Happy New Year!!! I hope this new year is awesome for you. It was a fantastic year in a few ways – my wife and I are doing fantastic, the blog’s been doing great, and work has been outs…",
+      "publishedAt": "2027-01-01T12:15:00.000Z"
     }
   },
   "https://fiveelementdraw.com/": {
@@ -5755,13 +5755,13 @@
   },
   "https://frixians.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-31",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://frixians.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Protected: Tales of the Toymaker:  The Tales of Sprocket the Frixian: 1",
-      "url": "https://frixians.wordpress.com/2026/12/31/tales-of-the-toymaker-the-tales-of-sprocket-the-frixian-1/",
-      "summary": "There is no excerpt because this is a protected post.",
-      "publishedAt": "2026-12-31T12:43:00.000Z"
+      "title": "What is a dish from my country everyone should try?",
+      "url": "https://frixians.wordpress.com/2027/01/01/what-is-a-dish-from-my-country-everyone-should-try/",
+      "summary": "I can’t think of many that everyone doesn’t try anyway but I suppose the first thing that came to mind was Pie and Mash from Manzies Pie and Eel shop in Walthamstow Market. I’m probably more nostalgi…",
+      "publishedAt": "2027-01-01T12:22:15.000Z"
     }
   },
   "https://frogenddweller.wordpress.com/": {
@@ -5886,7 +5886,7 @@
     }
   },
   "https://gardenrant.com/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://gardenrant.com/index.xml"
   },
   "https://gardenstaterockhound.wordpress.com/": {
@@ -6010,7 +6010,7 @@
     "feedUrl": "https://gesturesynthonline.com/icon.svg?icon.215x5gi80xw4r.svg"
   },
   "https://gifcities.org/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://gifcities.org/index.xml"
   },
   "https://gigicatchesair.com/": {
@@ -6311,7 +6311,7 @@
     }
   },
   "https://greatawakeningreport.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-07",
     "feedUrl": "https://greatawakeningreport.com/comments/feed/",
     "latestArticle": {
@@ -6404,7 +6404,7 @@
     "latestArticle": {
       "title": "IAH ground stop",
       "url": "https://groundstopnow.com/event/iah-ground-stop-1798801081968",
-      "summary": "1 airport(s) affected. Duration unavailable.",
+      "summary": "1 airport(s) affected. Duration 69 minutes.",
       "publishedAt": "2027-01-01T10:58:01.000Z"
     }
   },
@@ -6519,10 +6519,10 @@
     "lastPublished": "2027-01-01",
     "feedUrl": "https://hackaday.com/feed/",
     "latestArticle": {
-      "title": "Blendy, CAD for Android",
-      "url": "https://hackaday.com/2027/01/01/blendy-cad-for-android/",
-      "summary": "Running CAD on Android is one of those things that you don’t often do, and doesn’t sound entirely sane. However sometimes it’s very handy, which is where [Filip Polasik]’s free …read more",
-      "publishedAt": "2027-01-01T09:00:28.000Z"
+      "title": "Nanopositioner Precisely Slides to the Right, Slides to the Left",
+      "url": "https://hackaday.com/2027/01/01/nanopositioner-precisely-slides-to-the-right-slides-to-the-left/",
+      "summary": "[Edwin En-Te Hwu] and collaborators noticed the growing applications that require devices with nanoscale resolution and long working distances, so they made a 3D printable, open source XYZ nanopositi…",
+      "publishedAt": "2027-01-01T12:00:55.000Z"
     }
   },
   "https://hackernoon.com/": {
@@ -6617,7 +6617,7 @@
     }
   },
   "https://hanyarturai.com/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://hanyarturai.com/feed/"
   },
   "https://happyacres.blog/": {
@@ -6719,7 +6719,7 @@
     }
   },
   "https://heatherburns.tech/blog/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-31",
     "feedUrl": "https://heatherburns.tech/feed/",
     "latestArticle": {
@@ -6814,7 +6814,7 @@
     }
   },
   "https://hexedhearth.net/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-11-29",
     "feedUrl": "https://hexedhearth.net/feed/",
     "latestArticle": {
@@ -6881,13 +6881,13 @@
   },
   "https://historyofconsettsteelworks.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-24",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://historyofconsettsteelworks.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Advent Calendar 2026- Day 24- XMAS Eve",
-      "url": "https://historyofconsettsteelworks.wordpress.com/2026/12/24/advent-calendar-2026-day-24-xmas-eve/",
-      "summary": "History of Consett Steelworks: Looking Back at 2026 and Forward to 2027 AI generated image of HCSW Project team History of Consett Steelworks: Looking Back at 2026 and Forward to 2027 A Year of Shari…",
-      "publishedAt": "2026-12-24T07:58:00.000Z"
+      "title": "Consett 100 Years Ago: Looking Back at 1927, a Year of Industry, Change and Community",
+      "url": "https://historyofconsettsteelworks.wordpress.com/2027/01/01/consett-100-years-ago-looking-back-at-1927-a-year-of-industry-change-and-community/",
+      "summary": "History of Consett Steelworks Project | January 2027 What was life like in Consett exactly 100 years ago? What was happening inside the steelworks, what challenges faced local families, and what even…",
+      "publishedAt": "2027-01-01T12:04:36.000Z"
     }
   },
   "https://historyofparliament.com/": {
@@ -6913,7 +6913,7 @@
     }
   },
   "https://hometechhacker.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-30",
     "feedUrl": "https://hometechhacker.com/feed/",
     "latestArticle": {
@@ -6935,7 +6935,7 @@
     }
   },
   "https://hoohaa.com/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://hoohaa.com/index.xml"
   },
   "https://hookshotchargebeamrevive.wordpress.com/": {
@@ -7031,13 +7031,13 @@
   },
   "https://huginabite.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-31",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://huginabite.wordpress.com/feed/",
     "latestArticle": {
-      "title": "What Makes You Feel Nostalgic?",
-      "url": "https://huginabite.wordpress.com/2026/12/31/what-makes-you-feel-nostalgic/",
-      "summary": "From familiar scents to watching children play soccer and remembering childhood adventures in the gardens around my parents' house, so many little things bring back nostalgic memories.",
-      "publishedAt": "2026-12-31T10:51:54.000Z"
+      "title": "Happy New Year 2027! ❤️ A Fresh Year, New Recipes, and More Memories",
+      "url": "https://huginabite.wordpress.com/2027/01/01/happy-new-year-2027/",
+      "summary": "A little New Year message from Hug in a Bite. Thank you for being part of this journey, and here's to more recipes, food experiments, and happy moments in 2027!",
+      "publishedAt": "2027-01-01T12:31:07.000Z"
     }
   },
   "https://hugoclub.blogspot.com/": {
@@ -7107,7 +7107,7 @@
     }
   },
   "https://iamafoodblog.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-31",
     "feedUrl": "https://iamafoodblog.com/feed/",
     "latestArticle": {
@@ -7282,12 +7282,13 @@
   },
   "https://inkfolk.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-31",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://inkfolk.wordpress.com/feed/",
     "latestArticle": {
-      "url": "https://inkfolk.wordpress.com/2026/12/31/akio-nostalgic/",
-      "summary": "What makes you feel nostalgic? Meeting up with the group – Ren, Amaya, Haku and Rain – looking at pictures, joking about our adventures or simply discussing our experiences makes me nostalgic. As it …",
-      "publishedAt": "2026-12-31T20:43:00.000Z"
+      "title": "Ideas and challenges for the blog",
+      "url": "https://inkfolk.wordpress.com/2027/01/01/blogging-ideas-challenges-2027/",
+      "summary": "How will you change or improve your blog this year? As of right now, I wouldn’t know of anything big to go with for this year. I mostly want to go forward experimenting and trying various things I ha…",
+      "publishedAt": "2027-01-01T12:18:57.000Z"
     }
   },
   "https://inmoscowsshadows.wordpress.com/": {
@@ -7472,7 +7473,7 @@
     "feedUrl": "https://it-tools.tech/index.xml"
   },
   "https://itabag.wiki/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-31",
     "feedUrl": "https://itabag.wiki/feed/",
     "latestArticle": {
@@ -7519,9 +7520,9 @@
     "lastPublished": "2027-01-01",
     "feedUrl": "https://itstartswithabirthstone.blogspot.com/rss.xml",
     "latestArticle": {
-      "title": "Top 50 Baroque / Pop Albums (RYM) # 50 The Divine Comedy - Liberation",
-      "summary": "In previous years on It Starts With a Birthstone in January I've documented songs from over 40 years ago. This year I reached 1987. Not a good year for music or myself I realised. So I'm sparing you,…",
-      "publishedAt": "2027-01-01T11:15:03.000Z"
+      "title": "500 Greatest Albums of The 1970s # 480 999 - Separates",
+      "summary": "Punk / New wave also rans. They're still on the road. Still seem perfectly content not to stand out from the crowd.",
+      "publishedAt": "2027-01-01T11:47:01.000Z"
     }
   },
   "https://ivikrant.net/": {
@@ -7667,7 +7668,7 @@
     }
   },
   "https://jaysbrickblog.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2027-01-01",
     "feedUrl": "https://jaysbrickblog.com/feed/",
     "latestArticle": {
@@ -7711,7 +7712,7 @@
     }
   },
   "https://jeffmackinnon.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-10-01",
     "feedUrl": "https://jeffmackinnon.com/feeds/all.atom.xml",
     "latestArticle": {
@@ -7810,7 +7811,7 @@
     }
   },
   "https://jimmunroe.net/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2027-01-01",
     "feedUrl": "https://jimmunroe.net/feed",
     "latestArticle": {
@@ -7864,7 +7865,7 @@
     }
   },
   "https://jobinterviewat.com/overtime-calculator/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-31",
     "feedUrl": "https://jobinterviewat.com/feed/",
     "latestArticle": {
@@ -7875,7 +7876,7 @@
     }
   },
   "https://joegardener.com/blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://joegardener.com/index.xml"
   },
   "https://joelchrono.xyz/": {
@@ -8194,14 +8195,14 @@
     }
   },
   "https://justrojie.com/": {
-    "status": "unavailable",
-    "lastPublished": "2026-12-31",
+    "status": "success",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://justrojie.com/feed/",
     "latestArticle": {
-      "title": "to my future self",
-      "url": "https://justrojie.com/to-my-future-self/",
-      "summary": "LINK: to my future self It’s New Years Eve today. What are your hopes, dreams and plans for the next 365 days. Prompt created by yours truly. Feel free to use any prompts for December or January that…",
-      "publishedAt": "2026-12-31T09:11:00.000Z"
+      "title": "hello 2027",
+      "url": "https://justrojie.com/hello-2027/",
+      "summary": "LINK: hello 2027 Currently watching: A Deadly Affair : The Pamela Smart Story on Netflix IDK, she seems guilty to me but I’m open to hearing other people’s opinions. It’s New Year’s Day today. How ar…",
+      "publishedAt": "2027-01-01T12:01:00.000Z"
     }
   },
   "https://kabilanpandiyan.wordpress.com/": {
@@ -8227,7 +8228,7 @@
     }
   },
   "https://kaigulliksen.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2027-01-01",
     "feedUrl": "https://kaigulliksen.com/feed.xml"
   },
@@ -8246,7 +8247,7 @@
     }
   },
   "https://karlwilcox.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-26",
     "feedUrl": "https://karlwilcox.com/feed.xml",
     "latestArticle": {
@@ -8422,13 +8423,13 @@
   },
   "https://kevquirk.com/": {
     "status": "success",
-    "lastPublished": "2026-12-30",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://kevquirk.com/feed/",
     "latestArticle": {
-      "title": "2026-12-30 14:40: When you find a quiet corner to read and your dogs are like \"I CAN...",
-      "url": "https://kevquirk.com/2026-12-30-1440",
-      "summary": "When you find a quiet corner to read and your dogs are like \" I CAN HELP, HOOMAN! \" Thanks for reading this post via RSS. RSS is ace, and so are you. ❤️ You can reply to this post by email , or leave…",
-      "publishedAt": "2026-12-30T14:40:00.000Z"
+      "title": "2027-01-01 12:33: \"My [year] review\" posts are the blogging equivalent of gyms being super busy throughout January.",
+      "url": "https://kevquirk.com/2027-01-01-1233",
+      "summary": "\"My [year] review\" posts are the blogging equivalent of gyms being super busy throughout January. Thanks for reading this post via RSS. RSS is ace, and so are you. ❤️ You can reply to this post by em…",
+      "publishedAt": "2027-01-01T12:33:00.000Z"
     }
   },
   "https://khalid.computer/": {
@@ -8490,7 +8491,7 @@
     }
   },
   "https://kinogrid.com/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://kinogrid.com/assets/img/favicon.svg?v=1795819531"
   },
   "https://kitcheninspirations.wordpress.com/": {
@@ -8552,7 +8553,7 @@
     }
   },
   "https://knightarmordefense.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-17",
     "feedUrl": "https://knightarmordefense.com/feed/",
     "latestArticle": {
@@ -8791,7 +8792,7 @@
     "feedUrl": "https://lawasked.com/favicon.svg"
   },
   "https://lazaruscorporation.co.uk/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-19",
     "feedUrl": "https://www.lazaruscorporation.co.uk/feeds/artwork/paul-watson/format/rss",
     "latestArticle": {
@@ -8879,10 +8880,10 @@
     "lastPublished": "2027-01-01",
     "feedUrl": "https://leisuresafar.com/feed/",
     "latestArticle": {
-      "title": "Australia Second Working Holiday Visa Needs Invitation and 120 Days From 1 March 2027",
-      "url": "https://leisuresafar.com/australia-second-working-holiday-visa-2027/",
-      "summary": "Quick Summary The Australia second Working Holiday visa process changes on 1 March 2027: applicants except UK passport holders must register and be invited,…",
-      "publishedAt": "2027-01-01T11:00:00.000Z"
+      "title": "Singapore Vehicle Entry Permit Fee Rises to S$50 a Day From 1 January 2027",
+      "url": "https://leisuresafar.com/singapore-vehicle-entry-permit-fee-2027/",
+      "summary": "Quick Summary The Singapore Vehicle Entry Permit fee for foreign-registered cars rises from S$35 to S$50 a day from 1 January 2027, while motorcycles…",
+      "publishedAt": "2027-01-01T12:00:00.000Z"
     }
   },
   "https://lensup.ai/": {
@@ -9130,13 +9131,13 @@
   },
   "https://linuxblog.io/": {
     "status": "success",
-    "lastPublished": "2026-12-27",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://linuxblog.io/feed/",
     "latestArticle": {
-      "title": "8 Linux checks to run before 2027",
-      "url": "https://linuxblog.io/linux-new-year-checklist/",
-      "summary": "Most Linux problems give you a warning first. A drive logs errors for months before it dies. A backup job fails quietly every night. A release runs out of security updates while the machine keeps boo…",
-      "publishedAt": "2026-12-27T16:28:57.000Z"
+      "title": "How to Enable Unattended Upgrades on Ubuntu/Debian",
+      "url": "https://linuxblog.io/how-to-enable-unattended-upgrades-on-ubuntu-debian/",
+      "summary": "Too many servers get compromised because a security update was sitting there, waiting for someone to install it. On Ubuntu and Debian, the unattended-upgrades package installs those updates for you. …",
+      "publishedAt": "2027-01-01T12:32:18.000Z"
     }
   },
   "https://liorpachter.wordpress.com/": {
@@ -9211,7 +9212,7 @@
     "feedUrl": "https://livelaugh.blog/rss.xml"
   },
   "https://livenowherenow.com/en": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-11-25",
     "feedUrl": "https://livenowherenow.com/?feed=rss2",
     "latestArticle": {
@@ -9332,7 +9333,7 @@
     }
   },
   "https://londonreconnections.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-31",
     "feedUrl": "https://londonreconnections.com/rss/",
     "latestArticle": {
@@ -9460,7 +9461,7 @@
     }
   },
   "https://lowlightleaf.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-10-04",
     "feedUrl": "https://lowlightleaf.com/comments/feed/",
     "latestArticle": {
@@ -9681,10 +9682,10 @@
     "lastPublished": "2027-01-01",
     "feedUrl": "https://marginalrevolution.com/feed",
     "latestArticle": {
-      "title": "Using AI to dissect UAP videos",
-      "url": "https://marginalrevolution.com/marginalrevolution/2027/01/using-ai-to-dissect-uap-videos.html?utm_source=rss&utm_medium=rss&utm_campaign=using-ai-to-dissect-uap-videos",
-      "summary": "I am happy to see this project underway, another use of AI of course. The post Using AI to dissect UAP videos appeared first on Marginal REVOLUTION .",
-      "publishedAt": "2027-01-01T07:58:09.000Z"
+      "title": "Bringing in the New Year with a Boom!",
+      "url": "https://marginalrevolution.com/marginalrevolution/2027/01/bringing-in-the-new-year-with-a-boom.html?utm_source=rss&utm_medium=rss&utm_campaign=bringing-in-the-new-year-with-a-boom",
+      "summary": "A decade ago I wrote, Drop the Ban on Supersonic Aircraft. Indeed, it was always ridiculous that we banned supersonic aircraft not loud aircraft! Finally, however, we are rectifying that 54 year old …",
+      "publishedAt": "2027-01-01T12:16:34.000Z"
     }
   },
   "https://marichulambino.com/": {
@@ -9999,7 +10000,7 @@
     }
   },
   "https://mervi.art/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-09-07",
     "feedUrl": "https://mervi.art/feed",
     "latestArticle": {
@@ -10010,7 +10011,7 @@
     }
   },
   "https://mervi.art/blog": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-09-07",
     "feedUrl": "https://mervi.art/feed.xml",
     "latestArticle": {
@@ -10385,13 +10386,13 @@
   },
   "https://mohawkvalleygirl.com/": {
     "status": "success",
-    "lastPublished": "2026-12-31",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://mohawkvalleygirl.com/feed/",
     "latestArticle": {
-      "title": "Not a Picture Perfect Post",
-      "url": "https://mohawkvalleygirl.com/2026/12/31/not-a-picture-perfect-post/",
-      "summary": "Sooo… It is not shaping up to be a great blogging week as I once again wussed out on Wednesday and sit here early(ish) Thursday morning. At least, it is just after 6 a.m., which is considered early f…",
-      "publishedAt": "2026-12-31T11:27:39.000Z"
+      "title": "I Lame My Way to 2027",
+      "url": "https://mohawkvalleygirl.com/2027/01/01/i-lame-my-way-to-2027/",
+      "summary": "Happy New Year, everyone! I thought since New Years Day falls on a Friday this year, I would indulge in a little half-baked philosophy, as I like to do on Lame Post Friday. Many of us tend to get phi…",
+      "publishedAt": "2027-01-01T12:17:23.000Z"
     }
   },
   "https://mohnyspantry.wordpress.com/": {
@@ -10428,7 +10429,7 @@
     }
   },
   "https://mollynails.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-04",
     "feedUrl": "https://mollynails.com/feed/",
     "latestArticle": {
@@ -10483,7 +10484,7 @@
     }
   },
   "https://moneypulsar.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-29",
     "feedUrl": "https://moneypulsar.com/feed/",
     "latestArticle": {
@@ -10628,7 +10629,7 @@
     }
   },
   "https://moviesoftheeighties.substack.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-31",
     "feedUrl": "https://moviesoftheeighties.substack.com/feed",
     "latestArticle": {
@@ -10649,7 +10650,7 @@
     }
   },
   "https://moxiemoshpit.com/blog/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-10-19",
     "feedUrl": "https://moxiemoshpit.com/feed/",
     "latestArticle": {
@@ -10690,14 +10691,14 @@
     "lastPublished": "2027-01-01",
     "feedUrl": "https://mrbump.uk/feed/",
     "latestArticle": {
-      "title": "Strategy for Growth",
-      "url": "https://mrbump.uk/2027/01/01/strategy-for-growth/",
-      "summary": "How will you change or improve your blog this year? View all responses No changes. People will either enjoy the posts or they won’t. And if they don’t, they might unfollow me. But that’s not the end …",
-      "publishedAt": "2027-01-01T08:53:20.000Z"
+      "title": "A Spoonful of Sugar",
+      "url": "https://mrbump.uk/2027/01/01/a-spoonful-of-sugar-290/",
+      "summary": "Two jumper cables walk into a bar. The bartender says, “I’ll serve you, but don’t start anything”.",
+      "publishedAt": "2027-01-01T12:45:00.000Z"
     }
   },
   "https://mrhelpio.com/": {
-    "status": "unavailable",
+    "status": "unknown",
     "lastPublished": "2026-12-31",
     "feedUrl": "https://mrhelpio.com/xmlrpc.php?rsd",
     "latestArticle": {
@@ -10740,7 +10741,7 @@
     }
   },
   "https://mtlcityweblog.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2027-01-01",
     "feedUrl": "https://mtlcityweblog.com/feed/",
     "latestArticle": {
@@ -10978,7 +10979,7 @@
     }
   },
   "https://mysteryfile.com/blog/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2027-01-01",
     "feedUrl": "https://mysteryfile.com/blog/?feed=rss2",
     "latestArticle": {
@@ -11069,7 +11070,7 @@
     "status": "unavailable"
   },
   "https://namegenhub.com/generator/monogram-name-generator/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-11-05",
     "feedUrl": "https://namegenhub.com/feed/",
     "latestArticle": {
@@ -11210,7 +11211,7 @@
     }
   },
   "https://netzhi.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-04",
     "feedUrl": "https://netzhi.com/feed/",
     "latestArticle": {
@@ -11280,10 +11281,10 @@
     "lastPublished": "2027-01-01",
     "feedUrl": "https://news.jamaica-homes.com/feed/",
     "latestArticle": {
-      "title": "NHT Refunds for 2019 Contributions Open on 1 January, Online Only",
-      "url": "https://news.jamaica-homes.com/2027/01/01/nht-refund-2019-contributions-open-january-2027-nht-online/",
-      "summary": "NHT contributions made in 2019 become refundable on 1 January 2027, and applications will be taken only on NHT Online. The Trust is urging contributors to verify their accounts and check their bank d…",
-      "publishedAt": "2027-01-01T11:45:00.000Z"
+      "title": "Unemployment Edges Up to 3.5 Per Cent as Youth Joblessness Rises to 13.2 Per Cent",
+      "url": "https://news.jamaica-homes.com/2027/01/01/unemployment-edges-up-to-3-5-per-cent-as-youth-joblessness-rises-to-13-2-per-cent/",
+      "summary": "STATIN says unemployment was 3.5 per cent in October 2026, youth unemployment rose to 13.2 per cent, and 55.6 per cent of employed people were in informal work.",
+      "publishedAt": "2027-01-01T12:46:45.000Z"
     }
   },
   "https://newyearplan.com/": {
@@ -11597,13 +11598,13 @@
   },
   "https://observationblogger.com/": {
     "status": "success",
-    "lastPublished": "2026-12-31",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://observationblogger.com/feed/",
     "latestArticle": {
-      "title": "The Phantom Thread’s New Year’s Eve Party",
-      "url": "https://observationblogger.com/2026/12/31/the-phantom-threads-new-years-eve-party-2/",
-      "summary": "To share and celebrate the making of more cherished memories in 2027, I present what has become a New Year’s Eve tradition here at Observation Blogger: the New Year’s Eve party scene from Phantom Thr…",
-      "publishedAt": "2026-12-31T12:00:00.000Z"
+      "title": "Lonely Days – Bee Gees",
+      "url": "https://observationblogger.com/2027/01/01/lonely-days-bee-gees/",
+      "summary": "“A manager we had about five years back heard ‘Lonely Days’ in a restaurant and he said to a friend, ‘That’s one of my favorite Beatles songs.’ And he was managing us!“– Barry Gibb (in a 1998 intervi…",
+      "publishedAt": "2027-01-01T12:00:00.000Z"
     }
   },
   "https://ocalicreek.blogspot.com/": {
@@ -11719,7 +11720,7 @@
     }
   },
   "https://omaralshal.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-22",
     "feedUrl": "https://omaralshal.com/feed/",
     "latestArticle": {
@@ -11890,7 +11891,7 @@
     }
   },
   "https://padhaimitra.in/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-13",
     "feedUrl": "https://padhaimitra.in/feed/",
     "latestArticle": {
@@ -12061,7 +12062,7 @@
     }
   },
   "https://paul.totterman.name/": {
-    "status": "success",
+    "status": "unknown",
     "lastPublished": "2026-10-12",
     "feedUrl": "https://paul.totterman.name/index.xml",
     "latestArticle": {
@@ -12339,10 +12340,10 @@
     "lastPublished": "2027-01-01",
     "feedUrl": "https://petrana.si/feed/",
     "latestArticle": {
-      "title": "Zakladne menice: od januarja 2027 poseben krog za fizične osebe",
-      "url": "https://petrana.si/novice/zakladne-menice-od-januarja-2027-poseben-krog-za-fizicne-osebe/",
-      "summary": "Od januarja 2027 bo na avkcijah zakladnih menic poseben krog samo za fizične osebe, ki bodo navedle le količino.",
-      "publishedAt": "2027-01-01T07:32:08.000Z"
+      "title": "Razpis za sonaravne kmetijske prakse: 830.000 evrov za partnerstva",
+      "url": "https://petrana.si/novice/razpis-za-sonaravne-kmetijske-prakse-830-000-evrov-za-partnerstva/",
+      "summary": "Ministrstvo za kmetijstvo je objavilo drugi razpis za sonaravne kmetijske prakse na zavarovanih območjih, vloge do 19. februarja 2027.",
+      "publishedAt": "2027-01-01T11:50:53.000Z"
     }
   },
   "https://pettradecalc.com/": {
@@ -12514,13 +12515,13 @@
   },
   "https://pityropraise.com/": {
     "status": "success",
-    "lastPublished": "2026-12-30",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://pityropraise.com/feed/",
     "latestArticle": {
-      "title": "Be Real Light In An Artificial World",
-      "url": "https://pityropraise.com/2026/12/30/be-real-light-in-an-artificial-world/",
-      "summary": "Light is the very first thing God speaks into existence, establishing boundaries, time, and order over formless darkness. Light is the central force of creation, truth, and victory that overcomes dar…",
-      "publishedAt": "2026-12-30T12:32:00.000Z"
+      "title": "A Shepherd, Not A King",
+      "url": "https://pityropraise.com/2027/01/01/a-shepherd-not-a-king/",
+      "summary": "“He will feed His flock like a shepherd. He will gather the lambs in His arms, and carry them in His bosom. He will gently lead those who have their young” -Isaiah 40:11 What is the first thing that …",
+      "publishedAt": "2027-01-01T12:37:00.000Z"
     }
   },
   "https://pivic.blog/": {
@@ -12556,7 +12557,7 @@
     "status": "unavailable"
   },
   "https://placestoplay.co.uk/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-25",
     "feedUrl": "https://placestoplay.co.uk/feed/",
     "latestArticle": {
@@ -12617,7 +12618,7 @@
     }
   },
   "https://ploty.tech/en/lab/atrapisa/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://ploty.tech/sitemap.xml"
   },
   "https://pluralistic.net/": {
@@ -12772,13 +12773,13 @@
   },
   "https://porridgemagazine.com/": {
     "status": "success",
-    "lastPublished": "2026-12-30",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://porridgemagazine.com/feed/",
     "latestArticle": {
-      "title": "Porridge Books of the Year 2026",
-      "url": "https://porridgemagazine.com/2026/12/30/porridge-books-of-the-year-2026/",
-      "summary": "As the world continues to throw its AI-apocalypse-climate-catastrophe-end-times-pack-your-wind-up-torch energy at us, the Porridge team has continued to escape into the wonderful world of books. Here…",
-      "publishedAt": "2026-12-30T14:00:00.000Z"
+      "title": "COMFORT FOODS // Gran’s Fried Cornbread by Vanessa Martin",
+      "url": "https://porridgemagazine.com/2027/01/01/comfort-foods-grans-fried-cornbread-by-vanessa-martin/",
+      "summary": "This recipe is perfect when missing the dry air of South Alabama during New Year’s weekend. Stuck in the back of my father’s pick-up truck, my legs crisscrossed as suitcases and business files floode…",
+      "publishedAt": "2027-01-01T12:00:00.000Z"
     }
   },
   "https://portraitsofwildflowers.wordpress.com/": {
@@ -12828,7 +12829,7 @@
     }
   },
   "https://pr3p.co.uk/pr3p-blog/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://pr3p.co.uk/index.xml"
   },
   "https://prashantlal19619.wordpress.com/": {
@@ -12843,7 +12844,7 @@
     }
   },
   "https://preppersonly.co.uk/survival-blog": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-10-31",
     "feedUrl": "https://preppersonly.co.uk/feed",
     "latestArticle": {
@@ -12854,7 +12855,7 @@
     }
   },
   "https://presentperfectgaming.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2023-01-29",
     "feedUrl": "https://presentperfectgaming.com/comments/feed/",
     "latestArticle": {
@@ -12975,7 +12976,7 @@
     }
   },
   "https://public-libraries.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-29",
     "feedUrl": "https://public-libraries.com/feed/",
     "latestArticle": {
@@ -13113,7 +13114,7 @@
     }
   },
   "https://rachelsvintageretro.co.uk/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-10-30",
     "feedUrl": "https://rachelsvintageretro.co.uk/feed/",
     "latestArticle": {
@@ -13225,7 +13226,7 @@
     }
   },
   "https://rarehistoricalphotos.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-10-13",
     "feedUrl": "https://rarehistoricalphotos.com/comments/feed/",
     "latestArticle": {
@@ -13286,10 +13287,10 @@
     "lastPublished": "2027-01-01",
     "feedUrl": "https://readceltic.com/feed/",
     "latestArticle": {
-      "title": "Celtic’s January Recruitment Failures Are Laid Bare",
-      "url": "https://readceltic.com/2027/01/01/celtic-january-recruitment-failures-2027/",
-      "summary": "Celtic’s January recruitment has become a test of planning as much as ambition. Martin O’Neill has acknowledged that The post Celtic’s January Recruitment Failures Are Laid Bare appeared first on Rea…",
-      "publishedAt": "2027-01-01T10:52:00.000Z"
+      "title": "A Glasgow Derby Video Game? Plans announced",
+      "url": "https://readceltic.com/2027/01/01/a-glasgow-derby-video-game-plans-announced/",
+      "summary": "Now this is something that has certainly caught my attention. Plans have been announced today for “Glasgow Derby: The post A Glasgow Derby Video Game? Plans announced appeared first on Read Celtic .",
+      "publishedAt": "2027-01-01T12:23:52.000Z"
     }
   },
   "https://readingpastdark.wordpress.com/": {
@@ -13341,9 +13342,9 @@
     "lastPublished": "2027-01-01",
     "feedUrl": "https://rebeliune.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Jurnal de alergare 1. 01. 2027",
-      "url": "https://rebeliune.wordpress.com/2027/01/01/jurnal-de-alergare-1-01-2027/",
-      "publishedAt": "2027-01-01T11:09:24.000Z"
+      "title": "Târgu Mureș în anul 1902",
+      "url": "https://rebeliune.wordpress.com/2027/01/01/targu-mures-in-anul-1902-2/",
+      "publishedAt": "2027-01-01T12:02:27.000Z"
     }
   },
   "https://rebuildingrob.com/": {
@@ -13402,13 +13403,13 @@
   },
   "https://reflectionsbyiba.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-31",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://reflectionsbyiba.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Same Old and New",
-      "url": "https://reflectionsbyiba.wordpress.com/2026/12/31/same-old-and-new/",
-      "summary": "Whether I want to believe it or not, we are at the last day of 2026. In a couple of hours the sky will light up with fireworks and people excitedly wishing each other, even strangers and enemies or f…",
-      "publishedAt": "2026-12-31T11:14:30.000Z"
+      "title": "Let’s See",
+      "url": "https://reflectionsbyiba.wordpress.com/2027/01/01/lets-see/",
+      "summary": "How will you change or improve your blog this year? Since it’s the first day of the year, this question suspiciously sounds like a school essay we had to write after a vacation or starting a new acad…",
+      "publishedAt": "2027-01-01T12:36:53.000Z"
     }
   },
   "https://reflectionsofanuntidymind.blog/": {
@@ -13424,13 +13425,13 @@
   },
   "https://regenaxe.com/": {
     "status": "success",
-    "lastPublished": "2026-12-31",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://regenaxe.com/feed/",
     "latestArticle": {
-      "title": "Recharging Their Cuteness",
-      "url": "https://regenaxe.com/2026/12/31/recharging-their-cuteness/",
-      "summary": "Old long since—sing the refrain and then ask if old friends and past days should be forgotten. Then answer yourself by urging everyone to share a drink and honor the bonds that they still have. Tonig…",
-      "publishedAt": "2026-12-31T22:00:00.000Z"
+      "title": "Happy New Year!",
+      "url": "https://regenaxe.com/2027/01/01/happy-new-year-6/",
+      "summary": "Bay Mills Fireworks",
+      "publishedAt": "2027-01-01T12:00:00.000Z"
     }
   },
   "https://regex101.com/": {
@@ -13517,7 +13518,7 @@
     }
   },
   "https://repairmeyourself.com/appliance-age-calculator/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-26",
     "feedUrl": "https://repairmeyourself.com/feed/",
     "latestArticle": {
@@ -13688,17 +13689,17 @@
   },
   "https://rickollie.com/": {
     "status": "success",
-    "lastPublished": "2026-12-25",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://rickollie.com/feed/",
     "latestArticle": {
-      "title": "Christmas: Appreciating What We’ve Been Given",
-      "url": "https://rickollie.com/2026/12/25/christmas-appreciating-what-weve-been-given/?utm_source=rss&utm_medium=rss&utm_campaign=christmas-appreciating-what-weve-been-given",
-      "summary": "Regardless of our religious beliefs, I believe there's something we can all embrace about Christmas — the spirit of giving, the importance of compassion and the joy of making someone else feel loved.…",
-      "publishedAt": "2026-12-25T12:50:18.000Z"
+      "title": "2026 Friendship Awards: A Celebration of Living",
+      "url": "https://rickollie.com/2027/01/01/2026-friendship-awards-a-celebration-of-living/?utm_source=rss&utm_medium=rss&utm_campaign=2026-friendship-awards-a-celebration-of-living",
+      "summary": "Perhaps one of the greatest gifts a friend can give you is the encouragement to discover parts of yourself you never knew existed. The post 2026 Friendship Awards: A Celebration of Living appeared fi…",
+      "publishedAt": "2027-01-01T11:55:51.000Z"
     }
   },
   "https://ricmac.org/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-11-26",
     "feedUrl": "https://ricmac.org/feed/",
     "latestArticle": {
@@ -14087,13 +14088,13 @@
   },
   "https://rubberboa.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-28",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://rubberboa.wordpress.com/feed/",
     "latestArticle": {
-      "title": "Another Family Member Has Passed (Dec. 27)",
-      "url": "https://rubberboa.wordpress.com/2026/12/28/another-family-member-has-passed-dec-27/",
-      "summary": "Pipito just seemed like a guy suffering from a common ailment someone could not afford to get remedied —kidney stones? But when you have no money, you endure the pain and hope things go away. I read …",
-      "publishedAt": "2026-12-28T23:10:04.000Z"
+      "title": "Good Days of Stout Hiking (Dec. 31)",
+      "url": "https://rubberboa.wordpress.com/2027/01/01/good-days-of-stout-hiking-dec-31/",
+      "summary": "The morning’s catch. Believe it or not, this fish—definitely the dorado (the yellow fish) is about $1.50 a pound. I’ve had no complaints of mean hiking, wonderful weather, and in general, good spirit…",
+      "publishedAt": "2027-01-01T12:31:16.000Z"
     }
   },
   "https://rubiescorner.wordpress.com/": {
@@ -14201,7 +14202,7 @@
     }
   },
   "https://saidthegramophone.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-07",
     "feedUrl": "https://www.saidthegramophone.com/atom.xml",
     "latestArticle": {
@@ -14227,13 +14228,13 @@
   },
   "https://saltwatergirldownsouth.wordpress.com/": {
     "status": "success",
-    "lastPublished": "2026-12-28",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://saltwatergirldownsouth.wordpress.com/feed/",
     "latestArticle": {
-      "title": "The moment I realised this country wasn’t built for us 👣",
-      "url": "https://saltwatergirldownsouth.wordpress.com/2026/12/28/the-moment-i-realised-this-country-wasnt-built-for-us-%f0%9f%91%a3/",
-      "summary": "I’m sure throughout my early years I dealt with all the normal things a brown skinned First Nations child experiences. The questions in kindergarten and primary school by other children why I’m brown…",
-      "publishedAt": "2026-12-28T01:14:09.000Z"
+      "title": "Sharing My Lived Experience as an indigenous woman in Australia 🤎",
+      "url": "https://saltwatergirldownsouth.wordpress.com/2027/01/01/sharing-my-lived-experience-as-an-indigenous-woman-in-australia-%f0%9f%a4%8e/",
+      "summary": "How will you change or improve your blog this year? First things first! Happy New Year 🥳 2027: Unwritten, uncharted, brand new, prestine.. grab out your new diaries or wall calendars and intentionall…",
+      "publishedAt": "2027-01-01T12:31:41.000Z"
     }
   },
   "https://sammicoxdesigns.wordpress.com/": {
@@ -14290,7 +14291,7 @@
     }
   },
   "https://saradaencarnacao.substack.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-31",
     "feedUrl": "https://saradaencarnacao.substack.com/feed",
     "latestArticle": {
@@ -14878,7 +14879,7 @@
     }
   },
   "https://shkspr.mobi/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-31",
     "feedUrl": "https://shkspr.mobi/blog/feed/",
     "latestArticle": {
@@ -14914,7 +14915,7 @@
     }
   },
   "https://shouldibuythiscrap.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-30",
     "feedUrl": "https://shouldibuythiscrap.com/feed/",
     "latestArticle": {
@@ -15175,10 +15176,10 @@
     "lastPublished": "2027-01-01",
     "feedUrl": "https://slovguide.sk/novyny/rss.xml",
     "latestArticle": {
-      "title": "J&T banka під кібератакою: інтернет-банкінг не працює — що робити клієнтам",
-      "url": "https://slovguide.sk/novyny/j-t-banka-pod-kyberatakoi-ynternet-bankynh-ne-rabotaet-c/",
-      "summary": "J&T banka у Словаччині зазнала кібератак наприкінці грудня 2026 року. З 27–28 грудня клієнти не можуть скористатися інтернет-банкінгом, мобільним застосунком та рядом платіжних послуг. Банк запевняє:…",
-      "publishedAt": "2027-01-01T11:00:00.000Z"
+      "title": "Медицина у Словаччині з 2027: що покриє страховка, за що доведеться платити самому",
+      "url": "https://slovguide.sk/novyny/medytsyna-v-slovakyy-s-2027-chto-pokroet-strakhovka-a-ch/",
+      "summary": "З 1 січня 2027 року у Словаччині набирають чинності важливі зміни в охороні здоров’я, які безпосередньо стосуються українців із тимчасовим захистом та ВНЖ: нові правила щодо відшкодування ліків, онов…",
+      "publishedAt": "2027-01-01T12:30:00.000Z"
     }
   },
   "https://slowedandreverb.tools/": {
@@ -15189,10 +15190,10 @@
     "lastPublished": "2027-01-01",
     "feedUrl": "https://sluggerotoole.com/feed/",
     "latestArticle": {
-      "title": "Happy New Year!",
-      "url": "https://sluggerotoole.com/2027/01/01/happy-new-year-2027/",
-      "summary": "Wishing you all a happy New Year. I always love this quote from Enver Hoxha, the Albanian Stalinist dictator, who said in his New Year’s message in 1967: “This year will be harder than last year. On …",
-      "publishedAt": "2027-01-01T07:00:47.000Z"
+      "title": "2027 Almanac…",
+      "url": "https://sluggerotoole.com/2027/01/01/2027-almanac/",
+      "summary": "Well dear readers another Christmas is behind us and a New Year is about to begin. What will 2027 bring? I hope you will enjoy my speculation. January Cuba retaliates in its ongoing conflict with the…",
+      "publishedAt": "2027-01-01T11:52:40.000Z"
     }
   },
   "https://smallmariofindings.tumblr.com/": {
@@ -15293,7 +15294,7 @@
     }
   },
   "https://somaryrose.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-11-28",
     "feedUrl": "https://somaryrose.com/feed/",
     "latestArticle": {
@@ -15407,13 +15408,13 @@
   },
   "https://ssraii.art.blog/": {
     "status": "success",
-    "lastPublished": "2026-12-30",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://ssraii.art.blog/feed/",
     "latestArticle": {
       "title": "…",
-      "url": "https://ssraii.art.blog/2026/12/30/865/",
-      "summary": "What relationships have a positive impact on you? Personal relationships ya!",
-      "publishedAt": "2026-12-30T18:27:07.000Z"
+      "url": "https://ssraii.art.blog/2027/01/01/866/",
+      "summary": "How will you change or improve your blog this year? ~More regular!- better",
+      "publishedAt": "2027-01-01T12:39:51.000Z"
     }
   },
   "https://sswt.art.blog/": {
@@ -15428,7 +15429,7 @@
     }
   },
   "https://stamphacks.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-14",
     "feedUrl": "https://stamphacks.com/wp/?feed=rss2",
     "latestArticle": {
@@ -15468,7 +15469,7 @@
     }
   },
   "https://startprepping.co.uk/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://startprepping.co.uk/index.xml"
   },
   "https://steffordiii.wordpress.com/": {
@@ -15483,7 +15484,7 @@
     }
   },
   "https://stephenbodio.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2027-01-01",
     "feedUrl": "https://stephenbodio.com/feed/",
     "latestArticle": {
@@ -15884,7 +15885,7 @@
     }
   },
   "https://talesfromasmalllife.substack.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-27",
     "feedUrl": "https://talesfromasmalllife.substack.com/feed",
     "latestArticle": {
@@ -16360,10 +16361,10 @@
     "lastPublished": "2027-01-01",
     "feedUrl": "https://thecelticblog.com/feed/",
     "latestArticle": {
-      "title": "2016 should have taught the Celtic board humility. But they are more arrogant than ever.",
-      "url": "https://thecelticblog.com/2027/01/articles-and-features/2016-celtic-board-humility-more-arrogant-than-ever/",
-      "summary": "There is something profoundly dangerous about getting away with doing the wrong thing. It encourages you to believe The post 2016 should have taught the Celtic board humility. But they are more arrog…",
-      "publishedAt": "2027-01-01T09:30:44.000Z"
+      "title": "The mask slips again, as we once more see the ugly side of McCoist.",
+      "url": "https://thecelticblog.com/2027/01/articles-and-features/the-mask-slips-the-ugly-side-of-mccoist/",
+      "summary": "One of the great achievements in the history of the British sports media has been the construction of The post The mask slips again, as we once more see the ugly side of McCoist. appeared first on Th…",
+      "publishedAt": "2027-01-01T12:00:16.000Z"
     }
   },
   "https://thecelticstar.com/": {
@@ -16615,7 +16616,7 @@
     }
   },
   "https://thehighburylibrary.com/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2016-11-27",
     "feedUrl": "https://thehighburylibrary.com/feed/",
     "latestArticle": {
@@ -17231,7 +17232,7 @@
     }
   },
   "https://thewallflowerdigest.co.uk/": {
-    "status": "unavailable",
+    "status": "success",
     "lastPublished": "2026-12-28",
     "feedUrl": "https://thewallflowerdigest.co.uk/feed/",
     "latestArticle": {
@@ -17354,7 +17355,7 @@
     }
   },
   "https://thoughts.uncountable.uk/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://thoughts.uncountable.uk/index.xml"
   },
   "https://thoughtsthroughprose.wordpress.com/": {
@@ -17531,7 +17532,7 @@
     "status": "unavailable"
   },
   "https://tomsbiketrip.com/toms-bike-trip-continues-uk-edition/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-08-05",
     "feedUrl": "https://tomsbiketrip.com/feed/",
     "latestArticle": {
@@ -17623,7 +17624,7 @@
     }
   },
   "https://tracydurnell.com/mind-garden/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2027-01-01",
     "feedUrl": "https://tracydurnell.com/feed/",
     "latestArticle": {
@@ -17776,7 +17777,7 @@
     }
   },
   "https://trueadventureseeker.com/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://trueadventureseeker.com/index.xml"
   },
   "https://tssecretcorner.blogspot.com/": {
@@ -17852,7 +17853,7 @@
     "status": "unavailable"
   },
   "https://ukprepperhub.co.uk/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2027-01-01",
     "feedUrl": "https://ukprepperhub.co.uk/feed/",
     "latestArticle": {
@@ -18043,13 +18044,13 @@
   },
   "https://viewpointsunplugged.com/": {
     "status": "success",
-    "lastPublished": "2026-12-31",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://viewpointsunplugged.com/feed/",
     "latestArticle": {
-      "title": "Your SMART Phone makes you less SMART",
-      "url": "https://viewpointsunplugged.com/your-smart-phone-makes-you-less-smart/",
-      "summary": "Your SMART Phone makes you less SMART Pile On Motivation Your SMART Phone makes you less SMART The post Your SMART Phone makes you less SMART appeared first on Pile On Motivation .",
-      "publishedAt": "2026-12-31T07:31:58.000Z"
+      "title": "New Year with New Inspiration to Motivate",
+      "url": "https://viewpointsunplugged.com/new-year-with-new-inspiration-to-motivate/",
+      "summary": "New Year with New Inspiration to Motivate Pile On Motivation New Year with New Inspiration to Motivate The post New Year with New Inspiration to Motivate appeared first on Pile On Motivation .",
+      "publishedAt": "2027-01-01T11:51:38.000Z"
     }
   },
   "https://viewscape5.wordpress.com/": {
@@ -18673,13 +18674,13 @@
   },
   "https://writingfromtheheartwithbrian.com/": {
     "status": "success",
-    "lastPublished": "2026-12-30",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://writingfromtheheartwithbrian.com/feed/",
     "latestArticle": {
-      "title": "What Madeline Taught Me About New Year’s Eve",
-      "url": "https://writingfromtheheartwithbrian.com/2026/12/30/what-madeline-taught-me-about-new-years-eve/",
-      "summary": "In late 1999, my daughter was deep in a “Madeline phase.” If you know Ludwig Bemelmans’ classic, you know how it begins: “In an old house in Paris / That was covered with vines / Lived twelve little …",
-      "publishedAt": "2026-12-30T12:00:00.000Z"
+      "title": "27 for 2027",
+      "url": "https://writingfromtheheartwithbrian.com/2027/01/01/27-for-2027/",
+      "summary": "The New Year’s Eve ball, decorations, and bubbly have all been put away for another year. That still leaves us with what’s to come. Let me welcome you to psychic headquarters. I’ve got you covered. I…",
+      "publishedAt": "2027-01-01T12:00:00.000Z"
     }
   },
   "https://writingrn.com/": {
@@ -18751,7 +18752,7 @@
     }
   },
   "https://www.adamynyrardd.cymru/en/blog-en/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2025-07-31",
     "feedUrl": "https://www.adamynyrardd.cymru/en/blog-en/feed/",
     "latestArticle": {
@@ -18880,7 +18881,7 @@
     "status": "unavailable"
   },
   "https://www.appplain.com/": {
-    "status": "unknown",
+    "status": "unavailable",
     "feedUrl": "https://www.appplain.com/xmlrpc.php?rsd"
   },
   "https://www.appuntidizelda.it/": {
@@ -18895,7 +18896,7 @@
     }
   },
   "https://www.arcadeattack.co.uk/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-29",
     "feedUrl": "https://www.arcadeattack.co.uk/feed/",
     "latestArticle": {
@@ -18993,10 +18994,10 @@
     "lastPublished": "2027-01-01",
     "feedUrl": "https://www.brickfanatics.com/feed",
     "latestArticle": {
-      "title": "Two new LEGO blind box series launch today, and Brick Search is ready to help",
-      "url": "https://www.brickfanatics.com/two-new-lego-blind-box-series-brick-search-ready",
-      "summary": "Ready to scan your way through 2027?",
-      "publishedAt": "2027-01-01T09:00:00.000Z"
+      "title": "The LEGO Series 30 Gameshow Host minifigure is an underrated and charming gem",
+      "url": "https://www.brickfanatics.com/lego-series-30-gameshow-host-is-an-underrated-gem",
+      "summary": "He's been here the whole time",
+      "publishedAt": "2027-01-01T12:00:00.000Z"
     }
   },
   "https://www.brothers-brick.com/": {
@@ -19536,7 +19537,7 @@
     }
   },
   "https://www.ianvisits.co.uk/articles/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-31",
     "feedUrl": "https://www.ianvisits.co.uk/articles/feed/",
     "latestArticle": {
@@ -19684,7 +19685,7 @@
     }
   },
   "https://www.labrujulaverde.com/en/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-31",
     "feedUrl": "https://www.labrujulaverde.com/en/feed/",
     "latestArticle": {
@@ -19771,7 +19772,7 @@
     "status": "unavailable"
   },
   "https://www.madornomad.com/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://www.madornomad.com/index.xml"
   },
   "https://www.manton.org/": {
@@ -19844,7 +19845,7 @@
     }
   },
   "https://www.mrsmummypenny.co.uk/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-23",
     "feedUrl": "https://www.mrsmummypenny.co.uk/feed/",
     "latestArticle": {
@@ -19887,7 +19888,7 @@
     }
   },
   "https://www.neverendingfootsteps.com/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-11-01",
     "feedUrl": "https://www.neverendingfootsteps.com/feed/",
     "latestArticle": {
@@ -19908,7 +19909,7 @@
     "latestArticle": {
       "title": "Stu & Jeanine Live!",
       "url": "https://www.newsfromme.com/2026/12/31/stu-jeanine-live/",
-      "summary": "Each year on New Year's Eve, Stu Shostak and Jeanine Kasun do their annual New Year's show with celebrity guests. If they're doing it right this minute, it will be in the box below.. [...] Read More.…",
+      "summary": "Each year on New Year's Eve, Stu Shostak and Jeanine Kasun do their annual New Year's show with celebrity guests. If they're doing it right this minute, it will be in the box below… [...] Read More..…",
       "publishedAt": "2027-01-01T03:55:41.000Z"
     }
   },
@@ -19938,7 +19939,7 @@
     }
   },
   "https://www.nomadicmatt.com/travel-blog/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-29",
     "feedUrl": "https://www.nomadicmatt.com/feed/",
     "latestArticle": {
@@ -20155,7 +20156,7 @@
     "status": "unavailable"
   },
   "https://www.retrogarden.co.uk/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2025-09-04",
     "feedUrl": "https://www.retrogarden.co.uk/feed/",
     "latestArticle": {
@@ -20265,7 +20266,7 @@
     "feedUrl": "https://www.sdlindia.com/index.xml"
   },
   "https://www.seconds.one/": {
-    "status": "unavailable",
+    "status": "unknown",
     "feedUrl": "https://www.seconds.one/index.xml"
   },
   "https://www.shesonthemoney.com/blog": {
@@ -20315,7 +20316,7 @@
     }
   },
   "https://www.smilingclare.co.uk/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-01-16",
     "feedUrl": "https://www.smilingclare.co.uk/feed/",
     "latestArticle": {
@@ -20407,7 +20408,7 @@
     }
   },
   "https://www.tabletenniscoaching.com/blog": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-28",
     "feedUrl": "https://www.tabletenniscoaching.com/rss.xml",
     "latestArticle": {
@@ -20552,24 +20553,24 @@
   },
   "https://www.theimpulsivebuy.com/": {
     "status": "success",
-    "lastPublished": "2026-12-31",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://www.theimpulsivebuy.com/wordpress/feed/",
     "latestArticle": {
-      "title": "REVIEW: Oreo Frosted Sprinkle Cookies",
-      "url": "https://www.theimpulsivebuy.com/wordpress/2026/12/31/oreo-frosted-sprinkle-cookies-review/",
-      "summary": "Mother’s must be mad. Oreo Frosted Sprinkle Cookies are not a Mother’s x Oreo collab. Two iconic cookies coming together is what we could’ve had. But this sandwich cookie, with graham basecake, honey…",
-      "publishedAt": "2026-12-31T21:10:00.000Z"
+      "title": "SPOTTED: Post Hot Cocoa Oreo Puffs Cereal",
+      "url": "https://www.theimpulsivebuy.com/wordpress/2027/01/01/spotted-post-hot-cocoa-oreo-puffs-cereal/",
+      "summary": "Is this exactly the same cereal as original Oreo Puffs Cereal? It would be funny if it is. (Spotted by Amanda Y at Walmart.) If you spotted something new, send your photos to theimpulsivebuy@gmail.co…",
+      "publishedAt": "2027-01-01T12:00:00.000Z"
     }
   },
   "https://www.theimpulsivebuy.com/wordpress/": {
     "status": "success",
-    "lastPublished": "2026-12-31",
+    "lastPublished": "2027-01-01",
     "feedUrl": "https://www.theimpulsivebuy.com/wordpress/feed/",
     "latestArticle": {
-      "title": "REVIEW: Oreo Frosted Sprinkle Cookies",
-      "url": "https://www.theimpulsivebuy.com/wordpress/2026/12/31/oreo-frosted-sprinkle-cookies-review/",
-      "summary": "Mother’s must be mad. Oreo Frosted Sprinkle Cookies are not a Mother’s x Oreo collab. Two iconic cookies coming together is what we could’ve had. But this sandwich cookie, with graham basecake, honey…",
-      "publishedAt": "2026-12-31T21:10:00.000Z"
+      "title": "SPOTTED: Post Hot Cocoa Oreo Puffs Cereal",
+      "url": "https://www.theimpulsivebuy.com/wordpress/2027/01/01/spotted-post-hot-cocoa-oreo-puffs-cereal/",
+      "summary": "Is this exactly the same cereal as original Oreo Puffs Cereal? It would be funny if it is. (Spotted by Amanda Y at Walmart.) If you spotted something new, send your photos to theimpulsivebuy@gmail.co…",
+      "publishedAt": "2027-01-01T12:00:00.000Z"
     }
   },
   "https://www.thelifeofaglasgowgirl.co.uk/": {
@@ -20670,7 +20671,7 @@
     }
   },
   "https://www.timboucher.ca/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-12-22",
     "feedUrl": "https://www.timboucher.ca/feed/",
     "latestArticle": {
@@ -20685,10 +20686,10 @@
     "lastPublished": "2027-01-01",
     "feedUrl": "https://www.timeextension.com/feeds/latest",
     "latestArticle": {
-      "title": "Kick off 2027 with 1984's Kung-Fu Taikun, now available on the Arcade Archives",
-      "url": "https://www.timeextension.com/#article-211078",
-      "summary": "There's somebody at the door. Well, It's a brand new year. Can you believe it? 2027 is here, bringing with it tremendous potential, exciting possibilities, an opportunity for fresh, new beginnings an…",
-      "publishedAt": "2027-01-01T10:00:00.000Z"
+      "title": "Best of 2026: The Quest to Save Computer & Video Games, the UK's First Games Magazine",
+      "url": "https://www.timeextension.com/#article-209598",
+      "summary": "A totally 1990s games mag adventure, hazily recollected by its editor. No, you're not suffering from déjà vu – we're reposting some of our favourite feature content from the past year over the holida…",
+      "publishedAt": "2027-01-01T12:00:00.000Z"
     }
   },
   "https://www.tootlepedal.com/": {
@@ -20774,7 +20775,7 @@
     }
   },
   "https://www.wansbroughs-cruise-blog.me.uk/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-11-25",
     "feedUrl": "https://www.wansbroughs-cruise-blog.me.uk/feed/",
     "latestArticle": {
@@ -20968,10 +20969,10 @@
     "lastPublished": "2027-01-01",
     "feedUrl": "https://yallcomesitaspell.com/feed/",
     "latestArticle": {
-      "title": "2026 — The Year That Had the Audacity",
-      "url": "https://yallcomesitaspell.com/2026/12/31/2026-the-year-that-had-the-audacity/",
-      "summary": "Hey, y’all! Well, here we are. The last day of December, the last essay in our 31 Days of Holiday Traditions and the last few hours of a year that, quite frankly, can suck ass. I considered being a l…",
-      "publishedAt": "2027-01-01T01:00:00.000Z"
+      "title": "A New Year, Not a New Grove",
+      "url": "https://yallcomesitaspell.com/2027/01/01/a-new-year-not-a-new-grove/",
+      "summary": "How will you change or improve your blog this year? Hey y’all! Good morning, Happy New Year, and welcome to the porch for our very first morning together in 2027! Grab yourself a cup of something war…",
+      "publishedAt": "2027-01-01T12:36:44.000Z"
     }
   },
   "https://yinyangyohackers.blogspot.com/": {
@@ -21011,7 +21012,7 @@
     }
   },
   "https://yourworknook.com/tools/desk-chair-fit": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2027-01-01",
     "feedUrl": "https://yourworknook.com/feed/",
     "latestArticle": {
@@ -21066,7 +21067,7 @@
     }
   },
   "https://zatrzymajhazard.pl/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-09-07",
     "feedUrl": "https://zatrzymajhazard.pl/feed/",
     "latestArticle": {
@@ -21110,7 +21111,7 @@
     }
   },
   "https://ziemie-odzyskane.pl/": {
-    "status": "success",
+    "status": "unavailable",
     "lastPublished": "2026-10-04",
     "feedUrl": "https://ziemie-odzyskane.pl/feed/",
     "latestArticle": {
@@ -21128,10 +21129,10 @@
     "lastPublished": "2027-01-01",
     "feedUrl": "https://zminota.com.ua/feed/",
     "latestArticle": {
-      "title": "Розпорядження про 397,47 млн грн з резервного фонду для аварійно-відновлювальних бригад",
-      "url": "https://zminota.com.ua/zminy/rozporiadzhennia-pro-397-47-mln-hrn-z-rezervnoho-fondu-dlia-avariino-vidnovliuvalnykh-bryhad/",
-      "summary": "Уряд виділив з резервного фонду кошти на допомогу працівникам, які ліквідують наслідки атак: по 30 тис. грн на людину за листопад.",
-      "publishedAt": "2027-01-01T08:30:07.000Z"
+      "title": "Зимова підтримка 1 000 грн за грудень: Пенсійний фонд профінансував виплату",
+      "url": "https://zminota.com.ua/zminy/zymova-pidtrymka-za-hruden-8-7-mlrd-hrn-profinansovano-vyplata-1-000-hrn/",
+      "summary": "Пенсійний фонд профінансував зимову підтримку за грудень: 1 000 грн для одержувачів пенсій і соціальних допомог, загалом 8,7 млрд грн.",
+      "publishedAt": "2027-01-01T12:25:06.000Z"
     }
   },
   "https://zomzam.com/": {

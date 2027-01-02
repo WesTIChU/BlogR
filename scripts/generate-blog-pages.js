@@ -26,6 +26,12 @@ const communityTaxonomy = JSON.parse(
   await readFile(resolve('data/community-taxonomy.json'), 'utf8')
 )
 const fullUtcTimestampPattern = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/
+const validateAddedAt = (entry, label) => {
+  if (!entry.addedAt) return
+  if (Date.parse(entry.addedAt) > Date.now()) {
+    throw new Error(`${label} ${entry.name} has a future addedAt timestamp`)
+  }
+}
 
 const taxonomy = JSON.parse(
   await readFile(resolve('data/blog-taxonomy.json'), 'utf8')
@@ -465,6 +471,7 @@ export function validateBlogs(entries) {
     const subcategory = normalizeSubcategory(entry)
     if (subcategory !== null) validateSubcategory(entry, subcategory)
     if (Object.hasOwn(entry, 'country')) normalizeCountryCode(entry.country)
+    validateAddedAt(entry, 'Blog')
   }
 }
 
@@ -498,6 +505,7 @@ export function validateWebsites(entries, taxonomy = independentWebTaxonomy) {
       throw new Error(
         `Independent website ${entry.name} needs a description and full UTC addedAt timestamp`
       )
+    validateAddedAt(entry, 'Independent website')
     try {
       new URL(entry.url)
     } catch {
